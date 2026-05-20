@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="primary">#1A5C2E</color>
+    <color name="primary_light">#2D7D3F</color>
+    <color name="primary_dark">#0F4220</color>
+    <color name="accent">#4CAF50</color>
+    <color name="accent_light">#E8F5E9</color>
+
+    <!-- Surface -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#F8FAF9</color>
+    <color name="border">#E0E0E0</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_tertiary">#999999</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Status -->
+    <color name="error">#E53935</color>
+    <color name="warning">#FB8C00</color>
+    <color name="info">#1976D2</color>
+
+    <!-- Yordamchi -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="overlay_50">#80000000</color>
+
+    <!-- Auth ekranlar (Login/Register) — dark theme -->
+    <color name="auth_bg">#0F2818</color>
+    <color name="auth_accent_circle">#1A5C2E</color>
+    <color name="auth_text_primary">#FFFFFF</color>
+    <color name="auth_text_secondary">#B8C5BD</color>
+    <color name="auth_input_bg">#1A3A28</color>
+    <color name="auth_input_border">#2A4F38</color>
+    <color name="auth_input_focus">#4CAF50</color>
+    <color name="auth_divider">#2A3F35</color>
+    <color name="auth_button_light">#FFFFFF</color>
+    <color name="auth_button_light_tx">#1A1A1A</color>
+    <color name="auth_link">#4CAF50</color>
+    <color name="auth_error">#FF6B6B</color>
+    <color name="auth_google_bg">#FFFFFF</color>
+    <color name="auth_google_border">#DADCE0</color>
+    <color name="auth_google_text">#1F1F1F</color>
+</resources>

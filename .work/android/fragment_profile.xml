@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- ─── GUEST HERO (login bo'lmagan holatda) ─── -->
+        <FrameLayout
+            android:id="@+id/guest_hero"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/auth_bg"
+            android:visibility="gone">
+
+            <View
+                android:layout_width="240dp"
+                android:layout_height="240dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="-80dp"
+                android:layout_marginEnd="-80dp"
+                android:alpha="0.55"
+                android:background="@drawable/bg_auth_circle" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_horizontal"
+                android:orientation="vertical"
+                android:paddingHorizontal="@dimen/spacing_xl"
+                android:paddingTop="48dp"
+                android:paddingBottom="@dimen/spacing_xxl">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:layout_width="96dp"
+                    android:layout_height="96dp"
+                    android:src="@mipmap/ic_launcher_foreground"
+                    app:civ_border_color="@color/auth_accent_circle"
+                    app:civ_border_width="3dp"
+                    app:civ_circle_background_color="@color/auth_input_bg" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_lg"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:gravity="center"
+                    android:text="@string/profile_guest_title"
+                    android:textColor="@color/auth_text_primary"
+                    android:textSize="24sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/spacing_xs"
+                    android:fontFamily="@font/inter_regular"
+                    android:gravity="center"
+                    android:text="@string/profile_guest_subtitle"
+                    android:textColor="@color/auth_text_secondary"
+                    android:textSize="14sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_guest_auth"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/button_height_lg"
+                    android:layout_marginTop="@dimen/spacing_xl"
+                    android:fontFamily="@font/inter_bold"
+                    android:text="@string/profile_guest_btn"
+                    android:textAllCaps="false"
+                    android:textColor="@color/auth_button_light_tx"
+                    android:textSize="14sp"
+                    app:backgroundTint="@color/auth_button_light"
+                    app:cornerRadius="@dimen/radius_pill" />
+            </LinearLayout>
+        </FrameLayout>
+
+        <!-- ─── LOGGED-IN HEADER (yashil) ─── -->
+        <LinearLayout
+            android:id="@+id/header"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_profile_header"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_xl">
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/iv_avatar"
+                android:layout_width="96dp"
+                android:layout_height="96dp"
+                android:src="@mipmap/ic_launcher_foreground"
+                app:civ_border_color="@color/primary"
+                app:civ_border_width="3dp" />
+
+            <TextView
+                android:id="@+id/tv_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:fontFamily="@font/inter_extrabold"
+                android:textColor="@color/text_primary"
+                android:textSize="@dimen/text_h2" />
+
+            <TextView
+                android:id="@+id/tv_phone"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:fontFamily="@font/inter_regular"
+                android:textColor="@color/text_secondary"
+                android:textSize="@dimen/text_body" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_edit"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_marginTop="@dimen/spacing_md"
+                android:fontFamily="@font/inter_bold"
+                android:paddingHorizontal="@dimen/spacing_lg"
+                android:text="@string/profile_edit"
+                android:textAllCaps="false"
+                android:textColor="@color/primary"
+                android:textSize="13sp"
+                app:cornerRadius="@dimen/radius_pill"
+                app:strokeColor="@color/primary" />
+
+            <!-- Eski guest_cta — keyingi versiyada olib tashlanadi (Java reference uchun saqlanadi) -->
+            <LinearLayout
+                android:id="@+id/guest_cta"
+                android:layout_width="0dp"
+                android:layout_height="0dp"
+                android:visibility="gone">
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_login"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btn_register"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- Statistika kartlari (login bo'lganda) -->
+        <LinearLayout
+            android:id="@+id/stats_row"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/spacing_lg"
+            android:layout_marginTop="@dimen/spacing_lg"
+            android:orientation="horizontal"
+            android:visibility="gone">
+
+            <LinearLayout
+                android:id="@+id/stat_listings"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="@dimen/spacing_sm"
+                android:layout_weight="1"
+                android:background="@drawable/bg_stat_card"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_md">
+                <TextView
+                    android:id="@+id/tv_stat_listings"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="—"
+                    android:textColor="@color/primary"
+                    android:textSize="22sp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_regular"
+                    android:text="@string/stat_listings"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/stat_favorites"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_stat_card"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_md">
+                <TextView
+                    android:id="@+id/tv_stat_favorites"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="0"
+                    android:textColor="@color/primary"
+                    android:textSize="22sp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_regular"
+                    android:text="@string/stat_favorites"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/stat_chats"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/spacing_sm"
+                android:layout_weight="1"
+                android:background="@drawable/bg_stat_card"
+                android:clickable="true"
+                android:focusable="true"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/spacing_md">
+                <TextView
+                    android:id="@+id/tv_stat_chats"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_extrabold"
+                    android:text="—"
+                    android:textColor="@color/primary"
+                    android:textSize="22sp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_regular"
+                    android:text="@string/stat_chats"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Menu rows -->
+        <LinearLayout
+            android:id="@+id/menu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/spacing_md"
+            android:orientation="vertical">
+
+            <include
+                android:id="@+id/row_my_items"
+                layout="@layout/profile_row" />
+
+            <include
+                android:id="@+id/row_favorites"
+                layout="@layout/profile_row" />
+
+            <include
+                android:id="@+id/row_chats"
+                layout="@layout/profile_row" />
+
+            <View
+                android:id="@+id/divider_authed"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:background="@color/border" />
+
+            <include
+                android:id="@+id/row_settings"
+                layout="@layout/profile_row" />
+
+            <include
+                android:id="@+id/row_help"
+                layout="@layout/profile_row" />
+
+            <include
+                android:id="@+id/row_terms"
+                layout="@layout/profile_row" />
+
+            <include
+                android:id="@+id/row_privacy"
+                layout="@layout/profile_row" />
+
+            <include
+                android:id="@+id/row_about"
+                layout="@layout/profile_row" />
+
+            <View
+                android:id="@+id/divider_logout"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="@dimen/spacing_xs"
+                android:background="@color/border" />
+
+            <include
+                android:id="@+id/row_logout"
+                layout="@layout/profile_row" />
+
+        </LinearLayout>
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/spacing_xxl" />
+
+    </LinearLayout>
+</ScrollView>

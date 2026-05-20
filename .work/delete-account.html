@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Akkauntni o'chirish — Soqit</title>
+<meta name="description" content="Soqit akkauntingizni o'chirish bo'yicha yo'l-yo'rig'i va so'rov yuborish formasi. O'zbek, rus va ingliz tillarida.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://soqit.uz/delete-account">
+<link rel="icon" type="image/png" sizes="32x32" href="https://img.soqit.uz/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="64x64" href="https://img.soqit.uz/favicon.png?v=2">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--g:#1a5c2e;--g2:#22773b;--gl:#e6f5eb;--bg:#f4f9f5;--brd:#c8e6d0;--t:#0a1a10;--t2:#2d5038;--t3:#7fa08a;--red:#e53e3e;--redbg:#fff5f5}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--t);line-height:1.65;padding:20px}
+.wrap{max-width:780px;margin:0 auto;background:#fff;border:1px solid var(--brd);border-radius:12px;padding:32px;box-shadow:0 2px 12px rgba(26,92,46,.06)}
+.head{display:flex;align-items:center;gap:12px;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--gl)}
+.head a{color:var(--g);text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;font-size:18px}
+.head img{height:36px}
+.lang-tabs{display:flex;gap:6px;background:var(--gl);border-radius:50px;padding:4px;margin-bottom:24px;position:sticky;top:10px;z-index:10}
+.lang-tab{flex:1;padding:8px 14px;border:none;background:none;border-radius:50px;font-family:inherit;font-size:13.5px;font-weight:700;color:var(--t2);cursor:pointer;transition:all .15s}
+.lang-tab.on{background:#fff;color:var(--g);box-shadow:0 2px 6px rgba(26,92,46,.15)}
+.lang-tab:hover:not(.on){color:var(--g)}
+.page{display:none}
+.page.on{display:block}
+h1{font-size:24px;color:var(--red);margin-bottom:4px;line-height:1.3}
+.intro{color:var(--t2);font-size:14.5px;margin-bottom:18px}
+h2{font-size:16px;color:var(--g);margin:22px 0 8px;padding-top:14px;border-top:1px dashed var(--gl);font-weight:700;letter-spacing:.3px}
+p{font-size:14.5px;color:var(--t2);margin-bottom:8px}
+ul{padding-left:22px;margin-bottom:10px}
+li{font-size:14.5px;color:var(--t2);margin-bottom:5px;line-height:1.6}
+.warn-box{background:var(--redbg);border-left:3px solid var(--red);padding:14px 16px;border-radius:6px;margin:14px 0;font-size:14px;color:var(--t2)}
+.tip-box{background:var(--gl);border-left:3px solid var(--g);padding:14px 16px;border-radius:6px;margin:14px 0}
+.tip-box ol{padding-left:22px}
+.tip-box li{margin-bottom:6px}
+.contact-box{background:var(--gl);border-left:3px solid var(--g);padding:14px 16px;border-radius:6px;margin:18px 0}
+.contact-box p{margin-bottom:6px}
+.contact-box a{color:var(--g);text-decoration:none;font-weight:600}
+.contact-box a:hover{text-decoration:underline}
+.form{margin-top:22px;padding:20px;border:1.5px solid var(--brd);border-radius:12px;background:#fafffa}
+.form h3{font-size:15px;color:var(--g);margin-bottom:14px;font-weight:700}
+.fg{margin-bottom:14px}
+.fl{display:block;font-size:12.5px;font-weight:700;margin-bottom:6px;color:var(--t2)}
+.fi{width:100%;padding:11px 14px;border:1.5px solid var(--brd);border-radius:10px;font-family:inherit;font-size:14px;color:var(--t);background:#fff;outline:none;transition:border-color .14s}
+.fi:focus{border-color:var(--g)}
+textarea.fi{resize:vertical;min-height:80px;line-height:1.55}
+.phone-row{display:flex;gap:7px}
+.phone-prefix{padding:11px 14px;background:var(--gl);border:1.5px solid var(--brd);border-radius:10px;font-weight:700;color:var(--t2)}
+.agree{display:flex;align-items:flex-start;gap:9px;margin:14px 0}
+.agree input{margin-top:3px;accent-color:var(--red);cursor:pointer;flex-shrink:0}
+.agree label{font-size:13px;color:var(--t2);line-height:1.55;cursor:pointer}
+.btn-submit{width:100%;padding:13px;background:var(--red);color:#fff;border:none;border-radius:50px;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;transition:background .15s}
+.btn-submit:hover:not(:disabled){background:#c0392b}
+.btn-submit:disabled{opacity:.5;cursor:not-allowed}
+.toast-ok{padding:14px;background:var(--gl);border:1.5px solid var(--g);border-radius:10px;color:var(--g);font-weight:600;font-size:14px;margin-top:14px;display:none}
+.toast-err{padding:14px;background:var(--redbg);border:1.5px solid var(--red);border-radius:10px;color:var(--red);font-weight:600;font-size:14px;margin-top:14px;display:none}
+.toast-ok.on,.toast-err.on{display:block}
+.foot{margin-top:30px;padding-top:18px;border-top:1px solid var(--gl);text-align:center;font-size:13px;color:var(--t3)}
+.foot a{color:var(--g);text-decoration:none;margin:0 8px}
+.foot a:hover{text-decoration:underline}
+@media (max-width:560px){
+  body{padding:12px}
+  .wrap{padding:22px 18px}
+  h1{font-size:21px}
+  .lang-tab{font-size:12.5px;padding:7px 8px}
+  .form{padding:16px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <a href="/"><img src="https://img.soqit.uz/logo.png" alt="Soqit" onerror="this.style.display='none'">Soqit</a>
+  </div>
+
+  <div class="lang-tabs" role="tablist">
+    <button class="lang-tab on" data-lang="uz" onclick="switchLang('uz')">🇺🇿 O'zbek</button>
+    <button class="lang-tab" data-lang="ru" onclick="switchLang('ru')">🇷🇺 Русский</button>
+    <button class="lang-tab" data-lang="en" onclick="switchLang('en')">🇬🇧 English</button>
+  </div>
+
+  <!-- ───────── UZBEK ───────── -->
+  <div class="page on" id="page-uz" lang="uz">
+    <h1>🗑 Soqit akkauntni o'chirish</h1>
+    <p class="intro">Bu sahifa Soqit akkauntingizni butunlay o'chirish uchun mo'ljallangan. Iltimos, e'tibor bilan o'qing.</p>
+
+    <div class="warn-box">
+      ⚠️ <strong>Diqqat:</strong> Akkaunt o'chirilgach <strong>qaytarib bo'lmaydi</strong>. Barcha e'lonlar, xabarlar va profil ma'lumotlari yo'qoladi.
+    </div>
+
+    <h2>1. Nima sodir bo'ladi?</h2>
+    <p><strong>Darhol o'chiriladi:</strong></p>
+    <ul>
+      <li>Profil ma'lumotlari (ism, telefon, shahar, bio)</li>
+      <li>Barcha e'lonlaringiz (rasmlar bilan birga)</li>
+      <li>Boshqa foydalanuvchilar bilan barcha xabar va so'rovlar</li>
+      <li>Sevimlilar va bildirishnomalar tarixi</li>
+    </ul>
+    <p><strong>90 kun saqlanadigan ma'lumotlar (xavfsizlik logs):</strong></p>
+    <ul>
+      <li>Server access loglari (qonuniy talab + antifraud)</li>
+      <li>Shikoyatlar tarixi (boshqa foydalanuvchilarni himoya qilish uchun)</li>
+    </ul>
+    <p>90 kun o'tgach bu loglar ham butunlay o'chiriladi.</p>
+
+    <h2>2. 2 ta yo'l mavjud</h2>
+
+    <div class="tip-box">
+      <strong>✅ Yo'l 1 — Ilova ichida (TAVSIYA):</strong>
+      <ol>
+        <li>Soqit ilovasini oching</li>
+        <li>📋 Profil ekraniga o'ting</li>
+        <li>⚙️ Sozlamalar (yoki "Mening profilim")</li>
+        <li>🗑 "Akkauntni o'chirish" tugmasini bosing</li>
+        <li>Tasdiqlang — akkaunt darhol o'chiriladi</li>
+      </ol>
+    </div>
+
+    <p><strong>✉️ Yo'l 2 — Web orqali so'rov yuborish (agar ilovaga kirib bo'lmasa):</strong></p>
+    <p>Quyidagi formani to'ldiring. Admin sizning so'rovingizni 24 soat ichida ko'rib chiqadi va akkauntni o'chiradi.</p>
+
+    <div class="form">
+      <h3>📨 O'chirish so'rovi yuborish</h3>
+      <div class="fg">
+        <label class="fl">Telefon raqamingiz</label>
+        <div class="phone-row">
+          <span class="phone-prefix">+998</span>
+          <input class="fi" id="dr-phone" type="tel" inputmode="numeric" placeholder="91 234 56 78" maxlength="12" autocomplete="tel-national">
+        </div>
+      </div>
+      <div class="fg">
+        <label class="fl">Sabab (ixtiyoriy)</label>
+        <textarea class="fi" id="dr-reason" maxlength="1000" placeholder="Nima uchun akkauntingizni o'chirmoqchisiz?"></textarea>
+      </div>
+      <div class="agree">
+        <input type="checkbox" id="dr-confirm">
+        <label for="dr-confirm">Men akkauntimni o'chirishni xohlayman va bu <strong>qaytarib bo'lmasligini</strong> tushunaman.</label>
+      </div>
+      <button class="btn-submit" id="dr-send" onclick="submitDelete()">So'rov yuborish</button>
+      <div class="toast-ok" id="dr-ok">✅ So'rov qabul qilindi. Admin 24 soat ichida akkauntingizni o'chiradi.</div>
+      <div class="toast-err" id="dr-err"></div>
+    </div>
+
+    <h2>3. Aloqa</h2>
+    <p>Savollar yoki yordam kerak bo'lsa:</p>
+    <div class="contact-box">
+      <p>📧 Email: <a href="mailto:qadriyatmedia@gmail.com">qadriyatmedia@gmail.com</a></p>
+      <p>💬 Telegram: <a href="https://t.me/soqit_uzadmin" target="_blank" rel="noopener">@soqit_uzadmin</a></p>
+      <p>🌐 Sayt: <a href="https://soqit.uz">https://soqit.uz</a></p>
+    </div>
+  </div>
+
+  <!-- ───────── RUSSIAN ───────── -->
+  <div class="page" id="page-ru" lang="ru">
+    <h1>🗑 Удаление аккаунта Soqit</h1>
+    <p class="intro">Эта страница предназначена для полного удаления вашего аккаунта Soqit. Пожалуйста, внимательно прочитайте.</p>
+
+    <div class="warn-box">
+      ⚠️ <strong>Внимание:</strong> После удаления аккаунт <strong>невозможно восстановить</strong>. Все объявления, сообщения и данные профиля будут утеряны.
+    </div>
+
+    <h2>1. Что произойдёт?</h2>
+    <p><strong>Удалится сразу:</strong></p>
+    <ul>
+      <li>Данные профиля (имя, телефон, город, био)</li>
+      <li>Все ваши объявления (вместе с фото)</li>
+      <li>Все сообщения и заявки с другими пользователями</li>
+      <li>История избранного и уведомлений</li>
+    </ul>
+    <p><strong>Хранится 90 дней (логи безопасности):</strong></p>
+    <ul>
+      <li>Серверные access-логи (юридическое требование + антифрод)</li>
+      <li>История жалоб (для защиты других пользователей)</li>
+    </ul>
+    <p>По истечении 90 дней эти логи также полностью удаляются.</p>
+
+    <h2>2. Доступны 2 способа</h2>
+
+    <div class="tip-box">
+      <strong>✅ Способ 1 — Внутри приложения (РЕКОМЕНДУЕТСЯ):</strong>
+      <ol>
+        <li>Откройте приложение Soqit</li>
+        <li>📋 Перейдите на экран профиля</li>
+        <li>⚙️ Настройки (или "Мой профиль")</li>
+        <li>🗑 Нажмите "Удалить аккаунт"</li>
+        <li>Подтвердите — аккаунт будет удалён немедленно</li>
+      </ol>
+    </div>
+
+    <p><strong>✉️ Способ 2 — Запрос через веб (если нет доступа к приложению):</strong></p>
+    <p>Заполните форму ниже. Администратор обработает ваш запрос в течение 24 часов.</p>
+
+    <div class="form">
+      <h3>📨 Отправить запрос на удаление</h3>
+      <div class="fg">
+        <label class="fl">Ваш номер телефона</label>
+        <div class="phone-row">
+          <span class="phone-prefix">+998</span>
+          <input class="fi" id="dr-phone-ru" type="tel" inputmode="numeric" placeholder="91 234 56 78" maxlength="12" autocomplete="tel-national">
+        </div>
+      </div>
+      <div class="fg">
+        <label class="fl">Причина (необязательно)</label>
+        <textarea class="fi" id="dr-reason-ru" maxlength="1000" placeholder="Почему вы хотите удалить свой аккаунт?"></textarea>
+      </div>
+      <div class="agree">
+        <input type="checkbox" id="dr-confirm-ru">
+        <label for="dr-confirm-ru">Я хочу удалить свой аккаунт и понимаю, что это <strong>нельзя отменить</strong>.</label>
+      </div>
+      <button class="btn-submit" id="dr-send-ru" onclick="submitDelete()">Отправить запрос</button>
+      <div class="toast-ok" id="dr-ok-ru">✅ Запрос принят. Администратор удалит ваш аккаунт в течение 24 часов.</div>
+      <div class="toast-err" id="dr-err-ru"></div>
+    </div>
+
+    <h2>3. Контакты</h2>
+    <p>Вопросы или нужна помощь:</p>
+    <div class="contact-box">
+      <p>📧 Email: <a href="mailto:qadriyatmedia@gmail.com">qadriyatmedia@gmail.com</a></p>
+      <p>💬 Telegram: <a href="https://t.me/soqit_uzadmin" target="_blank" rel="noopener">@soqit_uzadmin</a></p>
+      <p>🌐 Сайт: <a href="https://soqit.uz">https://soqit.uz</a></p>
+    </div>
+  </div>
+
+  <!-- ───────── ENGLISH ───────── -->
+  <div class="page" id="page-en" lang="en">
+    <h1>🗑 Delete Soqit Account</h1>
+    <p class="intro">This page is for completely deleting your Soqit account. Please read carefully.</p>
+
+    <div class="warn-box">
+      ⚠️ <strong>Warning:</strong> Once deleted, the account <strong>cannot be recovered</strong>. All listings, messages, and profile data will be lost.
+    </div>
+
+    <h2>1. What happens?</h2>
+    <p><strong>Deleted immediately:</strong></p>
+    <ul>
+      <li>Profile data (name, phone, city, bio)</li>
+      <li>All your listings (including photos)</li>
+      <li>All messages and requests with other users</li>
+      <li>Favorites and notifications history</li>
+    </ul>
+    <p><strong>Retained for 90 days (security logs):</strong></p>
+    <ul>
+      <li>Server access logs (legal requirement + anti-fraud)</li>
+      <li>Reports history (to protect other users)</li>
+    </ul>
+    <p>After 90 days, these logs are also fully deleted.</p>
+
+    <h2>2. Two options available</h2>
+
+    <div class="tip-box">
+      <strong>✅ Option 1 — In-app (RECOMMENDED):</strong>
+      <ol>
+        <li>Open the Soqit app</li>
+        <li>📋 Go to your Profile screen</li>
+        <li>⚙️ Settings (or "My profile")</li>
+        <li>🗑 Tap "Delete account"</li>
+        <li>Confirm — your account will be deleted immediately</li>
+      </ol>
+    </div>
+
+    <p><strong>✉️ Option 2 — Request via web (if you can't access the app):</strong></p>
+    <p>Fill out the form below. The administrator will process your request within 24 hours.</p>
+
+    <div class="form">
+      <h3>📨 Send deletion request</h3>
+      <div class="fg">
+        <label class="fl">Your phone number</label>
+        <div class="phone-row">
+          <span class="phone-prefix">+998</span>
+          <input class="fi" id="dr-phone-en" type="tel" inputmode="numeric" placeholder="91 234 56 78" maxlength="12" autocomplete="tel-national">
+        </div>
+      </div>
+      <div class="fg">
+        <label class="fl">Reason (optional)</label>
+        <textarea class="fi" id="dr-reason-en" maxlength="1000" placeholder="Why do you want to delete your account?"></textarea>
+      </div>
+      <div class="agree">
+        <input type="checkbox" id="dr-confirm-en">
+        <label for="dr-confirm-en">I want to delete my account and understand that this <strong>cannot be undone</strong>.</label>
+      </div>
+      <button class="btn-submit" id="dr-send-en" onclick="submitDelete()">Send request</button>
+      <div class="toast-ok" id="dr-ok-en">✅ Request received. The administrator will delete your account within 24 hours.</div>
+      <div class="toast-err" id="dr-err-en"></div>
+    </div>
+
+    <h2>3. Contact</h2>
+    <p>Questions or need help:</p>
+    <div class="contact-box">
+      <p>📧 Email: <a href="mailto:qadriyatmedia@gmail.com">qadriyatmedia@gmail.com</a></p>
+      <p>💬 Telegram: <a href="https://t.me/soqit_uzadmin" target="_blank" rel="noopener">@soqit_uzadmin</a></p>
+      <p>🌐 Website: <a href="https://soqit.uz">https://soqit.uz</a></p>
+    </div>
+  </div>
+
+  <div class="foot">
+    <a href="/">Bosh sahifa</a> ·
+    <a href="/privacy">Maxfiylik siyosati</a> ·
+    <a href="/terms">Foydalanish shartlari</a> ·
+    <a href="mailto:qadriyatmedia@gmail.com">Aloqa</a>
+  </div>
+</div>
+
+<script>
+var currentLang = 'uz';
+function switchLang(lang){
+  if(['uz','ru','en'].indexOf(lang)===-1)lang='uz';
+  currentLang = lang;
+  var tabs=document.querySelectorAll('.lang-tab');
+  for(var i=0;i<tabs.length;i++){
+    tabs[i].classList.toggle('on', tabs[i].getAttribute('data-lang')===lang);
+  }
+  var pages=document.querySelectorAll('.page');
+  for(var j=0;j<pages.length;j++){
+    pages[j].classList.toggle('on', pages[j].id==='page-'+lang);
+  }
+  document.documentElement.lang=lang;
+  try{localStorage.setItem('soqit_delete_lang',lang);}catch(e){}
+  if(history.replaceState)history.replaceState(null,'','#'+lang);
+  window.scrollTo(0,0);
+}
+(function init(){
+  var lang='uz';
+  var hash=(location.hash||'').replace('#','').toLowerCase();
+  if(['uz','ru','en'].indexOf(hash)!==-1)lang=hash;
+  else{
+    try{var saved=localStorage.getItem('soqit_delete_lang');if(saved&&['uz','ru','en'].indexOf(saved)!==-1)lang=saved;}catch(e){}
+    if(lang==='uz'){
+      var n=(navigator.language||'').toLowerCase();
+      if(n.indexOf('ru')===0)lang='ru';
+      else if(n.indexOf('en')===0)lang='en';
+    }
+  }
+  switchLang(lang);
+})();
+
+function suffix(){return currentLang==='uz'?'':('-'+currentLang);}
+function val(idBase){var el=document.getElementById(idBase+suffix());return el?el.value:'';}
+function elById(idBase){return document.getElementById(idBase+suffix());}
+
+function submitDelete(){
+  var phone=(val('dr-phone')||'').replace(/\D/g,'');
+  var reason=(val('dr-reason')||'').trim();
+  var confirmEl=elById('dr-confirm');
+  var sendBtn=elById('dr-send');
+  var okBox=elById('dr-ok');
+  var errBox=elById('dr-err');
+  if(okBox)okBox.className='toast-ok';
+  if(errBox){errBox.className='toast-err';errBox.textContent='';}
+  if(phone.length<9){
+    var msg=currentLang==='uz'?"To'g'ri telefon raqam kiriting":currentLang==='ru'?"Введите правильный номер телефона":"Enter a valid phone number";
+    if(errBox){errBox.textContent=msg;errBox.className='toast-err on';}
+    return;
+  }
+  if(!confirmEl||!confirmEl.checked){
+    var msg2=currentLang==='uz'?"Tasdiqlash katakchasini belgilang":currentLang==='ru'?"Отметьте чекбокс подтверждения":"Please check the confirmation box";
+    if(errBox){errBox.textContent=msg2;errBox.className='toast-err on';}
+    return;
+  }
+  if(sendBtn){sendBtn.disabled=true;sendBtn.textContent=currentLang==='uz'?"Yuborilmoqda...":currentLang==='ru'?"Отправка...":"Sending...";}
+  var xhr=new XMLHttpRequest();
+  xhr.open('POST','/api/account/delete-request',true);
+  xhr.setRequestHeader('Content-Type','application/json');
+  xhr.onload=function(){
+    if(sendBtn){sendBtn.disabled=false;sendBtn.textContent=currentLang==='uz'?"So'rov yuborish":currentLang==='ru'?"Отправить запрос":"Send request";}
+    var d={};try{d=JSON.parse(xhr.responseText||'{}');}catch(e){}
+    if(xhr.status===200&&d.ok){
+      if(okBox)okBox.className='toast-ok on';
+      if(confirmEl)confirmEl.checked=false;
+      var phEl=elById('dr-phone');if(phEl)phEl.value='';
+      var rEl=elById('dr-reason');if(rEl)rEl.value='';
+    }else{
+      var em=d.error||(currentLang==='uz'?"Xatolik. Qayta urinib ko'ring":currentLang==='ru'?"Ошибка. Попробуйте снова":"Error. Please try again");
+      if(errBox){errBox.textContent=em;errBox.className='toast-err on';}
+    }
+  };
+  xhr.onerror=function(){
+    if(sendBtn){sendBtn.disabled=false;sendBtn.textContent=currentLang==='uz'?"So'rov yuborish":currentLang==='ru'?"Отправить запрос":"Send request";}
+    var em3=currentLang==='uz'?"Tarmoq xatosi":currentLang==='ru'?"Ошибка сети":"Network error";
+    if(errBox){errBox.textContent=em3;errBox.className='toast-err on';}
+  };
+  xhr.send(JSON.stringify({phone:'998'+phone,reason:reason,language:currentLang}));
+}
+
+// Faqat raqamlar — phone input
+['dr-phone','dr-phone-ru','dr-phone-en'].forEach(function(id){
+  var el=document.getElementById(id);
+  if(el)el.addEventListener('input',function(){this.value=this.value.replace(/\D/g,'');});
+});
+</script>
+</body>
+</html>

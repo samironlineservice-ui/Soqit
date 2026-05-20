@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Soqit</string>
+    <string name="app_tagline">Berganingiz sizniki!</string>
+    <string name="version">v…</string>
+    <string name="skeleton_ready">Skelet tayyor</string>
+
+    <!-- Onboarding -->
+    <string name="onboard_skip">O\'tkazib yuborish</string>
+    <string name="onboard_next">Keyingi</string>
+    <string name="onboard_start">Boshlash</string>
+    <string-array name="onboard_titles">
+        <item>Bepul ber, bepul ol</item>
+        <item>Topgin, yoz, ol</item>
+        <item>SMS bilan tasdiqlanadi</item>
+    </string-array>
+    <string-array name="onboard_descs">
+        <item>Soqit — O\'zbekistonning birinchi bepul buyum almashish platformasi</item>
+        <item>Sizga kerak narsani toping va beruvchi bilan suhbatlashing</item>
+        <item>Xavfsizlik birinchi o\'rinda. Faqat haqiqiy foydalanuvchilar</item>
+    </string-array>
+
+    <!-- Common -->
+    <string name="back">Orqaga</string>
+    <string name="cancel">Bekor</string>
+    <string name="logout">Chiqish</string>
+    <string name="coming_soon">Tez kunda…</string>
+    <string name="sending">Yuborilmoqda…</string>
+
+    <!-- Login -->
+    <string name="login_welcome">Xush kelibsiz!</string>
+    <string name="login_subtitle">Soqit\'ga kiring</string>
+    <string name="login_phone_hint">Telefon raqam</string>
+    <string name="login_password_hint">Parol</string>
+    <string name="login_button">Kirish</string>
+    <string name="login_forgot">Parolni unutdingizmi?</string>
+    <string name="login_no_account">Hisobingiz yo\'qmi? </string>
+    <string name="login_register_link">Ro\'yxatdan o\'ting</string>
+
+    <!-- Register form -->
+    <string name="register_title">Ro\'yxatdan o\'tish</string>
+    <string name="register_subtitle">Soqit\'ga qo\'shiling, hammasi bepul</string>
+    <string name="reg_name_hint">Ism va familiya</string>
+    <string name="reg_city_hint">Shaharni tanlang</string>
+    <string name="reg_password2_hint">Parolni tasdiqlang</string>
+    <string name="reg_agree">Foydalanish shartlari va Maxfiylik siyosati bilan roziman</string>
+    <string name="btn_get_sms">SMS kod olish</string>
+    <string name="reg_have_account">Hisobingiz bormi? </string>
+    <string name="reg_login_link">Kiring</string>
+
+    <!-- Auth — Google sign-in (hozirda disabled, UI tayyorgarlik) -->
+    <string name="auth_or">yoki</string>
+    <string name="auth_google_btn">Google bilan kirish</string>
+    <string name="auth_google_soon">Tez orada qo\'shiladi</string>
+    <string name="auth_google_badge">TEZ ORADA</string>
+
+    <!-- UGC: Report + Block (Google Play talabi) -->
+    <string name="report_action">🚩 Shikoyat qilish</string>
+    <string name="block_action">🚫 Foydalanuvchini bloklash</string>
+    <string name="unblock_action">Blokdan chiqarish</string>
+    <string name="report_dialog_title">Shikoyat sababi</string>
+    <string name="report_dialog_send">Yuborish</string>
+    <string name="report_description_hint">Qo\'shimcha izoh (ixtiyoriy)</string>
+    <string name="report_reason_spam">Spam yoki yolg\'on ma\'lumot</string>
+    <string name="report_reason_fraud">Firibgarlik</string>
+    <string name="report_reason_inappropriate">Nomaqbul kontent</string>
+    <string name="report_reason_fake">Soxta e\'lon</string>
+    <string name="report_reason_other">Boshqa</string>
+    <string name="report_success_toast">Shikoyat qabul qilindi. Tekshirib chiqamiz.</string>
+    <string name="block_confirm_title">Bloklashni tasdiqlang</string>
+    <string name="block_confirm_message">%1$s bloklasangiz, uning e\'lonlari va xabarlari ko\'rinmay qoladi. Davom etamiz?</string>
+    <string name="block_success_toast">Foydalanuvchi bloklandi</string>
+    <string name="unblock_success_toast">Blok yechildi</string>
+    <string name="blocked_users_title">Bloklangan foydalanuvchilar</string>
+    <string name="blocked_users_empty">Hech kim bloklanmagan</string>
+    <string name="profile_blocked_users">Bloklangan foydalanuvchilar</string>
+    <string name="action_more">Boshqa</string>
+
+    <!-- Image source chooser (e'lon qo'shganda) -->
+    <string name="image_source_title">Rasm qaerdan?</string>
+    <string name="image_source_camera">📷 Kameradan olish</string>
+    <string name="image_source_gallery">🖼 Galereyadan tanlash</string>
+
+    <!-- User profile (boshqa foydalanuvchini ko'rish) -->
+    <string name="user_profile_title">Foydalanuvchi profili</string>
+    <string name="user_profile_chat_btn">Xabar yozish</string>
+    <string name="user_profile_joined">A\'zo bo\'lgan: %1$s</string>
+    <string name="stat_rating">Reyting</string>
+    <string name="unknown_city">Noma\'lum</string>
+
+    <!-- Forgot password -->
+    <string name="forgot_title">Parolni qaytarish</string>
+    <string name="forgot_subtitle">Telefon raqamingizni kiriting — SMS kod yuboramiz</string>
+    <string name="forgot_subtitle_otp">SMS kodni kiriting</string>
+    <string name="forgot_subtitle_pw">Yangi parolni kiriting</string>
+    <string name="forgot_btn_send">SMS kod olish</string>
+    <string name="forgot_btn_verify">Kodni tasdiqlash</string>
+    <string name="forgot_btn_reset">Parolni yangilash</string>
+    <string name="forgot_pw_hint">Yangi parol</string>
+    <string name="forgot_back_login">Kirish ekraniga qaytish</string>
+    <string name="forgot_success">Parol yangilandi! Xush kelibsiz!</string>
+
+    <!-- City picker -->
+    <string name="city_pick_viloyat">Viloyat tanlang</string>
+
+    <!-- OTP -->
+    <string name="otp_title">SMS kod</string>
+    <string name="otp_sent_to">%1$s raqamiga kod yuborildi</string>
+    <string name="otp_enter_6">6 xonali kodni kiriting</string>
+    <string name="otp_expires_in">Kod %1$d:%2$02d ichida amal qiladi</string>
+    <string name="otp_expired">Kod muddati tugadi</string>
+    <string name="otp_resend">Qayta yuborish</string>
+    <string name="otp_resend_wait">Qayta yuborish (%1$ds)</string>
+    <string name="otp_verify">Tasdiqlash</string>
+
+    <!-- Mehmon / login holat -->
+    <string name="guest_mode">Mehmon rejimi</string>
+    <string name="greeting">Salom, %1$s!</string>
+    <string name="welcome_back">Xush kelibsiz, %1$s!</string>
+    <string name="logout_confirm_title">Chiqishni tasdiqlang</string>
+    <string name="logout_confirm_msg">Hisobingizdan chiqmoqchimisiz?</string>
+
+    <!-- Error -->
+    <string name="error_phone_invalid">Telefon raqam noto\'g\'ri</string>
+    <string name="error_password_short">Parol kamida 6 belgi bo\'lishi kerak</string>
+    <string name="error_network">Tarmoq bilan aloqa yo\'q</string>
+    <string name="error_unknown">Xatolik yuz berdi</string>
+    <string name="main_placeholder_msg">Bosh sahifa keyingi qadamda quriladi</string>
+    <string name="nav_home">Bosh sahifa</string>
+    <string name="nav_chat">Suhbat</string>
+    <string name="nav_favorites">Sevimli</string>
+    <string name="nav_profile">Profil</string>
+    <string name="fab_add_desc">E\'lon qo\'shish</string>
+    <string name="action_search">Qidiruv</string>
+    <string name="action_notifications">Bildirishnomalar</string>
+    <string name="drawer_open">Menu ochish</string>
+    <string name="drawer_close">Menu yopish</string>
+    <string name="menu_categories">Kategoriyalar</string>
+    <string name="menu_language">Til</string>
+    <string name="menu_contact">Aloqa</string>
+    <string name="menu_terms">Foydalanish shartlari</string>
+    <string name="menu_privacy">Maxfiylik siyosati</string>
+    <string name="login_wall_title">Avval kiring</string>
+    <string name="login_wall_post">E\'lon qo\'shish uchun ro\'yxatdan o\'tish kerak.</string>
+    <string name="login_wall_chat">Suhbat uchun ro\'yxatdan o\'tish kerak.</string>
+    <string name="login_wall_favorite">Sevimli belgilash uchun ro\'yxatdan o\'ting.</string>
+    <string name="phone_with_prefix">+998 %1$s</string>
+    <string name="tap_to_login">Bosib tizimga kiring</string>
+    <string name="tap_to_logout">Bosib chiqing</string>
+    <string name="home_placeholder_msg">Qidiruv, kategoriyalar va e\'lonlar — Qadam 5.2\'da</string>
+    <string name="search_hint">Nima qidiryapsiz?</string>
+    <string name="latest_items">So\'nggi e\'lonlar</string>
+    <string name="no_items">E\'lonlar topilmadi</string>
+    <string name="badge_free">BEPUL</string>
+    <string name="cat_mebel">Mebel</string>
+    <string name="cat_kiyim">Kiyim</string>
+    <string name="cat_texnika">Texnika</string>
+    <string name="cat_kitob">Kitob</string>
+    <string name="cat_bolalar">Bolalar</string>
+    <string name="cat_uy_jihozi">Uy jihozi</string>
+    <string name="cat_osimlik">O\'simlik</string>
+    <string name="cat_sport">Sport</string>
+    <string name="cat_oshxona">Oshxona</string>
+    <string name="cat_asbob">Asbob</string>
+    <string name="cat_sanat">San\'at</string>
+    <string name="cat_boshqa">Boshqa</string>
+    <string name="action_share">Ulashish</string>
+    <string name="share_text">%1$s — Soqit.uz da bepul!
+%2$s</string>
+    <string name="detail_section_description">TAVSIF</string>
+    <string name="detail_section_seller">BERUVCHI</string>
+    <string name="detail_seller_role">Soqit qiluvchisi</string>
+    <string name="detail_no_description">Tavsif yo\'q</string>
+    <string name="detail_btn_message">Xabar yuborish</string>
+    <string name="detail_btn_call">Qo\'ng\'iroq</string>
+    <string name="fav_added">Sevimliga qo\'shildi</string>
+    <string name="fav_removed">Sevimlidan olib tashlandi</string>
+    <string name="call_seller_title">Beruvchining telefoni</string>
+    <string name="action_call">Qo\'ng\'iroq</string>
+    <string name="action_copy">Nusxa olish</string>
+    <string name="copied">Nusxa olindi</string>
+    <string name="error_phone_unavailable">Telefon raqam mavjud emas</string>
+    <string name="time_just_now">Hozirgina</string>
+    <string name="time_minutes_ago">%1$d daq oldin</string>
+    <string name="time_hours_ago">%1$d soat oldin</string>
+    <string name="time_days_ago">%1$d kun oldin</string>
+    <string name="login_wall_phone">Telefon raqamni ko\'rish uchun ro\'yxatdan o\'tish kerak.</string>
+    <string name="chat_guest_title">Suhbatlar uchun kiring</string>
+    <string name="chat_guest_sub">Tizimga kirgan foydalanuvchilar suhbatlasha oladi</string>
+    <string name="chat_empty_title">Hali xabarlar yo\'q</string>
+    <string name="chat_empty_sub">E\'lonni ochib, beruvchiga yozing</string>
+    <string name="chat_empty_conversation">Hali bu suhbat bo\'sh</string>
+    <string name="chat_send_hint">Xabar yozing...</string>
+    <string name="chat_send">Yuborish</string>
+    <string-array name="chat_quick_replies">
+        <item>Hali bormi?</item>
+        <item>Qachon olsam bo&#8217;ladi?</item>
+        <item>Joyini aniqroq?</item>
+    </string-array>
+    <string name="post_title">E\'lon qo\'shish</string>
+    <string name="post_step1_question">Qaysi kategoriya?</string>
+    <string name="post_step1_hint">E\'loningizga eng mos kategoriyani tanlang</string>
+    <string name="post_form_photos">Rasmlar</string>
+    <string name="post_form_photos_hint">Birinchi rasm asosiy bo\'ladi (1-10 ta)</string>
+    <string name="post_form_title">Sarlavha</string>
+    <string name="post_form_desc">Tavsif (ixtiyoriy)</string>
+    <string name="post_add_photo">Qo\'shish</string>
+    <string name="post_btn_edit">Tahrirlash</string>
+    <string name="post_btn_submit">Joylashtirish</string>
+    <string name="post_preview_confirm">Hammasi to\'g\'rimi?</string>
+    <string name="post_compressing">Rasm tayyorlanmoqda...</string>
+    <string name="post_compress_error">Rasmni yuklab bo\'lmadi</string>
+    <string name="post_err_no_image">Kamida bitta rasm qo\'shing</string>
+    <string name="post_max_images">Ko\'pi bilan %1$d ta rasm</string>
+    <string name="post_err_title">Sarlavha kamida 3 belgi bo\'lishi kerak</string>
+    <string name="post_err_city">Shaharni tanlang</string>
+    <string name="post_success">✓ E\'loningiz qabul qilindi!</string>
+    <string name="profile_edit">Tahrirlash</string>
+    <string name="profile_my_items">Mening e\'lonlarim</string>
+    <string name="profile_favorites">Sevimli e\'lonlar</string>
+    <string name="profile_chats">Suhbatlar</string>
+    <string name="profile_settings">Sozlamalar</string>
+    <string name="profile_terms">Foydalanish shartlari</string>
+    <string name="profile_guest_cta">Soqit\'dan to\'liq foydalanish uchun ro\'yxatdan o\'ting</string>
+    <string name="profile_guest_title">Soqit\'ga xush kelibsiz!</string>
+    <string name="profile_guest_subtitle">Bepul almashing, kerakli narsalar toping</string>
+    <string name="profile_guest_btn">Kirish yoki ro\'yxatdan o\'ting</string>
+    <string name="profile_help">Yordam</string>
+    <string name="profile_privacy">Maxfiylik siyosati</string>
+    <string name="profile_about">Ilova haqida</string>
+    <string name="edit_section_basic">Asosiy ma\'lumotlar</string>
+    <string name="edit_section_about">Qo\'shimcha ma\'lumot</string>
+    <string name="edit_basic_immutable">Ism, telefon va shaharni o\'zgartirib bo\'lmaydi</string>
+    <string name="edit_age">Yoshi</string>
+    <string name="edit_gender_male">Erkak</string>
+    <string name="edit_gender_female">Ayol</string>
+    <string name="edit_job">Kasb yoki soha</string>
+    <string name="edit_bio">O\'zingiz haqingizda</string>
+    <string name="edit_save">Saqlash</string>
+    <string name="edit_saved">Saqlandi!</string>
+    <string name="settings_about">Ilova haqida</string>
+    <string name="settings_version">Versiya</string>
+    <string name="settings_contact">Aloqa</string>
+    <string name="settings_contact_email">qadriyatmedia@gmail.com</string>
+    <string name="my_empty_title">Hali e\'lon qo\'ymadingiz</string>
+    <string name="my_empty_sub">Birinchi e\'loningizni qo\'shing va boshqalarga foydali bo\'ling</string>
+    <string name="my_empty_btn">+ Birinchi e\'lon</string>
+    <string name="fav_empty_title">Hali sevimli yo\'q</string>
+    <string name="fav_empty_sub">E\'lon detaliga o\'tib yurakcha tugmasini bosing</string>
+    <string name="action_edit">Tahrirlash</string>
+    <string name="action_delete">O\'chirish</string>
+    <string name="delete_confirm_title">E\'lonni o\'chirish</string>
+    <string name="delete_confirm_msg">"%1$s" e\'lonini o\'chirmoqchimisiz? Bu amalni qaytarib bo\'lmaydi.</string>
+    <string name="deleted">O\'chirildi</string>
+    <string name="retry">Qayta urinish</string>
+    <string name="edit_item_title">E\'lonni tahrirlash</string>
+    <string name="edit_item_success">✓ Yangilandi!</string>
+    <string name="menu_about">Biz haqimizda</string>
+    <string name="menu_rules">Qoidalar</string>
+    <string name="menu_safety">Xavfsizlik</string>
+    <string name="info_terms_default"><h3>Foydalanish shartlari</h3><p>Soqit — bepul buyum almashish platformasi. Quyidagi qoidalarga rioya qilishingizni so\'raymiz:</p><ul><li>Faqat o\'zingizga tegishli narsalarni e\'lon qilishingiz mumkin.</li><li>Pul evaziga sotish mumkin emas — barcha buyumlar BEPUL.</li><li>To\'g\'ri va to\'liq ma\'lumot ko\'rsating.</li><li>Boshqalarga hurmat bilan munosabatda bo\'ling.</li><li>Qonunga zid yoki xavfli buyumlarni e\'lon qilmang.</li></ul><p>Qoidalarni buzgan foydalanuvchilar bloklanadi.</p></string>
+    <string name="info_privacy_default"><h3>Maxfiylik siyosati</h3><p>Sizning shaxsiy ma\'lumotlaringiz biz uchun muhim. Biz quyidagilarga amal qilamiz:</p><ul><li>Ma\'lumotlaringiz uchinchi shaxslarga sotilmaydi.</li><li>Telefon raqam faqat ro\'yxatdan o\'tgan foydalanuvchilarga ko\'rinadi.</li><li>SMS kod faqat tasdiqlash uchun ishlatiladi.</li><li>Suhbatlaringiz xavfsiz saqlanadi va boshqalarga ko\'rsatilmaydi.</li></ul><p>Savollar bo\'lsa: qadriyatmedia@gmail.com</p></string>
+    <string name="info_about_default"><h3>Soqit haqida</h3><p>Soqit — O\'zbekistondagi birinchi bepul buyum almashish platformasi.</p><p>Bizning maqsadimiz: foydalanilmaydigan narsalarga ikkinchi hayot berish va ehtiyojmandlarga yordam berish.</p><p><strong>Berganingiz sizniki!</strong></p></string>
+    <string name="info_rules_default"><h3>Qoidalar</h3><ul><li>Faqat bepul beriladigan narsalar</li><li>To\'g\'ri va aniq tavsif</li><li>Sifatli rasmlar</li><li>Hurmat bilan munosabat</li></ul></string>
+    <string name="info_safety_default"><h3>Xavfsizlik</h3><p>Avtoriteti tomondan to\'lov qilingan har qanday so\'rovni rad eting. Soqit\'da hech qachon pul tolanmaydi — barcha narsa BEPUL.</p><ul><li>Hech qachon pul o\'tkazmang.</li><li>Ochiq joyda uchrashing.</li><li>Shubhali xabarlarni admin\'ga xabar bering.</li></ul></string>
+    <string name="stat_listings">E\'lonlar</string>
+    <string name="stat_favorites">Sevimli</string>
+    <string name="stat_chats">Suhbatlar</string>
+    <string name="banner_welcome_title">🎁 Xush kelibsiz!</string>
+    <string name="banner_welcome_sub">Birinchi e\'loningizni qo\'shing va savobga ega bo\'ling</string>
+    <string name="banner_books_title">Kitoblar to\'plami</string>
+    <string name="banner_books_sub">O\'zingizdan ortiqcha kitoblarni boshqalarga bering</string>
+    <string name="banner_furniture_title">Mebel — eng faol bo\'lim</string>
+    <string name="banner_furniture_sub">Yangi e\'lonlarni hozir ko\'ring</string>
+    <string name="no_notifications_msg">Hozircha yangi xabar yo\'q. Bildirishnomalar tizimi keyingi yangilanishlarda ishga tushadi.</string>
+    <string name="ok">OK</string>
+    <string name="settings_contact_telegram">@soqit_uzadmin</string>
+    <string name="notifications_title">Bildirishnomalar</string>
+    <string name="notifications_empty_title">Bildirishnomalar yo\'q</string>
+    <string name="notifications_empty_sub">Yangi xabarlar va e\'lonlar haqida bildirishnomalar shu yerda ko\'rinadi</string>
+    <string name="notif_mark_all_read">Hammasini o\'qildi belgilash</string>
+    <string name="notif_all_read_done">Hammasi o\'qildi deb belgilandi</string>
+
+    <!-- Error handling polish -->
+    <string name="error_offline">Internet yo\'q. Aloqani tekshirib, qaytadan urining.</string>
+    <string name="error_server">Server javob bermayapti. Bir oz keyin urinib ko\'ring.</string>
+    <string name="error_timeout">Internet sekin. Yana urinaymi?</string>
+    <string name="action_retry">Qaytadan urinish</string>
+    <string name="updated_toast">Yangilandi</string>
+</resources>

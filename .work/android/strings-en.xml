@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Soqit</string>
+    <string name="app_tagline">What you give comes back</string>
+    <string name="version">v…</string>
+    <string name="skeleton_ready">Skeleton ready</string>
+
+    <string name="onboard_skip">Skip</string>
+    <string name="onboard_next">Next</string>
+    <string name="onboard_start">Start</string>
+    <string-array name="onboard_titles">
+        <item>Give and receive — free</item>
+        <item>Find, message, pick up</item>
+        <item>Verified by SMS</item>
+    </string-array>
+    <string-array name="onboard_descs">
+        <item>Soqit — Uzbekistan\'s first free item-sharing platform</item>
+        <item>Find what you need and chat with the giver</item>
+        <item>Safety first. Real users only</item>
+    </string-array>
+
+    <string name="back">Back</string>
+    <string name="cancel">Cancel</string>
+    <string name="logout">Logout</string>
+    <string name="coming_soon">Coming soon…</string>
+    <string name="sending">Sending…</string>
+
+    <string name="login_welcome">Welcome back!</string>
+    <string name="login_subtitle">Sign in to Soqit</string>
+    <string name="login_phone_hint">Phone number</string>
+    <string name="login_password_hint">Password</string>
+    <string name="login_button">Sign in</string>
+    <string name="login_forgot">Forgot password?</string>
+    <string name="login_no_account">No account? </string>
+    <string name="login_register_link">Register</string>
+
+    <string name="register_title">Register</string>
+    <string name="register_subtitle">Join Soqit, everything is free</string>
+    <string name="reg_name_hint">Full name</string>
+    <string name="reg_city_hint">Select city</string>
+    <string name="reg_password2_hint">Confirm password</string>
+    <string name="reg_agree">I agree to the Terms and Privacy Policy</string>
+    <string name="btn_get_sms">Get SMS code</string>
+    <string name="reg_have_account">Already have an account? </string>
+    <string name="reg_login_link">Sign in</string>
+
+    <string name="auth_or">or</string>
+    <string name="auth_google_btn">Sign in with Google</string>
+    <string name="auth_google_soon">Coming soon</string>
+    <string name="auth_google_badge">SOON</string>
+
+    <string name="profile_guest_title">Welcome to Soqit!</string>
+    <string name="profile_guest_subtitle">Exchange freely, find what you need</string>
+    <string name="profile_guest_btn">Sign in or register</string>
+    <string name="profile_help">Help</string>
+    <string name="profile_privacy">Privacy policy</string>
+    <string name="profile_about">About the app</string>
+
+    <string name="report_action">🚩 Report</string>
+    <string name="block_action">🚫 Block user</string>
+    <string name="unblock_action">Unblock</string>
+    <string name="report_dialog_title">Report reason</string>
+    <string name="report_dialog_send">Send</string>
+    <string name="report_description_hint">Additional comment (optional)</string>
+    <string name="report_reason_spam">Spam or false information</string>
+    <string name="report_reason_fraud">Fraud</string>
+    <string name="report_reason_inappropriate">Inappropriate content</string>
+    <string name="report_reason_fake">Fake listing</string>
+    <string name="report_reason_other">Other</string>
+    <string name="report_success_toast">Report received. We will review it.</string>
+    <string name="block_confirm_title">Confirm block</string>
+    <string name="block_confirm_message">If you block %1$s, their listings and messages will be hidden. Continue?</string>
+    <string name="block_success_toast">User blocked</string>
+    <string name="unblock_success_toast">User unblocked</string>
+    <string name="blocked_users_title">Blocked users</string>
+    <string name="blocked_users_empty">No one blocked</string>
+    <string name="profile_blocked_users">Blocked users</string>
+    <string name="action_more">More</string>
+
+    <string name="image_source_title">Photo source</string>
+    <string name="image_source_camera">📷 Take a photo</string>
+    <string name="image_source_gallery">🖼 Choose from gallery</string>
+
+    <string name="user_profile_title">User profile</string>
+    <string name="user_profile_chat_btn">Send message</string>
+    <string name="user_profile_joined">Joined: %1$s</string>
+    <string name="stat_rating">Rating</string>
+    <string name="unknown_city">Not specified</string>
+
+    <string name="forgot_title">Reset password</string>
+    <string name="forgot_subtitle">Enter your phone number — we will send an SMS code</string>
+    <string name="forgot_subtitle_otp">Enter the SMS code</string>
+    <string name="forgot_subtitle_pw">Enter your new password</string>
+    <string name="forgot_btn_send">Get SMS code</string>
+    <string name="forgot_btn_verify">Verify code</string>
+    <string name="forgot_btn_reset">Update password</string>
+    <string name="forgot_pw_hint">New password</string>
+    <string name="forgot_back_login">Back to sign in</string>
+    <string name="forgot_success">Password updated! Welcome back!</string>
+
+    <string name="city_pick_viloyat">Select region</string>
+
+    <string name="otp_title">SMS code</string>
+    <string name="otp_sent_to">Code sent to %1$s</string>
+    <string name="otp_enter_6">Enter the 6-digit code</string>
+    <string name="otp_expires_in">Code valid for %1$d:%2$02d</string>
+    <string name="otp_expired">Code expired</string>
+    <string name="otp_resend">Resend</string>
+    <string name="otp_resend_wait">Resend (%1$ds)</string>
+    <string name="otp_verify">Verify</string>
+
+    <string name="guest_mode">Guest mode</string>
+    <string name="greeting">Hello, %1$s!</string>
+    <string name="welcome_back">Welcome back, %1$s!</string>
+    <string name="logout_confirm_title">Confirm logout</string>
+    <string name="logout_confirm_msg">Sign out?</string>
+
+    <string name="error_phone_invalid">Invalid phone number</string>
+    <string name="error_password_short">Password must be at least 6 characters</string>
+    <string name="error_network">No connection</string>
+    <string name="error_unknown">An error occurred</string>
+    <string name="main_placeholder_msg">Home will be built in the next step</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_profile">Profile</string>
+    <string name="fab_add_desc">Post listing</string>
+    <string name="action_search">Search</string>
+    <string name="action_notifications">Notifications</string>
+    <string name="drawer_open">Open menu</string>
+    <string name="drawer_close">Close menu</string>
+    <string name="menu_categories">Categories</string>
+    <string name="menu_language">Language</string>
+    <string name="menu_contact">Contact</string>
+    <string name="menu_terms">Terms of Service</string>
+    <string name="menu_privacy">Privacy Policy</string>
+    <string name="login_wall_title">Sign in first</string>
+    <string name="login_wall_post">Posting requires registration.</string>
+    <string name="login_wall_chat">Chat requires registration.</string>
+    <string name="login_wall_favorite">Sign in to use favorites.</string>
+    <string name="phone_with_prefix">+998 %1$s</string>
+    <string name="tap_to_login">Tap to sign in</string>
+    <string name="tap_to_logout">Tap to sign out</string>
+    <string name="home_placeholder_msg">Search, categories and listings — coming next</string>
+    <string name="search_hint">What are you looking for?</string>
+    <string name="latest_items">Latest listings</string>
+    <string name="no_items">No listings</string>
+    <string name="badge_free">FREE</string>
+    <string name="cat_mebel">Furniture</string>
+    <string name="cat_kiyim">Clothes</string>
+    <string name="cat_texnika">Electronics</string>
+    <string name="cat_kitob">Books</string>
+    <string name="cat_bolalar">Kids</string>
+    <string name="cat_uy_jihozi">Home</string>
+    <string name="cat_osimlik">Plants</string>
+    <string name="cat_sport">Sport</string>
+    <string name="cat_oshxona">Kitchen</string>
+    <string name="cat_asbob">Tools</string>
+    <string name="cat_sanat">Art</string>
+    <string name="cat_boshqa">Other</string>
+    <string name="action_share">Share</string>
+    <string name="share_text">%1$s — free on Soqit.uz!
+%2$s</string>
+    <string name="detail_section_description">DESCRIPTION</string>
+    <string name="detail_section_seller">GIVER</string>
+    <string name="detail_seller_role">Soqit user</string>
+    <string name="detail_no_description">No description</string>
+    <string name="detail_btn_message">Message</string>
+    <string name="detail_btn_call">Call</string>
+    <string name="fav_added">Added to favorites</string>
+    <string name="fav_removed">Removed from favorites</string>
+    <string name="call_seller_title">Giver\'s phone</string>
+    <string name="action_call">Call</string>
+    <string name="action_copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="error_phone_unavailable">Phone not available</string>
+    <string name="time_just_now">Just now</string>
+    <string name="time_minutes_ago">%1$d min ago</string>
+    <string name="time_hours_ago">%1$d h ago</string>
+    <string name="time_days_ago">%1$d d ago</string>
+    <string name="login_wall_phone">Sign in to see the phone number.</string>
+    <string name="chat_guest_title">Sign in to chat</string>
+    <string name="chat_guest_sub">Registered users can chat with each other</string>
+    <string name="chat_empty_title">No messages yet</string>
+    <string name="chat_empty_sub">Open a listing and message the giver</string>
+    <string name="chat_empty_conversation">This chat is empty</string>
+    <string name="chat_send_hint">Type a message...</string>
+    <string name="chat_send">Send</string>
+    <string-array name="chat_quick_replies">
+        <item>Is it still available?</item>
+        <item>When can I pick up?</item>
+        <item>Where exactly?</item>
+    </string-array>
+    <string name="post_title">Post listing</string>
+    <string name="post_step1_question">Which category?</string>
+    <string name="post_step1_hint">Pick the most fitting category</string>
+    <string name="post_form_photos">Photos</string>
+    <string name="post_form_photos_hint">First photo will be the main one (1-8)</string>
+    <string name="post_form_title">Title</string>
+    <string name="post_form_desc">Description (optional)</string>
+    <string name="post_add_photo">Add</string>
+    <string name="post_btn_edit">Edit</string>
+    <string name="post_btn_submit">Post</string>
+    <string name="post_preview_confirm">Is everything correct?</string>
+    <string name="post_compressing">Preparing photo...</string>
+    <string name="post_compress_error">Failed to load photo</string>
+    <string name="post_err_no_image">Add at least one photo</string>
+    <string name="post_err_title">Title must be at least 3 characters</string>
+    <string name="post_err_city">Select city</string>
+    <string name="post_success">✓ Listing posted!</string>
+    <string name="profile_edit">Edit</string>
+    <string name="profile_my_items">My listings</string>
+    <string name="profile_favorites">Favorites</string>
+    <string name="profile_chats">Messages</string>
+    <string name="profile_settings">Settings</string>
+    <string name="profile_terms">Terms of Service</string>
+    <string name="profile_guest_cta">Sign up for full access to Soqit</string>
+    <string name="edit_section_basic">Basic info</string>
+    <string name="edit_section_about">Additional info</string>
+    <string name="edit_basic_immutable">Name, phone and city cannot be changed</string>
+    <string name="edit_age">Age</string>
+    <string name="edit_gender_male">Male</string>
+    <string name="edit_gender_female">Female</string>
+    <string name="edit_job">Job or field</string>
+    <string name="edit_bio">About yourself</string>
+    <string name="edit_save">Save</string>
+    <string name="edit_saved">Saved!</string>
+    <string name="settings_about">About app</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_contact">Contact</string>
+    <string name="settings_contact_email">qadriyatmedia@gmail.com</string>
+    <string name="my_empty_title">No listings yet</string>
+    <string name="my_empty_sub">Post your first listing and help others</string>
+    <string name="my_empty_btn">+ First listing</string>
+    <string name="fav_empty_title">No favorites yet</string>
+    <string name="fav_empty_sub">Open a listing and tap the heart</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_delete">Delete</string>
+    <string name="delete_confirm_title">Delete listing</string>
+    <string name="delete_confirm_msg">Delete "%1$s"? This cannot be undone.</string>
+    <string name="deleted">Deleted</string>
+    <string name="retry">Retry</string>
+    <string name="edit_item_title">Edit listing</string>
+    <string name="edit_item_success">✓ Updated!</string>
+    <string name="menu_about">About</string>
+    <string name="menu_rules">Rules</string>
+    <string name="menu_safety">Safety</string>
+    <string name="info_terms_default"><h3>Terms of Service</h3><p>Soqit is a free item-sharing platform. Please follow these rules:</p><ul><li>Post only your own items.</li><li>No money — everything is FREE.</li><li>Provide accurate information.</li><li>Respect others.</li><li>No illegal items.</li></ul><p>Violators are blocked.</p></string>
+    <string name="info_privacy_default"><h3>Privacy Policy</h3><p>Your data matters:</p><ul><li>Not shared with third parties.</li><li>Phone visible only to registered users.</li><li>SMS used only for verification.</li><li>Chats are private.</li></ul><p>Questions: qadriyatmedia@gmail.com</p></string>
+    <string name="info_about_default"><h3>About Soqit</h3><p>Soqit is Uzbekistan\'s first free item-sharing platform.</p><p><strong>What you give comes back!</strong></p></string>
+    <string name="info_rules_default"><h3>Rules</h3><ul><li>Free items only</li><li>Accurate descriptions</li><li>Good photos</li><li>Be respectful</li></ul></string>
+    <string name="info_safety_default"><h3>Safety</h3><p>No one should ever ask for money on Soqit. If they do — it\'s a scam.</p><ul><li>Never transfer money.</li><li>Meet in public places.</li><li>Report suspicious users.</li></ul></string>
+    <string name="stat_listings">Listings</string>
+    <string name="stat_favorites">Favorites</string>
+    <string name="stat_chats">Chats</string>
+    <string name="banner_welcome_title">🎁 Welcome!</string>
+    <string name="banner_welcome_sub">Post your first listing and do something good</string>
+    <string name="banner_books_title">Books section</string>
+    <string name="banner_books_sub">Give your spare books to those who need them</string>
+    <string name="banner_furniture_title">Furniture — most active</string>
+    <string name="banner_furniture_sub">Check the latest listings now</string>
+    <string name="no_notifications_msg">No new notifications. The system will activate in upcoming updates.</string>
+    <string name="ok">OK</string>
+    <string name="settings_contact_telegram">@soqit_uzadmin</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_empty_title">No notifications</string>
+    <string name="notifications_empty_sub">Notifications about new messages and listings will appear here</string>
+    <string name="notif_mark_all_read">Mark all as read</string>
+    <string name="notif_all_read_done">All marked as read</string>
+    <!-- Error handling polish -->
+    <string name="error_offline">No internet. Check your connection and try again.</string>
+    <string name="error_server">Server is not responding. Please try again later.</string>
+    <string name="error_timeout">Slow connection. Try again?</string>
+    <string name="action_retry">Try again</string>
+    <string name="updated_toast">Updated</string>
+</resources>

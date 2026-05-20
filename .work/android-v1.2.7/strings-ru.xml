@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Soqit</string>
+    <string name="app_tagline">Что отдаёшь — твоё!</string>
+    <string name="version">v…</string>
+    <string name="skeleton_ready">Каркас готов</string>
+
+    <string name="onboard_skip">Пропустить</string>
+    <string name="onboard_next">Далее</string>
+    <string name="onboard_start">Начать</string>
+    <string-array name="onboard_titles">
+        <item>Отдай и получай — бесплатно</item>
+        <item>Ищи, пиши, забирай</item>
+        <item>Подтверждается по SMS</item>
+    </string-array>
+    <string-array name="onboard_descs">
+        <item>Soqit — первая в Узбекистане платформа бесплатного обмена вещами</item>
+        <item>Найдите нужную вещь и свяжитесь с тем, кто отдаёт</item>
+        <item>Безопасность прежде всего. Только настоящие пользователи</item>
+    </string-array>
+
+    <string name="back">Назад</string>
+    <string name="cancel">Отмена</string>
+    <string name="logout">Выйти</string>
+    <string name="coming_soon">Скоро…</string>
+    <string name="sending">Отправка…</string>
+
+    <string name="login_welcome">Добро пожаловать!</string>
+    <string name="login_subtitle">Войдите в Soqit</string>
+    <string name="login_phone_hint">Телефон</string>
+    <string name="login_password_hint">Пароль</string>
+    <string name="login_button">Войти</string>
+    <string name="login_forgot">Забыли пароль?</string>
+    <string name="login_no_account">Нет аккаунта? </string>
+    <string name="login_register_link">Зарегистрируйтесь</string>
+
+    <string name="register_title">Регистрация</string>
+    <string name="register_subtitle">Присоединяйтесь к Soqit, всё бесплатно</string>
+    <string name="reg_name_hint">Имя и фамилия</string>
+    <string name="reg_city_hint">Выберите город</string>
+    <string name="reg_password2_hint">Подтвердите пароль</string>
+    <string name="reg_agree">Согласен с Условиями и Политикой конфиденциальности</string>
+    <string name="btn_get_sms">Получить SMS-код</string>
+    <string name="reg_have_account">Уже есть аккаунт? </string>
+    <string name="reg_login_link">Войти</string>
+
+    <string name="auth_or">или</string>
+    <string name="auth_google_btn">Войти через Google</string>
+    <string name="auth_google_soon">Скоро будет добавлено</string>
+    <string name="auth_google_badge">СКОРО</string>
+
+    <string name="profile_guest_title">Добро пожаловать в Soqit!</string>
+    <string name="profile_guest_subtitle">Меняйтесь бесплатно, находите нужное</string>
+    <string name="profile_guest_btn">Войти или зарегистрироваться</string>
+    <string name="profile_help">Помощь</string>
+    <string name="profile_privacy">Политика конфиденциальности</string>
+    <string name="profile_about">О приложении</string>
+
+    <string name="report_action">🚩 Пожаловаться</string>
+    <string name="block_action">🚫 Заблокировать</string>
+    <string name="unblock_action">Разблокировать</string>
+    <string name="report_dialog_title">Причина жалобы</string>
+    <string name="report_dialog_send">Отправить</string>
+    <string name="report_description_hint">Дополнительный комментарий (необязательно)</string>
+    <string name="report_reason_spam">Спам или ложная информация</string>
+    <string name="report_reason_fraud">Мошенничество</string>
+    <string name="report_reason_inappropriate">Неприемлемый контент</string>
+    <string name="report_reason_fake">Фейковое объявление</string>
+    <string name="report_reason_other">Другое</string>
+    <string name="report_success_toast">Жалоба принята. Мы её рассмотрим.</string>
+    <string name="block_confirm_title">Подтвердите блокировку</string>
+    <string name="block_confirm_message">Если вы заблокируете %1$s, его объявления и сообщения станут невидимыми. Продолжить?</string>
+    <string name="block_success_toast">Пользователь заблокирован</string>
+    <string name="unblock_success_toast">Блокировка снята</string>
+    <string name="blocked_users_title">Заблокированные пользователи</string>
+    <string name="blocked_users_empty">Никто не заблокирован</string>
+    <string name="profile_blocked_users">Заблокированные пользователи</string>
+    <string name="action_more">Ещё</string>
+
+    <string name="image_source_title">Откуда фото?</string>
+    <string name="image_source_camera">📷 Сделать снимок</string>
+    <string name="image_source_gallery">🖼 Выбрать из галереи</string>
+
+    <string name="user_profile_title">Профиль пользователя</string>
+    <string name="user_profile_chat_btn">Написать сообщение</string>
+    <string name="user_profile_joined">Зарегистрирован: %1$s</string>
+    <string name="stat_rating">Рейтинг</string>
+    <string name="unknown_city">Не указан</string>
+
+    <string name="forgot_title">Восстановление пароля</string>
+    <string name="forgot_subtitle">Введите номер телефона — мы отправим SMS-код</string>
+    <string name="forgot_subtitle_otp">Введите SMS-код</string>
+    <string name="forgot_subtitle_pw">Введите новый пароль</string>
+    <string name="forgot_btn_send">Получить SMS-код</string>
+    <string name="forgot_btn_verify">Подтвердить код</string>
+    <string name="forgot_btn_reset">Обновить пароль</string>
+    <string name="forgot_pw_hint">Новый пароль</string>
+    <string name="forgot_back_login">Вернуться ко входу</string>
+    <string name="forgot_success">Пароль обновлён! Добро пожаловать!</string>
+
+    <string name="city_pick_viloyat">Выберите область</string>
+
+    <string name="otp_title">SMS-код</string>
+    <string name="otp_sent_to">Код отправлен на %1$s</string>
+    <string name="otp_enter_6">Введите 6-значный код</string>
+    <string name="otp_expires_in">Код действителен %1$d:%2$02d</string>
+    <string name="otp_expired">Срок кода истёк</string>
+    <string name="otp_resend">Отправить повторно</string>
+    <string name="otp_resend_wait">Повторно (%1$dс)</string>
+    <string name="otp_verify">Подтвердить</string>
+
+    <string name="guest_mode">Гостевой режим</string>
+    <string name="greeting">Привет, %1$s!</string>
+    <string name="welcome_back">С возвращением, %1$s!</string>
+    <string name="logout_confirm_title">Подтвердите выход</string>
+    <string name="logout_confirm_msg">Выйти из аккаунта?</string>
+
+    <string name="error_phone_invalid">Неверный номер телефона</string>
+    <string name="error_password_short">Пароль не менее 6 символов</string>
+    <string name="error_network">Нет связи</string>
+    <string name="error_unknown">Произошла ошибка</string>
+    <string name="main_placeholder_msg">Главная будет создана на следующем шаге</string>
+    <string name="nav_home">Главная</string>
+    <string name="nav_chat">Чат</string>
+    <string name="nav_favorites">Избранное</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="fab_add_desc">Разместить</string>
+    <string name="action_search">Поиск</string>
+    <string name="action_notifications">Уведомления</string>
+    <string name="drawer_open">Открыть меню</string>
+    <string name="drawer_close">Закрыть меню</string>
+    <string name="menu_categories">Категории</string>
+    <string name="menu_language">Язык</string>
+    <string name="menu_contact">Контакты</string>
+    <string name="menu_terms">Условия использования</string>
+    <string name="menu_privacy">Политика конфиденциальности</string>
+    <string name="login_wall_title">Войдите</string>
+    <string name="login_wall_post">Для размещения объявления нужна регистрация.</string>
+    <string name="login_wall_chat">Для чата нужна регистрация.</string>
+    <string name="login_wall_favorite">Для избранного войдите в систему.</string>
+    <string name="phone_with_prefix">+998 %1$s</string>
+    <string name="tap_to_login">Нажмите чтобы войти</string>
+    <string name="tap_to_logout">Нажмите чтобы выйти</string>
+    <string name="home_placeholder_msg">Поиск, категории и объявления — на следующем шаге</string>
+    <string name="search_hint">Что вы ищете?</string>
+    <string name="latest_items">Последние объявления</string>
+    <string name="no_items">Объявлений нет</string>
+    <string name="badge_free">БЕСПЛАТНО</string>
+    <string name="cat_mebel">Мебель</string>
+    <string name="cat_kiyim">Одежда</string>
+    <string name="cat_texnika">Техника</string>
+    <string name="cat_kitob">Книги</string>
+    <string name="cat_bolalar">Детские</string>
+    <string name="cat_uy_jihozi">Для дома</string>
+    <string name="cat_osimlik">Растения</string>
+    <string name="cat_sport">Спорт</string>
+    <string name="cat_oshxona">Кухня</string>
+    <string name="cat_asbob">Инструменты</string>
+    <string name="cat_sanat">Искусство</string>
+    <string name="cat_boshqa">Прочее</string>
+    <string name="action_share">Поделиться</string>
+    <string name="share_text">%1$s — бесплатно на Soqit.uz!
+%2$s</string>
+    <string name="detail_section_description">ОПИСАНИЕ</string>
+    <string name="detail_section_seller">ОТДАЁТ</string>
+    <string name="detail_seller_role">Участник Soqit</string>
+    <string name="detail_no_description">Нет описания</string>
+    <string name="detail_btn_message">Написать</string>
+    <string name="detail_btn_call">Позвонить</string>
+    <string name="fav_added">Добавлено в избранное</string>
+    <string name="fav_removed">Удалено из избранного</string>
+    <string name="call_seller_title">Телефон отдающего</string>
+    <string name="action_call">Позвонить</string>
+    <string name="action_copy">Копировать</string>
+    <string name="copied">Скопировано</string>
+    <string name="error_phone_unavailable">Телефон недоступен</string>
+    <string name="time_just_now">Только что</string>
+    <string name="time_minutes_ago">%1$d мин назад</string>
+    <string name="time_hours_ago">%1$d ч назад</string>
+    <string name="time_days_ago">%1$d дн назад</string>
+    <string name="login_wall_phone">Чтобы увидеть номер телефона, нужна регистрация.</string>
+    <string name="chat_guest_title">Войдите для чата</string>
+    <string name="chat_guest_sub">Зарегистрированные пользователи могут общаться</string>
+    <string name="chat_empty_title">Сообщений нет</string>
+    <string name="chat_empty_sub">Откройте объявление и напишите автору</string>
+    <string name="chat_empty_conversation">Этот чат пока пуст</string>
+    <string name="chat_send_hint">Напишите сообщение...</string>
+    <string name="chat_send">Отправить</string>
+    <string-array name="chat_quick_replies">
+        <item>Ещё актуально?</item>
+        <item>Когда можно забрать?</item>
+        <item>Где точнее?</item>
+    </string-array>
+    <string name="post_title">Разместить</string>
+    <string name="post_step1_question">Какая категория?</string>
+    <string name="post_step1_hint">Выберите подходящую категорию</string>
+    <string name="post_form_photos">Фотографии</string>
+    <string name="post_form_photos_hint">Первое фото будет главным (1-10 шт.)</string>
+    <string name="post_form_title">Заголовок</string>
+    <string name="post_form_desc">Описание (необязательно)</string>
+    <string name="post_add_photo">Добавить</string>
+    <string name="post_btn_edit">Изменить</string>
+    <string name="post_btn_submit">Разместить</string>
+    <string name="post_preview_confirm">Всё верно?</string>
+    <string name="post_compressing">Подготовка фото...</string>
+    <string name="post_compress_error">Не удалось загрузить фото</string>
+    <string name="post_err_no_image">Добавьте хотя бы одно фото</string>
+    <string name="post_max_images">Не более %1$d фото</string>
+    <string name="post_err_title">Заголовок не менее 3 символов</string>
+    <string name="post_err_city">Выберите город</string>
+    <string name="post_success">✓ Объявление принято!</string>
+    <string name="profile_edit">Редактировать</string>
+    <string name="profile_my_items">Мои объявления</string>
+    <string name="profile_favorites">Избранное</string>
+    <string name="profile_chats">Сообщения</string>
+    <string name="profile_settings">Настройки</string>
+    <string name="profile_terms">Условия использования</string>
+    <string name="profile_guest_cta">Зарегистрируйтесь для полного доступа</string>
+    <string name="edit_section_basic">Основная информация</string>
+    <string name="edit_section_about">Дополнительно</string>
+    <string name="edit_basic_immutable">Имя, телефон и город нельзя изменить</string>
+    <string name="edit_age">Возраст</string>
+    <string name="edit_gender_male">Мужской</string>
+    <string name="edit_gender_female">Женский</string>
+    <string name="edit_job">Профессия</string>
+    <string name="edit_bio">О себе</string>
+    <string name="edit_save">Сохранить</string>
+    <string name="edit_saved">Сохранено!</string>
+    <string name="settings_about">О приложении</string>
+    <string name="settings_version">Версия</string>
+    <string name="settings_contact">Контакт</string>
+    <string name="settings_contact_email">qadriyatmedia@gmail.com</string>
+    <string name="my_empty_title">У вас ещё нет объявлений</string>
+    <string name="my_empty_sub">Разместите первое объявление и помогите другим</string>
+    <string name="my_empty_btn">+ Первое объявление</string>
+    <string name="fav_empty_title">Избранное пусто</string>
+    <string name="fav_empty_sub">Откройте объявление и нажмите на сердечко</string>
+    <string name="action_edit">Изменить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="delete_confirm_title">Удалить объявление</string>
+    <string name="delete_confirm_msg">Удалить объявление "%1$s"? Это действие необратимо.</string>
+    <string name="deleted">Удалено</string>
+    <string name="retry">Повторить</string>
+    <string name="edit_item_title">Изменить объявление</string>
+    <string name="edit_item_success">✓ Обновлено!</string>
+    <string name="menu_about">О нас</string>
+    <string name="menu_rules">Правила</string>
+    <string name="menu_safety">Безопасность</string>
+    <string name="info_terms_default"><h3>Условия использования</h3><p>Soqit — платформа бесплатного обмена вещами. Просим соблюдать правила:</p><ul><li>Размещайте только свои вещи.</li><li>Продажа за деньги запрещена — всё БЕСПЛАТНО.</li><li>Указывайте достоверную информацию.</li><li>Уважайте других пользователей.</li><li>Не размещайте незаконные предметы.</li></ul><p>Нарушители блокируются.</p></string>
+    <string name="info_privacy_default"><h3>Политика конфиденциальности</h3><p>Ваши данные важны для нас:</p><ul><li>Не передаются третьим лицам.</li><li>Телефон виден только зарегистрированным пользователям.</li><li>SMS-код используется только для подтверждения.</li><li>Чаты приватны.</li></ul><p>Вопросы: qadriyatmedia@gmail.com</p></string>
+    <string name="info_about_default"><h3>О Soqit</h3><p>Soqit — первая в Узбекистане платформа бесплатного обмена вещами.</p><p><strong>Что отдаёшь — твоё!</strong></p></string>
+    <string name="info_rules_default"><h3>Правила</h3><ul><li>Только бесплатные вещи</li><li>Точное описание</li><li>Качественные фото</li><li>Уважение</li></ul></string>
+    <string name="info_safety_default"><h3>Безопасность</h3><p>На Soqit никто не должен платить деньги. Если просят — это мошенник.</p><ul><li>Никогда не переводите деньги.</li><li>Встречайтесь в общественных местах.</li><li>Сообщайте о подозрительных пользователях.</li></ul></string>
+    <string name="stat_listings">Объявления</string>
+    <string name="stat_favorites">Избранное</string>
+    <string name="stat_chats">Чаты</string>
+    <string name="banner_welcome_title">🎁 Добро пожаловать!</string>
+    <string name="banner_welcome_sub">Разместите первое объявление и сделайте доброе дело</string>
+    <string name="banner_books_title">Раздел книги</string>
+    <string name="banner_books_sub">Отдайте лишние книги тем, кому они нужны</string>
+    <string name="banner_furniture_title">Мебель — самый активный раздел</string>
+    <string name="banner_furniture_sub">Посмотрите свежие объявления</string>
+    <string name="no_notifications_msg">Пока нет новых уведомлений. Система будет включена в следующих обновлениях.</string>
+    <string name="ok">OK</string>
+    <string name="settings_contact_telegram">@soqit_uzadmin</string>
+    <string name="notifications_title">Уведомления</string>
+    <string name="notifications_empty_title">Уведомлений нет</string>
+    <string name="notifications_empty_sub">Здесь будут отображаться уведомления о новых сообщениях и объявлениях</string>
+    <string name="notif_mark_all_read">Отметить все как прочитанные</string>
+    <string name="notif_all_read_done">Все отмечены как прочитанные</string>
+    <!-- Error handling polish -->
+    <string name="error_offline">Нет интернета. Проверьте подключение и попробуйте снова.</string>
+    <string name="error_server">Сервер не отвечает. Попробуйте чуть позже.</string>
+    <string name="error_timeout">Медленный интернет. Попробовать снова?</string>
+    <string name="action_retry">Попробовать снова</string>
+    <string name="updated_toast">Обновлено</string>
+</resources>

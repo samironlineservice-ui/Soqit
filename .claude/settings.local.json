@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ssh *)",
+      "Bash(scp -o BatchMode=yes /c/Users/User/Desktop/soqit-mobile/.contact_fix.py root@45.138.159.36:/tmp/cfix.py)",
+      "Bash(rm /c/Users/User/Desktop/soqit-mobile/.contact_fix.py)",
+      "Bash(curl -s 'https://soqit.uz/api/messages/chats/5')",
+      "Bash(python -m json.tool)",
+      "Bash(curl -s 'https://soqit.uz/api/messages/chats/3')",
+      "Bash(curl -s 'https://soqit.uz/api/messages/conversation?user1=5&user2=3')",
+      "Bash(curl -s 'https://soqit.uz/api/messages/unread/5')",
+      "Bash(curl -s 'https://soqit.uz/api/messages/chats/4')",
+      "Bash(curl -s -X POST https://soqit.uz/api/messages/send -H 'Content-Type: application/json' -d '{\"from_id\":5,\"to_id\":3,\"text\":\"Salom test xabar\"}')",
+      "Bash(curl -s -X POST https://soqit.uz/api/messages/send -H 'Content-Type: application/json' -d '{\"from_id\":5,\"to_id\":3,\"text\":\"Salom Abdulaziz, bu test xabar\"}')",
+      "Bash(scp -o BatchMode=yes -o StrictHostKeyChecking=accept-new root@45.138.159.36:/opt/soqit-app/app/build/outputs/apk/debug/app-debug.apk /c/Users/User/Desktop/soqit-mobile/soqit-skelet-v0.17.1.apk)"
+    ]
+  }
+}

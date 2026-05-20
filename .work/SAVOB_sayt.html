@@ -1,0 +1,2101 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B03SD7BRQ3"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-B03SD7BRQ3');</script>
+<link rel="manifest" href="/manifest.json">
+<script>if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js");</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Soqit — Berganingiz sizniki</title>
+
+<!-- Primary SEO -->
+<meta name="description" content="O'zbekistondagi birinchi bepul almashish platformasi. Keraksiz narsalaringizni bering, kerakli narsalarni oling — soqit.uz">
+<meta name="keywords" content="soqit, bepul, almashish, O'zbekiston, tekin, berish, olish, sadaqa, ehson, narsa, mebel, kiyim, texnika">
+<meta name="author" content="Soqit.uz">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#1A5C2E">
+<link rel="canonical" href="https://soqit.uz/">
+<link rel="alternate" hreflang="uz" href="https://soqit.uz/">
+<link rel="alternate" hreflang="x-default" href="https://soqit.uz/">
+
+<!-- Icons -->
+<link rel="icon" type="image/png" sizes="32x32" href="https://img.soqit.uz/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="64x64" href="https://img.soqit.uz/favicon.png?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="https://img.soqit.uz/apple-touch-icon.png?v=2">
+
+<!-- Open Graph (Telegram, Facebook, LinkedIn) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Soqit.uz">
+<meta property="og:url" content="https://soqit.uz/">
+<meta property="og:title" content="Soqit — Berganingiz sizniki">
+<meta property="og:description" content="O'zbekistondagi birinchi bepul almashish platformasi">
+<meta property="og:image" content="https://img.soqit.uz/og-image.png">
+<meta property="og:image:secure_url" content="https://img.soqit.uz/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Soqit — Berganingiz sizniki">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:locale:alternate" content="ru_UZ">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://soqit.uz/">
+<meta name="twitter:title" content="Soqit — Berganingiz sizniki">
+<meta name="twitter:description" content="O'zbekistondagi birinchi bepul almashish platformasi">
+<meta name="twitter:image" content="https://img.soqit.uz/og-image.png">
+<meta name="twitter:image:alt" content="Soqit — Berganingiz sizniki">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"Soqit","alternateName":"Soqit.uz","url":"https://soqit.uz/","inLanguage":"uz","description":"O'zbekistondagi birinchi bepul almashish platformasi","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://soqit.uz/?q={search_term_string}"},"query-input":"required name=search_term_string"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Soqit","alternateName":"Soqit.uz","url":"https://soqit.uz/","logo":"https://img.soqit.uz/favicon.png?v=2","slogan":"Berganingiz sizniki","sameAs":["https://t.me/soqit_uzadmin"],"contactPoint":{"@type":"ContactPoint","email":"qadriyatmedia@gmail.com","contactType":"customer support","availableLanguage":["Uzbek","Russian"]}}
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --g:#1a5c2e;--g2:#22773b;--g3:#3cb757;
+  --gl:#e6f5eb;--bg:#f4f9f5;--wh:#fff;
+  --brd:#c8e6d0;--t:#0a1a10;--t2:#2d5038;--t3:#7fa08a;
+  --red:#e53e3e;--r:10px;--r2:16px;--r3:50px;
+  /* Auth dark theme (login/register) */
+  --auth-bg:#0F2818;--auth-accent-circle:#1A5C2E;
+  --auth-text-primary:#FFFFFF;--auth-text-secondary:#B8C5BD;
+  --auth-input-bg:#1A3A28;--auth-input-border:#2A4F38;--auth-input-focus:#4CAF50;
+  --auth-divider:#2A3F35;--auth-button-light:#FFFFFF;--auth-button-light-tx:#1A1A1A;
+  --auth-link:#4CAF50;--auth-error:#FF6B6B;
+  --auth-google-bg:#FFFFFF;--auth-google-border:#DADCE0;
+  --sh:0 2px 12px rgba(26,92,46,.08);
+  --sh2:0 8px 28px rgba(26,92,46,.16)
+}
+body{font-family:Manrope,sans-serif;background:var(--bg);color:var(--t);min-height:100vh}
+
+/* NAV */
+.nav{position:sticky;top:0;z-index:200;background:rgba(255,255,255,.97);backdrop-filter:blur(16px);border-bottom:1.5px solid var(--brd);display:flex;align-items:center;gap:12px;padding:0 24px;height:66px;box-shadow:0 2px 16px rgba(26,92,46,.07)}
+.nav-logo{height:52px;cursor:pointer;object-fit:contain;display:block}
+.nav-tabs{display:flex;gap:2px;margin:0 auto}
+.ntab{padding:7px 18px;border-radius:var(--r3);border:none;background:none;font-family:Manrope,sans-serif;font-size:14.5px;font-weight:700;color:var(--t2);cursor:pointer;transition:all .15s;letter-spacing:.1px}
+.ntab:hover{background:var(--gl);color:var(--g)}
+.ntab.on{background:var(--g);color:#fff}
+.nav-right{display:flex;align-items:center;gap:8px}
+
+/* LANG */
+.lang-wrap{position:relative}
+.lang-btn{display:flex;align-items:center;gap:6px;padding:7px 13px;border:1.5px solid var(--brd);border-radius:var(--r3);background:var(--wh);font-family:Manrope,sans-serif;font-size:13px;font-weight:700;cursor:pointer;transition:all .15s}
+.lang-btn:hover{border-color:var(--g)}
+.lang-dd{position:fixed;top:70px;background:var(--wh);border:1.5px solid var(--brd);border-radius:var(--r2);box-shadow:var(--sh2);min-width:150px;padding:5px;z-index:9999;display:none}
+.lang-dd.open{display:block}
+.lang-opt{padding:9px 12px;border-radius:var(--r);cursor:pointer;font-size:13px;font-weight:600;transition:background .12s}
+.lang-opt:hover{background:var(--gl)}
+.lang-opt.on{color:var(--g);font-weight:800}
+
+/* BUTTONS */
+.btn-login{padding:8px 18px;border-radius:var(--r3);border:1.5px solid var(--brd);background:var(--wh);font-family:Manrope,sans-serif;font-size:13px;font-weight:700;color:var(--g);cursor:pointer;transition:all .15s}
+.btn-login:hover{background:var(--gl)}
+.btn-reg{padding:9px 20px;border-radius:var(--r3);border:none;background:var(--g);color:#fff;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;cursor:pointer;transition:all .15s}
+.btn-reg:hover{background:var(--g2)}
+.btn-post{padding:9px 18px;border-radius:var(--r3);border:none;background:var(--g);color:#fff;font-family:Manrope,sans-serif;font-size:13px;font-weight:800;cursor:pointer}
+.user-chip{display:flex;align-items:center;gap:8px;padding:5px 13px 5px 6px;border-radius:var(--r3);border:1.5px solid var(--brd);background:var(--wh);cursor:pointer;transition:all .15s}
+.user-chip:hover{border-color:var(--g)}
+.uav{width:32px;height:32px;border-radius:50%;background:var(--g);display:flex;align-items:center;justify-content:center;color:#fff;font-size:14px;font-weight:800;flex-shrink:0}
+
+/* DROPDOWN */
+.prof-dd{position:fixed;top:70px;right:20px;background:var(--wh);border:1.5px solid var(--brd);border-radius:var(--r2);box-shadow:var(--sh2);min-width:200px;z-index:9999;padding:6px;display:none}
+.prof-dd.open{display:block}
+.pd-head{padding:10px 12px;border-bottom:1px solid var(--brd);margin-bottom:5px}
+.pd-nm{font-weight:800;font-size:14px}
+.pd-ph{font-size:11px;color:var(--t2);margin-top:2px}
+.pd-item{display:flex;align-items:center;gap:9px;padding:9px 12px;border-radius:var(--r);cursor:pointer;font-size:13px;font-weight:600;border:none;background:none;width:100%;text-align:left;color:var(--t);transition:background .12s}
+.pd-item:hover{background:var(--gl)}
+.pd-item.red{color:var(--red)}
+.pd-item.red:hover{background:#fff5f5}
+
+/* HERO */
+.hero{background:#ffffff;padding:40px 24px 80px;text-align:center;position:relative;overflow:hidden;border-bottom:1px solid var(--brd)}
+.hero::before{display:none}
+.hero::after{display:none}
+.hero-logo{height:300px;margin-bottom:10px;margin-top:-40px;object-fit:contain;position:relative;z-index:1;mix-blend-mode:multiply;display:block;margin-left:auto;margin-right:auto}
+.hero-tag{display:inline-block;background:var(--gl);border:1.5px solid var(--brd);border-radius:var(--r3);padding:6px 18px;margin-bottom:12px;font-size:12px;font-weight:700;color:var(--g);position:relative;z-index:1}
+.hero-h1{font-family:"Space Grotesk",sans-serif;font-size:clamp(24px,5vw,50px);font-weight:800;color:var(--t);line-height:1.15;margin-bottom:14px;position:relative;z-index:1;letter-spacing:-.5px}
+.hero-h1 em{color:var(--g);font-style:normal}
+.hero-sub{font-size:15px;color:var(--t2);max-width:460px;margin:0 auto 28px;line-height:1.7;position:relative;z-index:1}
+.hero-search{max-width:540px;margin:0 auto 26px;display:flex;background:var(--wh);border:1.5px solid var(--brd);border-radius:var(--r3);overflow:hidden;box-shadow:0 4px 20px rgba(26,92,46,.1);position:relative;z-index:1}
+.hero-search input{flex:1;padding:14px 20px;background:none;border:none;outline:none;font-family:Manrope,sans-serif;font-size:14px;color:var(--t)}
+.hero-search input::placeholder{color:var(--t3)}
+.hero-search button{padding:0 24px;background:var(--g);border:none;cursor:pointer;font-size:18px;color:#fff;transition:background .15s}
+.hero-search button:hover{background:var(--g2)}
+.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1}
+.btn-main{padding:13px 30px;background:linear-gradient(135deg,var(--g3),var(--g2));color:#fff;border:none;border-radius:var(--r3);font-family:Manrope,sans-serif;font-size:15px;font-weight:800;cursor:pointer;box-shadow:0 4px 16px rgba(60,183,87,.35);transition:all .2s}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 6px 22px rgba(60,183,87,.45)}
+.btn-ghost{padding:12px 28px;background:var(--wh);color:var(--g);border:1.5px solid var(--brd);border-radius:var(--r3);font-family:Manrope,sans-serif;font-size:15px;font-weight:700;cursor:pointer;transition:all .18s}
+.btn-ghost:hover{background:var(--gl);border-color:var(--g)}
+.hero-stats{display:flex;gap:36px;justify-content:center;margin-top:42px;position:relative;z-index:1}
+.hst-n{font-family:"Space Grotesk",sans-serif;font-size:30px;font-weight:800;color:var(--g)}
+.hst-l{font-size:12px;color:var(--t3);margin-top:3px;font-weight:700;text-transform:uppercase;letter-spacing:.5px}
+
+/* SECTIONS */
+.sec{padding:48px 24px}
+.sec-inner{max-width:1080px;margin:0 auto}
+.sec-title{font-family:"Space Grotesk",sans-serif;font-size:20px;font-weight:800;text-align:center;letter-spacing:1px;text-transform:uppercase;margin-bottom:28px;color:var(--t);position:relative;display:inline-block;padding-bottom:10px}
+.sec-title::after{content:"";position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:40px;height:3px;background:linear-gradient(90deg,var(--g),var(--g3));border-radius:2px}
+
+/* CARDS */
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px}
+.fcard{background:var(--wh);border:1.5px solid var(--brd);border-radius:14px;overflow:hidden;cursor:pointer;transition:all .22s;box-shadow:0 1px 4px rgba(26,92,46,.06),0 4px 16px rgba(26,92,46,.04)}
+.fcard:hover{box-shadow:0 8px 32px rgba(26,92,46,.18);transform:translateY(-4px);border-color:var(--g3)}
+.fc-top{display:flex;align-items:center;justify-content:space-between;padding:9px 13px;border-bottom:1px solid var(--brd);background:#f9fdf9}
+.fc-badge{display:flex;align-items:center;gap:5px;font-size:12px;font-weight:800;color:#c0380a;letter-spacing:.5px}
+.fc-city{font-size:12px;font-weight:700;color:var(--g);text-transform:uppercase;letter-spacing:.3px}
+.fc-img{height:210px;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#f0ede8}
+.fc-img img{width:100%;height:100%;object-fit:cover;transition:transform .3s}
+.fcard:hover .fc-img img{transform:scale(1.04)}
+.fc-body{padding:13px 14px 16px;border-top:1px solid var(--brd)}
+.fc-title{font-family:"Space Grotesk",sans-serif;font-size:17px;font-weight:700;color:var(--g);margin-bottom:6px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fc-time{font-size:14px;color:var(--t3)}
+
+/* MISSION */
+.mission-inner{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.mis-badge{display:inline-block;background:linear-gradient(135deg,var(--g),var(--g2));color:#fff;font-size:11px;font-weight:800;padding:5px 16px;border-radius:var(--r3);margin-bottom:14px;letter-spacing:.5px;box-shadow:0 3px 12px rgba(26,92,46,.25)}
+.mis-h{font-family:"Space Grotesk",sans-serif;font-size:26px;font-weight:800;line-height:1.3;margin-bottom:14px;color:var(--t)}
+.mis-p{font-size:14px;line-height:1.75;color:var(--t2);margin-bottom:12px}
+.stats-box{background:var(--gl);border-radius:18px;padding:28px;border:1.5px solid var(--brd)}
+.stats-4{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat-item{text-align:center;padding:15px;background:var(--wh);border-radius:14px;border:1px solid var(--brd);transition:all .2s}
+.stat-item:hover{transform:translateY(-2px);box-shadow:var(--sh)}
+.stat-num{font-family:"Space Grotesk",sans-serif;font-size:28px;font-weight:800;color:var(--g)}
+.stat-lbl{font-size:11px;color:var(--t2);margin-top:3px;font-weight:600}
+
+/* HOW */
+.how-steps{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.how-step{flex:1;min-width:170px;max-width:200px;padding:28px 18px;background:var(--wh);border-radius:20px;border:1.5px solid var(--brd);text-align:center;box-shadow:0 2px 16px rgba(26,92,46,.07);transition:all .22s}
+.how-step:hover{transform:translateY(-4px);box-shadow:var(--sh2);border-color:var(--g3)}
+.how-ico{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--gl),#c8f0d4);display:flex;align-items:center;justify-content:center;font-size:24px;margin:0 auto 14px;border:2px solid var(--brd)}
+.how-n{font-size:10px;font-weight:800;color:var(--g);letter-spacing:1px;text-transform:uppercase;margin-bottom:5px}
+.how-t{font-size:14px;font-weight:700;margin-bottom:4px}
+.how-d{font-size:12px;color:var(--t2);line-height:1.5}
+
+/* CTA */
+.cta-sec{padding:72px 24px 80px;background:linear-gradient(160deg,#071510 0%,#0d2a1c 50%,#0a1f14 100%);text-align:center;position:relative;overflow:hidden}
+
+/* BOTTOM LINKS */
+.bottom-links{background:#f4f9f5;border-top:1.5px solid var(--brd);border-bottom:1.5px solid var(--brd);padding:18px 24px}
+.bottom-links-inner{max-width:1080px;margin:0 auto;display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.bl-btn{display:flex;align-items:center;gap:7px;padding:10px 20px;background:var(--wh);border:1.5px solid var(--brd);border-radius:50px;font-family:Manrope,sans-serif;font-size:13px;font-weight:600;color:var(--t2);cursor:pointer;transition:all .18s;box-shadow:0 1px 4px rgba(26,92,46,.06)}
+.bl-btn:hover{border-color:var(--g);color:var(--g);background:var(--gl)}
+
+/* ITEMS PAGE */
+.filter-bar{padding:16px 20px 10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.chip{padding:8px 16px;border-radius:var(--r3);border:1.5px solid var(--brd);background:var(--wh);font-size:14px;font-weight:700;color:var(--t2);cursor:pointer;transition:all .15s}
+.chip:hover{border-color:var(--g);color:var(--g)}
+.chip.on{background:var(--g);border-color:var(--g);color:#fff}
+.search-bar{margin-left:auto;display:flex;align-items:center;gap:7px;background:var(--wh);border:1.5px solid var(--brd);border-radius:var(--r3);padding:8px 14px}
+.search-bar:focus-within{border-color:var(--g)}
+.search-bar input{border:none;outline:none;font-family:Manrope,sans-serif;font-size:14px;color:var(--t);background:none;width:160px}
+.items-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;padding:14px 20px 60px}
+.empty-state{grid-column:1/-1;text-align:center;padding:64px 20px;color:var(--t2)}
+
+/* PROFILE PAGE */
+.prof-page{max-width:800px;margin:0 auto;padding:32px 20px 60px}
+.prof-cover{height:120px;background:linear-gradient(135deg,var(--g),var(--g2));position:relative;border-radius:20px 20px 0 0}
+.prof-av-big{position:absolute;bottom:-36px;left:24px;width:72px;height:72px;border-radius:50%;background:var(--g);border:4px solid #fff;display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.15)}
+.prof-card{background:var(--wh);border-radius:0 0 20px 20px;border:1.5px solid var(--brd);border-top:none;padding:52px 24px 24px;margin-bottom:16px;box-shadow:var(--sh)}
+.prof-stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.prof-stat{text-align:center;padding:14px;background:var(--gl);border-radius:12px;border:1px solid var(--brd)}
+
+/* MODALS */
+.ov{position:fixed;inset:0;background:rgba(10,26,16,.55);z-index:500;display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(4px)}
+.ov.off{display:none}
+.modal{background:var(--wh);border-radius:20px;width:100%;max-width:450px;max-height:92vh;overflow-y:auto}
+.modal::-webkit-scrollbar{width:4px}.modal::-webkit-scrollbar-thumb{background:var(--brd)}
+.modal-wide{max-width:840px;border-radius:18px;overflow:hidden}
+.mhd{display:flex;align-items:center;justify-content:space-between;padding:18px 20px 14px;border-bottom:1px solid var(--brd)}
+.mhd h3{font-family:"Space Grotesk",sans-serif;font-size:15px;font-weight:800}
+.mcl{width:30px;height:30px;border-radius:50%;border:none;background:var(--gl);cursor:pointer;font-size:14px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.mcl:hover{background:var(--g);color:#fff}
+.mbd{padding:18px 20px 24px}
+.atabs{display:flex;background:#f0faf4;border-radius:var(--r3);padding:4px;margin-bottom:18px}
+.atab{flex:1;padding:8px;border-radius:var(--r3);border:none;background:none;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;color:var(--t2);cursor:pointer;transition:all .15s}
+.atab.on{background:var(--wh);color:var(--g);box-shadow:0 2px 8px rgba(26,92,46,.1)}
+.fg{margin-bottom:13px}
+.fl{display:block;font-size:12px;font-weight:700;margin-bottom:5px;color:var(--t2)}
+.fi{width:100%;padding:10px 13px;border:1.5px solid var(--brd);border-radius:var(--r);font-family:Manrope,sans-serif;font-size:13.5px;color:var(--t);background:var(--bg);outline:none;transition:all .14s}
+.fi:focus{border-color:var(--g);background:var(--wh)}
+.fi.err{border-color:var(--red)}
+textarea.fi{resize:vertical;min-height:72px;line-height:1.55}
+.ferr{font-size:11px;color:var(--red);margin-top:4px;font-weight:600;display:none}
+.ferr.on{display:block}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.phr{display:flex;gap:7px}
+.ph-code{width:74px;padding:10px 8px;border:1.5px solid var(--brd);border-radius:var(--r);font-family:Manrope,sans-serif;font-size:13px;font-weight:700;text-align:center;background:var(--gl);outline:none}
+.pw-wrap{position:relative}
+.pw-eye{position:absolute;right:11px;top:11px;background:none;border:none;cursor:pointer;font-size:14px;color:var(--t3)}
+.pw-bars{display:flex;gap:3px;margin-top:6px}
+.pw-bar{height:3px;flex:1;border-radius:2px;background:var(--brd)}
+.pw-bar.w{background:#e53e3e}.pw-bar.m{background:#f59e0b}.pw-bar.s{background:var(--g3)}
+.otp-boxes{display:flex;gap:8px;justify-content:center;margin:12px 0}
+.otp-box{width:44px;height:50px;border:2px solid var(--brd);border-radius:var(--r);text-align:center;font-size:20px;font-weight:800;color:var(--t);background:var(--bg);outline:none;font-family:Manrope,sans-serif}
+.otp-box:focus{border-color:var(--g);background:var(--wh)}
+.otp-hint{background:var(--gl);border:1px solid var(--brd);border-radius:var(--r);padding:8px 12px;font-size:12px;color:var(--t2);text-align:center;margin-bottom:10px}
+.agree{display:flex;align-items:flex-start;gap:8px;margin-bottom:12px}
+.agree input{margin-top:2px;accent-color:var(--g);cursor:pointer}
+.agree label{font-size:12px;color:var(--t2);line-height:1.5}
+.agree a{color:var(--g);font-weight:700;text-decoration:none}
+.sbtn{width:100%;padding:12px;background:var(--g);color:#fff;border:none;border-radius:var(--r3);font-family:"Space Grotesk",sans-serif;font-size:13px;font-weight:800;cursor:pointer;transition:all .18s}
+.sbtn:hover{background:var(--g2)}
+.aerr{background:#fff5f5;border:1px solid #fed7d7;border-radius:var(--r);padding:9px 12px;font-size:12.5px;color:var(--red);font-weight:600;margin-bottom:12px;display:none}
+.aerr.on{display:block}
+/* UGC: report radio + blocked list */
+.rep-r{display:flex;align-items:center;gap:10px;padding:9px 12px;border:1.5px solid var(--brd);border-radius:var(--r);cursor:pointer;font-size:13.5px;color:var(--t)}
+.rep-r:hover{border-color:var(--g);background:var(--gl)}
+.rep-r input{accent-color:var(--g)}
+.bl-row{display:flex;align-items:center;gap:11px;padding:11px 12px;border:1px solid var(--brd);border-radius:var(--r);margin-bottom:8px}
+.bl-row .bl-av{width:38px;height:38px;border-radius:50%;background:var(--g);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800;font-size:15px}
+.bl-row .bl-info{flex:1;min-width:0}
+.bl-row .bl-nm{font-weight:700;font-size:14px;color:var(--t);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bl-row .bl-ph{font-size:11.5px;color:var(--t3);margin-top:2px}
+.bl-row .bl-unblock{padding:6px 14px;background:var(--gl);border:1px solid var(--brd);border-radius:50px;font-family:Manrope,sans-serif;font-size:12px;font-weight:700;color:var(--g);cursor:pointer}
+.bl-row .bl-unblock:hover{background:var(--g);color:#fff}
+.bl-empty{text-align:center;padding:30px;color:var(--t3);font-size:13.5px}
+/* AUTH DARK THEME */
+.modal.auth-dark{background:var(--auth-bg);color:var(--auth-text-primary);position:relative;overflow:hidden}
+.modal.auth-dark::before{content:"";position:absolute;top:-90px;right:-90px;width:240px;height:240px;border-radius:50%;background:var(--auth-accent-circle);opacity:.45;filter:blur(2px);z-index:0;pointer-events:none}
+.modal.auth-dark > *{position:relative;z-index:1}
+.modal.auth-dark .mhd{border-bottom:1px solid var(--auth-divider)}
+.modal.auth-dark .mhd h3{color:var(--auth-text-primary)}
+.modal.auth-dark .mcl{background:var(--auth-input-bg);color:var(--auth-text-primary)}
+.modal.auth-dark .mcl:hover{background:var(--auth-accent-circle)}
+.modal.auth-dark .atabs{background:var(--auth-input-bg)}
+.modal.auth-dark .atab{color:var(--auth-text-secondary)}
+.modal.auth-dark .atab.on{background:var(--auth-text-primary);color:var(--auth-bg);box-shadow:none}
+.modal.auth-dark .fl{color:var(--auth-text-secondary)}
+.modal.auth-dark .fi{background:var(--auth-input-bg);border-color:var(--auth-input-border);color:var(--auth-text-primary)}
+.modal.auth-dark .fi::placeholder{color:var(--auth-text-secondary);opacity:.6}
+.modal.auth-dark .fi:focus{border-color:var(--auth-input-focus);background:var(--auth-input-bg)}
+.modal.auth-dark .fi.err{border-color:var(--auth-error)}
+.modal.auth-dark .ph-code{background:var(--auth-input-bg);border-color:var(--auth-input-border);color:var(--auth-text-primary)}
+.modal.auth-dark .pw-bar{background:var(--auth-divider)}
+.modal.auth-dark .pw-eye{color:var(--auth-text-secondary)}
+.modal.auth-dark .agree label{color:var(--auth-text-secondary)}
+.modal.auth-dark .agree a{color:var(--auth-link)}
+.modal.auth-dark .agree input{accent-color:var(--auth-input-focus)}
+.modal.auth-dark .sbtn{background:var(--auth-button-light);color:var(--auth-button-light-tx)}
+.modal.auth-dark .sbtn:hover{background:#f0f0f0}
+.modal.auth-dark .ferr{color:var(--auth-error)}
+.modal.auth-dark .aerr{background:rgba(255,107,107,.08);border-color:rgba(255,107,107,.3);color:var(--auth-error)}
+.modal.auth-dark .otp-box{background:var(--auth-input-bg);border-color:var(--auth-input-border);color:var(--auth-text-primary)}
+.modal.auth-dark .otp-box:focus{border-color:var(--auth-input-focus);background:var(--auth-input-bg)}
+.modal.auth-dark .otp-hint{background:var(--auth-input-bg);border-color:var(--auth-input-border);color:var(--auth-text-secondary)}
+.modal.auth-dark #login-title,.modal.auth-dark #reg-title,.modal.auth-dark #otp-title{color:var(--auth-text-primary)}
+.modal.auth-dark #login-sub,.modal.auth-dark #reg-sub{color:var(--auth-text-secondary)}
+/* Auth divider with text */
+.auth-divider{display:flex;align-items:center;gap:12px;margin:14px 0;color:var(--auth-text-secondary);font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1.5px}
+.auth-divider::before,.auth-divider::after{content:"";flex:1;height:1px;background:var(--auth-divider)}
+/* Google sign-in button */
+.auth-btn-google{display:flex;align-items:center;justify-content:center;gap:11px;width:100%;padding:12px;background:var(--auth-google-bg);border:1.5px solid var(--auth-google-border);border-radius:var(--r3);font-family:Manrope,sans-serif;font-size:13px;font-weight:600;color:#1F1F1F;position:relative;transition:all .15s}
+.auth-btn-google[disabled]{opacity:.55;cursor:not-allowed}
+.auth-btn-google:not([disabled]){cursor:pointer}
+.auth-btn-google:not([disabled]):hover{background:#f8f9fa}
+.auth-btn-google svg,.auth-btn-google img{width:18px;height:18px;flex-shrink:0}
+.auth-btn-google .badge{position:absolute;top:-7px;right:10px;background:var(--auth-link);color:#fff;font-size:9px;font-weight:800;padding:2px 7px;border-radius:8px;letter-spacing:.5px}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.cat-opt{padding:8px 4px;border:1.5px solid var(--brd);border-radius:var(--r);text-align:center;cursor:pointer;font-size:11px;font-weight:700;color:var(--t2);transition:all .12s}
+.cat-opt:hover{border-color:var(--g);color:var(--g)}
+.cat-opt.on{background:var(--g);border-color:var(--g);color:#fff}
+.cat-opt i{font-size:17px;display:block;margin-bottom:2px;font-style:normal}
+.img-drop{border:2px dashed var(--brd);border-radius:var(--r);padding:18px;text-align:center;cursor:pointer;transition:all .13s;background:var(--bg)}
+.img-drop:hover{border-color:var(--g);background:var(--gl)}
+.img-prev{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.img-thumb{width:62px;height:62px;object-fit:cover;border-radius:var(--r);border:1.5px solid var(--brd);cursor:pointer;transition:opacity .2s}
+.img-thumb:hover{opacity:.7}
+/* DETAIL */
+.det-top{display:flex;align-items:center;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--brd);background:var(--wh)}
+.det-back{background:none;border:none;font-size:14px;font-weight:700;color:var(--g);cursor:pointer;font-family:Manrope,sans-serif;display:flex;align-items:center;gap:5px}
+.det-body{display:flex;min-height:400px;flex-wrap:wrap}
+.det-left{flex:1;min-width:260px;padding:22px 26px;overflow-y:auto;max-height:72vh}
+.det-right{width:360px;min-width:260px;background:#111;position:relative;flex-shrink:0;display:flex;align-items:center;justify-content:center;min-height:380px}
+.det-right img{width:100%;height:100%;object-fit:contain;min-height:380px}
+.sl-btn{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.88);border:none;font-size:17px;cursor:pointer;display:none;align-items:center;justify-content:center;z-index:2}
+#sl-prev{left:8px}#sl-next{right:8px}
+.sl-dots{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);display:flex;gap:5px;z-index:2}
+.sl-dot{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.5);cursor:pointer}
+.sl-dot.on{background:#fff}
+.det-offer{display:flex;align-items:center;gap:6px;margin-bottom:12px}
+.det-h{font-family:"Space Grotesk",sans-serif;font-size:22px;font-weight:700;color:var(--g);margin-bottom:10px;line-height:1.3}
+.det-meta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.det-tag{display:flex;align-items:center;gap:5px;font-size:12.5px;font-weight:600;color:var(--t2)}
+.det-desc{font-size:13.5px;line-height:1.75;color:var(--t);margin-bottom:18px;white-space:pre-wrap}
+.det-owner{display:flex;align-items:flex-start;gap:11px;padding:13px;background:var(--gl);border-radius:var(--r);border:1px solid var(--brd);margin-bottom:14px}
+.det-av{width:42px;height:42px;border-radius:50%;background:var(--g);display:flex;align-items:center;justify-content:center;color:#fff;font-size:18px;font-weight:800;flex-shrink:0;cursor:pointer}
+.det-nm{font-weight:800;font-size:14px;cursor:pointer;color:var(--g);text-decoration:underline;text-underline-offset:2px}
+.det-om{font-size:11px;color:var(--t2);margin-top:2px}
+.ph-link{display:inline-flex;align-items:center;gap:7px;margin-top:9px;font-size:13px;font-weight:700;color:var(--g);text-decoration:none;background:var(--wh);padding:8px 14px;border-radius:var(--r3);border:1px solid var(--brd)}
+.ph-lock{display:inline-flex;align-items:center;gap:6px;margin-top:9px;font-size:12.5px;font-weight:600;color:var(--t3);cursor:pointer;padding:7px 12px;border-radius:var(--r3);border:1px solid var(--brd);background:var(--bg)}
+.req-row{display:flex;gap:7px}
+.req-inp{flex:1;padding:10px 12px;border:1.5px solid var(--brd);border-radius:var(--r);font-family:Manrope,sans-serif;font-size:13px;color:var(--t);background:var(--bg);outline:none}
+.req-inp:focus{border-color:var(--g)}
+.req-btn{padding:10px 16px;background:var(--g);color:#fff;border:none;border-radius:var(--r);font-family:Manrope,sans-serif;font-size:13px;font-weight:700;cursor:pointer}
+/* CHAT */
+.chat-list{max-height:420px;overflow-y:auto}
+.chat-item{display:flex;align-items:center;gap:10px;padding:12px 14px;cursor:pointer;border-bottom:1px solid var(--brd);transition:background .12s}
+.chat-item:hover{background:var(--gl)}
+.chat-av{width:38px;height:38px;border-radius:50%;background:var(--g);display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px;font-weight:800;flex-shrink:0}
+.chat-un{margin-left:auto;background:var(--red);color:#fff;border-radius:20px;padding:2px 7px;font-size:11px;font-weight:800}
+.chat-win{display:flex;flex-direction:column;height:420px}
+.chat-head{display:flex;align-items:center;gap:9px;padding:11px 14px;border-bottom:1px solid var(--brd);flex-shrink:0}
+.back-btn{background:none;border:none;cursor:pointer;font-size:18px;color:var(--t2)}
+.chat-msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:9px;background:var(--bg)}
+.cm{max-width:72%;padding:8px 12px;border-radius:13px;font-size:13px;line-height:1.55;word-break:break-word}
+.cm.me{align-self:flex-end;background:var(--g);color:#fff;border-bottom-right-radius:3px}
+.cm.them{align-self:flex-start;background:var(--wh);border:1px solid var(--brd);border-bottom-left-radius:3px}
+.cm-t{font-size:10px;opacity:.6;margin-top:2px}
+.chat-input{display:flex;gap:7px;padding:9px 12px;border-top:1px solid var(--brd);flex-shrink:0}
+.chat-input input{flex:1;padding:9px 12px;border:1.5px solid var(--brd);border-radius:var(--r);font-family:Manrope,sans-serif;font-size:13px;color:var(--t);background:var(--bg);outline:none}
+.chat-input input:focus{border-color:var(--g)}
+.chat-input button{padding:9px 14px;background:var(--g);color:#fff;border:none;border-radius:var(--r);font-family:Manrope,sans-serif;font-size:13px;font-weight:700;cursor:pointer}
+/* TOAST */
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#0a1a10;color:#fff;padding:10px 22px;border-radius:var(--r3);font-size:13.5px;font-weight:700;z-index:99999;white-space:nowrap;box-shadow:0 8px 28px rgba(0,0,0,.3);animation:tin .3s ease}
+.toast.ok{background:var(--g)}.toast.err{background:var(--red)}
+@keyframes tin{from{opacity:0;transform:translateX(-50%) translateY(10px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
+/* FOOTER */
+.footer{background:linear-gradient(160deg,#071510,#0d2218)}
+.footer-grid{max-width:1080px;margin:0 auto;padding:40px 24px 30px;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:26px}
+.ft{font-size:11px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;color:rgba(255,255,255,.32);margin-bottom:13px}
+.flinks{display:flex;flex-direction:column;gap:8px}
+.flinks a{color:rgba(255,255,255,.6);text-decoration:none;font-size:14px;font-weight:600;cursor:pointer;transition:color .14s}
+.flinks a:hover{color:var(--g3)}
+.footer-bot{border-top:1px solid rgba(255,255,255,.07);padding:14px 24px;text-align:center;font-size:13px;color:rgba(255,255,255,.28);max-width:1080px;margin:0 auto}
+::-webkit-scrollbar{width:5px}::-webkit-scrollbar-thumb{background:var(--brd);border-radius:3px}
+.ibody h3{font-family:"Space Grotesk",sans-serif;color:var(--g);margin-bottom:12px}
+.ibody p{margin-bottom:10px;font-size:14px;color:var(--t2);line-height:1.7}
+.ibody ul,.ibody ol{margin-left:20px;margin-bottom:10px}
+.ibody li{margin-bottom:5px;font-size:14px;color:var(--t2)}
+@media(max-width:640px){.nav{padding:0 14px}.nav-tabs{display:none}.mission-inner,.frow{grid-template-columns:1fr}.det-right{width:100%}.items-grid,.filter-bar{padding-left:14px;padding-right:14px}.hero-stats{gap:18px}.cat-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* SOQIT-LUCIDE-CSS */
+.chip svg { width: 16px; height: 16px; vertical-align: middle; margin-right: 4px; display: inline-block; }
+.chip.on svg { color: #fff; }
+.cat-opt i { display: block; margin-bottom: 2px; line-height: 0; }
+.cat-opt i svg { width: 28px; height: 28px; display: inline-block; margin: 0 auto; color: var(--g); }
+.cat-opt.on i svg { color: #fff; }
+
+/* SOQIT-NOTIFICATIONS-CSS */
+.bell-btn{position:relative;width:38px;height:38px;border:1.5px solid var(--brd);border-radius:50%;background:var(--wh);cursor:pointer;display:inline-flex;align-items:center;justify-content:center;color:var(--g);transition:all .15s}
+.bell-btn:hover{border-color:var(--g);background:var(--gl)}
+.bell-btn svg{width:20px;height:20px}
+.bell-badge{position:absolute;top:-2px;right:-2px;min-width:18px;height:18px;padding:0 4px;background:#E53935;color:#fff;border-radius:9px;border:2px solid var(--wh);font-size:10px;font-weight:800;line-height:14px;display:flex;align-items:center;justify-content:center}
+.notif-dd{position:fixed;top:70px;right:20px;background:var(--wh);border:1.5px solid var(--brd);border-radius:var(--r2);box-shadow:var(--sh2);width:340px;max-height:480px;z-index:9999;display:none;flex-direction:column}
+.notif-dd.open{display:flex}
+.nd-head{padding:14px 16px;border-bottom:1px solid var(--brd);display:flex;align-items:center;justify-content:space-between;gap:8px}
+.nd-title{font-weight:800;font-size:15px;color:var(--t1)}
+.nd-read-all{background:none;border:none;color:var(--g);font-size:11px;font-weight:700;cursor:pointer;padding:4px 8px;border-radius:6px;font-family:inherit}
+.nd-read-all:hover{background:var(--gl)}
+.nd-body{flex:1;overflow-y:auto;max-height:400px}
+.nd-empty{padding:40px 20px;text-align:center;color:var(--t3);font-size:48px;line-height:1.5}
+.nd-empty span{font-size:13px;color:var(--t2)}
+.nd-row{padding:12px 16px;border-bottom:1px solid var(--brd);cursor:pointer;display:flex;gap:10px;align-items:flex-start;transition:background .12s}
+.nd-row:hover{background:var(--bg)}
+.nd-row.unread{background:var(--gl);border-left:3px solid var(--g);padding-left:13px}
+.nd-row-icon{font-size:22px;line-height:1;flex-shrink:0;margin-top:2px}
+.nd-row-body{flex:1;min-width:0}
+.nd-row-title{font-weight:700;font-size:13px;color:var(--t1);margin-bottom:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.nd-row-text{font-size:12px;color:var(--t2);line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.nd-row-time{font-size:10px;color:var(--t3);margin-top:3px;font-weight:600}
+</style>
+</head>
+<body>
+
+<img id="_logo" onload="setLogos()" src="https://img.soqit.uz/logo-256.png?v=2" style="display:none" alt="">
+
+<nav class="nav">
+  <img id="nlogo" src="" alt="Soqit" onclick="goHome();setNav(this)" style="height:62px;cursor:pointer;object-fit:contain;mix-blend-mode:multiply">
+  <div class="nav-tabs">
+    <button class="ntab on" onclick="goHome();setNav(this)">Bosh sahifa</button>
+    <button class="ntab" onclick="goItems();setNav(this)">E'lonlar</button>
+    <button class="ntab" onclick="goHow();setNav(this)">Qanday ishlaydi</button>
+  </div>
+  <div class="nav-right">
+    <div class="lang-wrap" id="lw">
+      <button class="lang-btn" onclick="toggleLang()" aria-label="Til tanlash"><span id="lf">&#127482;&#127487;</span> <span id="lc">UZ</span> &#9660;</button>
+      <div class="lang-dd" id="ldd"></div>
+    </div>
+    <div id="auth-area" style="display:flex;gap:8px">
+      <button class="btn-login" onclick="openAuth('login')">Kirish</button>
+      <button class="btn-reg" onclick="openAuth('reg')">Ro'yxat</button>
+    </div>
+    <div id="user-area" style="display:none;align-items:center;gap:8px">
+      <button class="btn-post" onclick="tryPost()">+ E'lon</button>
+      <button class="bell-btn" id="bell-btn" onclick="toggleNotifPanel(event)" aria-label="Bildirishnomalar">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+        <span class="bell-badge" id="bell-badge" style="display:none">0</span>
+      </button>
+      <div class="user-chip" onclick="togglePDD()" role="button" tabindex="0" aria-label="Profil menyusi" onkeydown="if(event.key==='Enter'||event.key===' ')togglePDD()">
+        <div class="uav" id="u-av">A</div>
+        <div style="font-size:13px;font-weight:700" id="u-nm">User</div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="prof-dd" id="pdd">
+  <div class="pd-head"><div class="pd-nm" id="dd-nm"></div><div class="pd-ph" id="dd-ph"></div></div>
+  <button class="pd-item" onclick="goProfile()">&#128100; Mening profilim</button>
+  <button class="pd-item" onclick="goMyItems()">&#128203; Mening e'lonlarim</button>
+  <button class="pd-item" onclick="openChats()">&#128172; Xabarlar</button>
+  <button class="pd-item" onclick="togglePDD();openBlocked()">&#128683; Bloklangan foydalanuvchilar</button>
+  <button class="pd-item red" onclick="logout()">&#128682; Chiqish</button>
+</div>
+
+<!-- Notifications dropdown -->
+<div class="notif-dd" id="ndd">
+  <div class="nd-head">
+    <div class="nd-title">&#128276; Bildirishnomalar</div>
+    <button class="nd-read-all" onclick="markAllNotifsRead()">Hammasi o\'qildi</button>
+  </div>
+  <div class="nd-body" id="nd-body">
+    <div class="nd-empty">&#128276;<br><span>Bildirishnomalar yo\'q</span></div>
+  </div>
+</div>
+
+<!-- HOME -->
+<div id="pg-home">
+  <section class="hero">
+    <img id="hlogo" src="" class="hero-logo" alt="Soqit">
+    <div id="hero-tag" class="hero-tag">&#127807; O'zbekistondagi birinchi bepul almashish platformasi</div>
+    <h1 id="hero-h1" class="hero-h1">Kerak bo'lsa oling, keraksiz bo'lsa bering<br>va <em>savobga ega bo'ling!</em></h1>
+    <p id="hero-sub" class="hero-sub">Uyingizda yig'ilib qolgan narsalarni ehtiyoji bor insonga bering. Bepul. Oson. Hayrli.</p>
+    <div class="hero-search">
+      <input type="search" id="hsq" placeholder="Nima qidiryapsiz? (divan, kitob, kiyim...)" autocomplete="off" onkeydown="if(event.key==='Enter')hSearch()">
+      <button onclick="hSearch()">&#128269;</button>
+    </div>
+    <div class="hero-cta">
+      <button class="btn-main" onclick="tryPost()">&#127873; Narsa berish</button>
+      <button class="btn-ghost" onclick="goItems();setNav(document.querySelectorAll('.ntab')[1])">E'lonlarni ko'rish</button>
+    </div>
+    <div class="hero-stats">
+      <div><div class="hst-n" id="h-si">0</div><div class="hst-l">E'lonlar</div></div>
+      <div><div class="hst-n" id="h-su">0</div><div class="hst-l">Foydalanuvchi</div></div>
+      <div><div class="hst-n">150+</div><div class="hst-l">Shahar</div></div>
+    </div>
+  </section>
+
+  <section class="sec" style="background:#f7fdf8">
+    <div class="sec-inner">
+      <div style="text-align:center;margin-bottom:28px"><h2 class="sec-title" id="recent-title">Oxirgi e'lonlar</h2></div>
+      <div class="cards-grid" id="recent-grid"></div>
+      <div style="text-align:center;margin-top:24px">
+        <button onclick="goItems()" style="padding:11px 28px;background:var(--g);color:#fff;border:none;border-radius:var(--r);font-family:Manrope,sans-serif;font-size:14px;font-weight:700;cursor:pointer">Hammasini ko'rish</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec mis-sec" style="background:var(--wh);border-top:1.5px solid var(--brd);border-bottom:1.5px solid var(--brd)">
+    <div class="sec-inner">
+      <div class="mission-inner">
+        <div>
+          <div id="mis-badge" class="mis-badge">MISSIYAMIZ</div>
+          <h2 id="mis-h" class="mis-h">Bir narsa berish orqali dunyoni o'zgartirish</h2>
+          <p id="mis-p1" class="mis-p">Soqit — O'zbekistonda keraksiz narsalarni bepul boshqalarga berish orqali chiqindilarni kamaytiradigan va jamoa birligini mustahkamlaydigan platforma.</p>
+          <p id="mis-p2" class="mis-p">Har bir berilgan narsa — bir oilaga yordam, bir qalbning savobga erishishi.</p>
+          <button class="btn-main mis-btn" onclick="tryPost()" style="margin-top:6px">&#127873; Narsa berish</button>
+        </div>
+        <div class="stats-box">
+          <div class="stats-4">
+            <div class="stat-item"><div class="stat-num" id="m-su">0</div><div class="stat-lbl m-stat-l">A'zolar</div></div>
+            <div class="stat-item"><div class="stat-num" id="m-si">0</div><div class="stat-lbl m-stat-l">E'lonlar</div></div>
+            <div class="stat-item"><div class="stat-num">14</div><div class="stat-lbl m-stat-l">Viloyat</div></div>
+            <div class="stat-item"><div class="stat-num" id="m-sg">0</div><div class="stat-lbl m-stat-l">Berildi</div></div>
+          </div>
+          <p id="mis-footer" style="text-align:center;font-size:11px;color:var(--t3);margin-top:14px">Notijorat &#183; Bepul &#183; Mahalliy</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec how-sec" id="how-sec" style="background:var(--bg);border-bottom:1.5px solid var(--brd)">
+    <div class="sec-inner" style="text-align:center">
+      <h2 id="how-title" style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:800;margin-bottom:5px">Qanday ishlaydi?</h2>
+      <p id="how-sub" style="color:var(--t2);font-size:13.5px">3 ta oson qadam</p>
+      <div class="how-steps">
+        <div class="how-step"><div class="how-ico">&#128241;</div><div class="how-n how-nn">Qadam 1</div><div id="s1-t" class="how-t">Ro'yxatdan o'ting</div><div id="s1-d" class="how-d">Telefon raqamingiz bilan tezda</div></div>
+        <div class="how-step"><div class="how-ico">&#128248;</div><div class="how-n how-nn">Qadam 2</div><div id="s2-t" class="how-t">E'lon joylashtiring</div><div id="s2-d" class="how-d">Rasm va tavsif bilan 2 daqiqada</div></div>
+        <div class="how-step"><div class="how-ico">&#129309;</div><div class="how-n how-nn">Qadam 3</div><div id="s3-t" class="how-t">Topshiring</div><div id="s3-d" class="how-d">Muhtoj odam so'rov yuboradi</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-sec">
+    <div style="position:absolute;top:-100px;right:-100px;width:400px;height:400px;border-radius:50%;background:rgba(60,183,87,.06);pointer-events:none"></div>
+    <div style="position:absolute;bottom:-80px;left:-80px;width:350px;height:350px;border-radius:50%;background:rgba(26,92,46,.08);pointer-events:none"></div>
+    <div style="max-width:560px;margin:0 auto;text-align:center;position:relative;z-index:1">
+      <img id="clogo" src="" style="height:130px;margin-bottom:20px;object-fit:contain;mix-blend-mode:screen;filter:brightness(0.9) contrast(1.1)" alt="Soqit">
+      <h2 id="cta-h" style="font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700;color:#fff;margin-bottom:11px">Bugun birinchi qadamni qo'ying</h2>
+      <p id="cta-p" style="font-size:14px;color:rgba(255,255,255,.6);margin-bottom:26px;line-height:1.65">Ro'yxatdan o'ting va birinchi narsangizni bering.</p>
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <button class="btn-main" onclick="openAuth('reg')">A'zo bo'lish — Bepul</button>
+        <button class="btn-ghost" onclick="goItems()" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.2)">E'lonlarni ko'rish</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ITEMS -->
+<div id="pg-items" style="display:none">
+  <div class="filter-bar" id="filter-bar">
+    <span style="font-family:'Space Grotesk',sans-serif;font-size:14px;font-weight:800;margin-right:4px" id="items-title"></span>
+    <div id="cat-chips" style="display:flex;gap:2px;flex-wrap:wrap"></div>
+    <div class="search-bar"><span>&#128269;</span><input type="search" id="sq" placeholder="" autocomplete="off" oninput="loadItems()"></div>
+  </div>
+  <div class="items-grid" id="items-grid"></div>
+</div>
+
+<!-- PROFILE PAGE -->
+<div id="pg-profile" style="display:none">
+  <div class="prof-page">
+    <div style="background:var(--wh);border-radius:20px;border:1.5px solid var(--brd);overflow:hidden;margin-bottom:16px;box-shadow:var(--sh)">
+      <div class="prof-cover">
+        <div class="prof-av-big" id="pp-av">A</div>
+      </div>
+      <div style="padding:52px 24px 24px">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;gap:12px">
+          <div>
+            <h2 style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:700;margin-bottom:4px" id="pp-nm">Ism</h2>
+            <div style="font-size:13px;color:var(--t2);margin-bottom:4px" id="pp-city">&#128205; Shahar</div>
+            <div style="font-size:13px;font-weight:700;color:var(--g)" id="pp-ph"></div>
+          </div>
+          <button onclick="toggleProfEdit()" style="padding:9px 20px;background:none;border:1.5px solid var(--brd);border-radius:50px;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;color:var(--t2);cursor:pointer">&#9998; Tahrirlash</button>
+        </div>
+        <div class="prof-stat-grid">
+          <div class="prof-stat"><div style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:800;color:var(--g)" id="pp-cnt">0</div><div style="font-size:11px;color:var(--t2);margin-top:3px;font-weight:600">E'lonlar</div></div>
+          <div class="prof-stat"><div style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:800;color:var(--g)">&#11088; 5.0</div><div style="font-size:11px;color:var(--t2);margin-top:3px;font-weight:600">Reyting</div></div>
+          <div class="prof-stat"><div style="font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:800;color:var(--g)" id="pp-join">—</div><div style="font-size:11px;color:var(--t2);margin-top:3px;font-weight:600">A'zo bo'lgan</div></div>
+        </div>
+        <div id="pp-extra" style="display:none;margin-top:14px;background:var(--gl);border-radius:10px;padding:12px;border:1px solid var(--brd);font-size:13px;color:var(--t2)"></div>
+      </div>
+    </div>
+    <!-- Edit form -->
+    <div id="pp-form" style="display:none;background:var(--wh);border-radius:16px;border:1.5px solid var(--brd);padding:22px;margin-bottom:16px;box-shadow:var(--sh)">
+      <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:700;margin-bottom:16px;color:var(--g)">&#9998; Ma'lumotlarni to'ldiring</h3>
+      <div class="frow">
+        <div class="fg"><label class="fl">Yoshi</label><input id="pp-age" type="number" min="14" max="99" placeholder="25" class="fi" autocomplete="off"></div>
+        <div class="fg"><label class="fl">Jinsi</label><select id="pp-gender" class="fi"><option value="">Tanlang</option><option>Erkak</option><option>Ayol</option></select></div>
+      </div>
+      <div class="fg"><label class="fl">Kasbi / Soha</label><input id="pp-job" placeholder="Dasturchi, O'qituvchi..." class="fi" autocomplete="off"></div>
+      <div class="fg"><label class="fl">O'zingiz haqingizda</label><textarea id="pp-bio" class="fi" style="min-height:80px" placeholder="Qisqacha..."></textarea></div>
+      <div style="display:flex;gap:10px">
+        <button onclick="saveProfExtra()" style="padding:11px 24px;background:var(--g);color:#fff;border:none;border-radius:50px;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;cursor:pointer">&#128190; Saqlash</button>
+        <button onclick="document.getElementById('pp-form').style.display='none'" style="padding:11px 20px;background:none;border:1.5px solid var(--brd);border-radius:50px;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;color:var(--t2);cursor:pointer">Bekor</button>
+      </div>
+    </div>
+    <!-- My items -->
+    <div style="background:var(--wh);border-radius:16px;border:1.5px solid var(--brd);overflow:hidden;box-shadow:var(--sh)">
+      <div style="padding:16px 20px;border-bottom:1px solid var(--brd);display:flex;align-items:center;justify-content:space-between">
+        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:15px;font-weight:700">&#128203; Mening e'lonlarim</h3>
+        <button onclick="tryPost()" style="padding:7px 16px;background:var(--g);color:#fff;border:none;border-radius:50px;font-family:Manrope,sans-serif;font-size:12px;font-weight:700;cursor:pointer">+ Yangi</button>
+      </div>
+      <div style="padding:16px" id="pp-items-grid"></div>
+    </div>
+  </div>
+</div>
+
+<!-- AUTH MODAL -->
+<div class="ov off" id="auth-ov" onclick="if(event.target===this)closeAuth()">
+<div class="modal">
+  <div class="mhd"><h3 id="auth-title">Kirish</h3><button class="mcl" onclick="closeAuth()">&#10005;</button></div>
+  <div class="mbd">
+    <div class="atabs" id="atabs">
+      <button class="atab on" onclick="switchTab('login',this)">Kirish</button>
+      <button class="atab" onclick="switchTab('reg',this)">Ro'yxat</button>
+    </div>
+    <div style="text-align:center;margin-bottom:14px"><img id="alogo" src="" alt="Soqit" style="height:52px;object-fit:contain"></div>
+    <div class="aerr" id="aerr"></div>
+    <!-- LOGIN -->
+    <div id="f-login">
+      <div id="login-title" style="font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:800;text-align:center;margin-bottom:3px">Xush kelibsiz!</div>
+      <div id="login-sub" style="font-size:13px;color:var(--t2);text-align:center;margin-bottom:14px">Telefon raqamingiz bilan kiring</div>
+      <button class="auth-btn-google" type="button" disabled onclick="googleSoonToast()">
+        <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3c-1.6 4.7-6.1 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.4 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.5-5.2l-6.2-5.2c-2 1.4-4.6 2.4-7.3 2.4-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.4 39.5 16.1 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.2 5.7l6.2 5.2c-.4.4 6.7-4.9 6.7-14.9 0-1.3-.1-2.4-.4-3.5z"/></svg>
+        <span>Google bilan kirish</span>
+        <small class="badge">TEZ ORADA</small>
+      </button>
+      <div class="auth-divider"><span>yoki</span></div>
+      <div class="fg"><label class="fl" id="ll-phone">Telefon</label>
+        <div class="phr"><input class="ph-code" value="+998" readonly>
+        <input class="fi" id="l-ph" type="tel" inputmode="numeric" pattern="[0-9 ]{9,12}" placeholder="91 234 56 78" maxlength="12" autocomplete="tel-national" oninput="this.value=this.value.replace(/\D/g,'')"></div>
+        <div class="ferr" id="l-phe">To'g'ri raqam kiriting</div>
+      </div>
+      <div class="fg"><label class="fl" id="ll-pw">Parol</label>
+        <div class="pw-wrap"><input class="fi" id="l-pw" type="password" placeholder="Parolingiz" autocomplete="current-password">
+        <button class="pw-eye" type="button" onclick="toggleEye('l-pw',this)">&#128065;</button></div>
+        <div class="ferr" id="l-pwe">Parol kiriting</div>
+      </div>
+      <div style="text-align:right;margin-top:-6px;margin-bottom:10px"><a id="forgot-link" onclick="openForgot()" style="font-size:12px;color:var(--auth-link);font-weight:700;cursor:pointer;text-decoration:none">Parolni unutdingizmi?</a></div>
+      <button class="sbtn" id="login-submit" onclick="doLogin()">Kirish &#8594;</button>
+    </div>
+    <!-- FORGOT PASSWORD -->
+    <div id="f-forgot" style="display:none">
+      <div id="forgot-title" style="font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:800;text-align:center;margin-bottom:3px">Parolni qaytarish</div>
+      <div id="forgot-sub" style="font-size:13px;color:var(--auth-text-secondary);text-align:center;margin-bottom:14px">Telefon raqamingizni kiriting — SMS kod yuboramiz</div>
+      <!-- Stage A: phone -->
+      <div id="fg-stage-phone">
+        <div class="fg"><label class="fl">Telefon</label>
+          <div class="phr"><input class="ph-code" value="+998" readonly>
+          <input class="fi" id="fg-ph" type="tel" inputmode="numeric" pattern="[0-9 ]{9,12}" placeholder="91 234 56 78" maxlength="12" autocomplete="tel-national" oninput="this.value=this.value.replace(/\D/g,'')"></div>
+          <div class="ferr" id="fg-phe">To'g'ri raqam kiriting</div>
+        </div>
+        <button class="sbtn" id="fg-send-btn" onclick="doForgotSendOtp()">SMS kod olish &#8594;</button>
+      </div>
+      <!-- Stage B: OTP -->
+      <div id="fg-stage-otp" style="display:none">
+        <p style="font-size:13px;color:var(--auth-text-secondary);text-align:center;margin-bottom:10px">Kod: <strong id="fg-otp-ph"></strong></p>
+        <div class="otp-hint">&#128242; SMS kod 3 daqiqa amal qiladi</div>
+        <div class="otp-boxes" id="fg-otp-boxes"></div>
+        <div style="text-align:center;font-size:12px;color:var(--auth-text-secondary);margin-bottom:10px">
+          Kod kelmadimi? <button id="fg-rb" onclick="doForgotResend()" disabled style="background:none;border:none;color:var(--auth-link);font-weight:700;cursor:pointer;font-family:Manrope,sans-serif;font-size:12px">(<span id="fg-rt">60</span>s)</button>
+        </div>
+        <button class="sbtn" onclick="doForgotVerifyOtp()">&#10003; Kodni tasdiqlash</button>
+      </div>
+      <!-- Stage C: new password -->
+      <div id="fg-stage-pw" style="display:none">
+        <p style="font-size:13px;color:var(--auth-text-secondary);text-align:center;margin-bottom:14px">Telefon tasdiqlandi. Yangi parolni kiriting.</p>
+        <div class="fg"><label class="fl">Yangi parol</label>
+          <div class="pw-wrap"><input class="fi" id="fg-pw" type="password" placeholder="Kamida 6 belgi" minlength="6" maxlength="128" autocomplete="new-password">
+          <button class="pw-eye" type="button" onclick="toggleEye('fg-pw',this)">&#128065;</button></div>
+          <div class="ferr" id="fg-pwe">Kuchli parol kiriting</div>
+        </div>
+        <button class="sbtn" id="fg-reset-btn" onclick="doForgotReset()">Parolni yangilash &#8594;</button>
+      </div>
+      <div style="text-align:center;margin-top:14px"><a onclick="switchTab('login')" style="font-size:12px;color:var(--auth-link);font-weight:700;cursor:pointer;text-decoration:none">&#8592; Kirish ekraniga qaytish</a></div>
+    </div>
+    <!-- REGISTER -->
+    <div id="f-reg" style="display:none">
+      <div id="reg-title" style="font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:800;text-align:center;margin-bottom:3px">Hisob yaratish</div>
+      <div id="reg-sub" style="font-size:13px;color:var(--t2);text-align:center;margin-bottom:14px">Savobga ega bo'ling!</div>
+      <button class="auth-btn-google" type="button" disabled onclick="googleSoonToast()">
+        <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3c-1.6 4.7-6.1 8-11.3 8-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.4 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.5-5.2l-6.2-5.2c-2 1.4-4.6 2.4-7.3 2.4-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.4 39.5 16.1 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.2 5.7l6.2 5.2c-.4.4 6.7-4.9 6.7-14.9 0-1.3-.1-2.4-.4-3.5z"/></svg>
+        <span>Google bilan kirish</span>
+        <small class="badge">TEZ ORADA</small>
+      </button>
+      <div class="auth-divider"><span>yoki</span></div>
+      <div class="fg"><label class="fl" id="rl-name">Ism va familiya</label>
+        <input class="fi" id="r-nm" placeholder="Sardor Rahimov" maxlength="60" autocomplete="off">
+        <div class="ferr" id="r-nme">Ismingizni kiriting</div>
+      </div>
+      <div class="fg"><label class="fl" id="rl-phone">Telefon</label>
+        <div class="phr"><input class="ph-code" value="+998" readonly>
+        <input class="fi" id="r-ph" type="tel" inputmode="numeric" pattern="[0-9 ]{9,12}" placeholder="91 234 56 78" maxlength="12" autocomplete="tel-national" oninput="this.value=this.value.replace(/\D/g,'')"></div>
+        <div class="ferr" id="r-phe">To'g'ri raqam kiriting</div>
+      </div>
+      <div class="fg"><label class="fl" id="rl-pw">Parol</label>
+        <div class="pw-wrap"><input class="fi" id="r-pw" type="password" placeholder="Kamida 6 belgi" minlength="6" maxlength="128" autocomplete="new-password" oninput="pwStr(this.value)">
+        <button class="pw-eye" type="button" onclick="toggleEye('r-pw',this)">&#128065;</button></div>
+        <div class="pw-bars"><div class="pw-bar" id="pb1"></div><div class="pw-bar" id="pb2"></div><div class="pw-bar" id="pb3"></div><div class="pw-bar" id="pb4"></div></div>
+        <div style="font-size:10px;color:var(--auth-text-secondary);font-weight:600" id="pw-lbl"></div>
+        <div class="ferr" id="r-pwe">Kuchli parol kiriting</div>
+      </div>
+      <div class="agree"><input type="checkbox" id="r-ag"><label for="r-ag" id="rl-agree">Men <a href="/terms" target="_blank" rel="noopener">shartlar</a> bilan roziman</label></div>
+      <button class="sbtn" id="reg-submit" onclick="doReg()">SMS kod olish &#8594;</button>
+    </div>
+    <!-- OTP -->
+    <div id="f-otp" style="display:none">
+      <div id="otp-title" style="font-family:'Space Grotesk',sans-serif;font-size:16px;font-weight:800;text-align:center;margin-bottom:10px">SMS Tasdiqlash</div>
+      <p style="font-size:13px;color:var(--t2);text-align:center;margin-bottom:10px">Kod: <strong id="otp-ph"></strong></p>
+      <div class="otp-hint">&#128242; SMS kod 3 daqiqa amal qiladi</div>
+      <div class="otp-boxes" id="otp-boxes"></div>
+      <div style="text-align:center;font-size:12px;color:var(--t2);margin-bottom:10px">
+        Kod kelmadimi? <button id="rb" onclick="resend()" disabled style="background:none;border:none;color:var(--g);font-weight:700;cursor:pointer;font-family:Manrope,sans-serif;font-size:12px">(<span id="rt">60</span>s)</button>
+      </div>
+      <button class="sbtn" onclick="doOtp()">&#10003; Tasdiqlash</button>
+    </div>
+  </div>
+</div></div>
+
+<!-- POST MODAL -->
+<div class="ov off" id="post-ov" onclick="if(event.target===this)closePost()">
+<div class="modal" style="max-width:490px">
+  <div class="mhd"><h3 id="post-title">&#127873; E'lon berish</h3><button class="mcl" onclick="closePost()">&#10005;</button></div>
+  <div class="mbd">
+    <div class="fg"><label class="fl" id="pl-cat">Kategoriya</label><div class="cat-grid" id="p-cats"></div></div>
+    <div class="fg"><label class="fl" id="pl-title">Sarlavha</label>
+      <input class="fi" id="p-title" placeholder="Masalan: Eski divan, yaxshi holat" maxlength="80" autocomplete="off">
+      <div class="ferr" id="p-title-e">Sarlavha kiriting</div>
+    </div>
+    <div class="fg"><label class="fl" id="pl-desc">Tavsif</label>
+      <textarea class="fi" id="p-desc" placeholder="Holati, o'lchami..."></textarea>
+    </div>
+    <div class="frow">
+      <div class="fg"><label class="fl" id="pl-vil">Viloyat</label>
+        <select class="fi" id="p-vil" onchange="onVilChange(this.value)">
+          <option value="">-- Viloyat --</option>
+          <option>Toshkent shahri</option><option>Toshkent viloyati</option>
+          <option>Farg'ona viloyati</option><option>Namangan viloyati</option>
+          <option>Andijon viloyati</option><option>Samarqand viloyati</option>
+          <option>Buxoro viloyati</option><option>Qashqadaryo viloyati</option>
+          <option>Surxondaryo viloyati</option><option>Jizzax viloyati</option>
+          <option>Sirdaryo viloyati</option><option>Navoiy viloyati</option>
+          <option>Xorazm viloyati</option><option>Qoraqalpog'iston</option>
+        </select>
+      </div>
+      <div class="fg"><label class="fl" id="pl-city">Shahar / Tuman</label>
+        <select class="fi" id="p-city"><option value="">Avval viloyat</option></select>
+      </div>
+    </div>
+    <div class="fg"><label class="fl" id="pl-street">Ko'cha / MFY (ixtiyoriy)</label>
+      <input class="fi" id="p-street" placeholder="Mustaqillik ko'chasi, 12-uy..." autocomplete="off">
+    </div>
+    <div class="fg"><label class="fl" id="pl-imgs">Rasmlar (6 tagacha)</label>
+      <div class="img-drop" onclick="document.getElementById('f-inp').click()" id="drop-zone">
+        <input type="file" id="f-inp" accept="image/*" multiple style="display:none" onchange="handleImgs(this)">
+        <div style="font-size:26px;margin-bottom:6px">&#128248;</div>
+        <p style="font-size:12px;color:var(--t2);font-weight:600">Bosing yoki tashlang</p>
+        <p style="font-size:11px;color:var(--t3);margin-top:2px">JPG, PNG — 6 tagacha</p>
+      </div>
+      <div class="img-prev" id="img-prev"></div>
+      <div id="img-cnt" style="font-size:11px;color:var(--t3);margin-top:4px"></div>
+    </div>
+    <button class="sbtn" onclick="submitPost()">&#10003; Joylashtirish</button>
+  </div>
+</div></div>
+
+<!-- DETAIL MODAL -->
+<div class="ov off" id="det-ov" onclick="if(event.target===this)closeDet()">
+<div class="modal modal-wide">
+  <div class="det-top">
+    <button class="det-back" onclick="closeDet()">&#8249; Orqaga</button>
+    <button class="mcl" onclick="closeDet()">&#10005;</button>
+  </div>
+  <div class="det-body">
+    <div class="det-left">
+      <div class="det-offer">
+        <svg width="14" height="14" viewBox="0 0 14 14"><polygon points="0,0 14,0 14,14" fill="#c0380a"/></svg>
+        <span id="d-offer" style="font-size:12px;font-weight:800;color:#c0380a;letter-spacing:.5px">TAKLIF</span>
+        <span style="font-size:12px;color:var(--t3);margin-left:8px" id="d-date"></span>
+      </div>
+      <div style="display:flex;align-items:flex-start;gap:10px;justify-content:space-between">
+        <h2 class="det-h" id="d-h" style="flex:1;margin-bottom:0"></h2>
+        <button id="d-report-btn" onclick="openReport('listing',curDet&&curDet.id)" style="background:none;border:1px solid var(--brd);color:var(--t3);font-size:14px;padding:6px 10px;border-radius:50px;cursor:pointer;flex-shrink:0;font-family:Manrope,sans-serif;display:none" title="Shikoyat qilish">🚩</button>
+      </div>
+      <div class="det-meta" id="d-meta"></div>
+      <p class="det-desc" id="d-desc"></p>
+      <div class="det-owner" id="d-own"></div>
+      <div class="req-row">
+        <input class="req-inp" id="req-inp" placeholder="Xabar yozing..." autocomplete="off">
+        <button class="req-btn" onclick="sendReq()">So'rash &#128232;</button>
+      </div>
+    </div>
+    <div class="det-right" id="d-right">
+      <div id="d-img" style="width:100%;height:100%;min-height:380px;display:flex;align-items:center;justify-content:center"></div>
+      <button class="sl-btn" id="sl-prev" onclick="slide(-1)">&#8249;</button>
+      <button class="sl-btn" id="sl-next" onclick="slide(1)">&#8250;</button>
+      <div class="sl-dots" id="sl-dots"></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- PROFILE MODAL (others) -->
+<div class="ov off" id="prof-ov" onclick="if(event.target===this)closeProfMod()">
+<div class="modal" style="max-width:360px">
+  <div class="mhd"><h3>&#128100; Profil</h3><button class="mcl" onclick="closeProfMod()">&#10005;</button></div>
+  <div class="mbd" style="text-align:center">
+    <div id="pm-av" style="width:68px;height:68px;border-radius:50%;background:var(--g);display:flex;align-items:center;justify-content:center;color:#fff;font-size:28px;font-weight:800;margin:0 auto 12px"></div>
+    <div id="pm-nm" style="font-family:'Space Grotesk',sans-serif;font-size:19px;font-weight:700;margin-bottom:4px"></div>
+    <div id="pm-ct" style="font-size:13px;color:var(--t2);margin-bottom:16px"></div>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px">
+      <div style="background:var(--gl);border-radius:12px;padding:14px;border:1px solid var(--brd)">
+        <div id="pm-cnt" style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:800;color:var(--g)">—</div>
+        <div style="font-size:11px;color:var(--t2);margin-top:3px;font-weight:600">E'lonlar</div>
+      </div>
+      <div style="background:var(--gl);border-radius:12px;padding:14px;border:1px solid var(--brd)">
+        <div style="font-family:'Space Grotesk',sans-serif;font-size:22px;font-weight:800;color:var(--g)">&#11088; 5.0</div>
+        <div style="font-size:11px;color:var(--t2);margin-top:3px;font-weight:600">Reyting</div>
+      </div>
+    </div>
+    <div id="pm-join" style="font-size:12px;color:var(--t3);margin-bottom:14px"></div>
+    <button id="pm-chat" onclick="chatFromMod()" style="width:100%;padding:11px;background:var(--g);color:#fff;border:none;border-radius:50px;font-family:Manrope,sans-serif;font-size:14px;font-weight:700;cursor:pointer;display:none">&#128172; Xabar yozish</button>
+    <div id="pm-actions" style="display:none;margin-top:10px;display:flex;gap:8px;flex-direction:column">
+      <button id="pm-report" onclick="openReport('user',viewUser&&viewUser.id)" style="width:100%;padding:9px;background:#fff;color:var(--red);border:1.5px solid #fed7d7;border-radius:50px;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;cursor:pointer">🚩 Shikoyat qilish</button>
+      <button id="pm-block" onclick="doBlockFromMod()" style="width:100%;padding:9px;background:#fff;color:var(--t2);border:1.5px solid var(--brd);border-radius:50px;font-family:Manrope,sans-serif;font-size:13px;font-weight:700;cursor:pointer">🚫 Bloklash</button>
+    </div>
+  </div>
+</div></div>
+
+<!-- REPORT MODAL -->
+<div class="ov off" id="rep-ov" onclick="if(event.target===this)closeReport()">
+<div class="modal" style="max-width:420px">
+  <div class="mhd"><h3>🚩 <span id="rep-title">Shikoyat sababi</span></h3><button class="mcl" onclick="closeReport()">&#10005;</button></div>
+  <div class="mbd">
+    <div id="rep-reasons" style="display:flex;flex-direction:column;gap:8px;margin-bottom:14px">
+      <label class="rep-r"><input type="radio" name="rep-reason" value="spam" checked> <span>Spam yoki yolg'on ma'lumot</span></label>
+      <label class="rep-r"><input type="radio" name="rep-reason" value="fraud"> <span>Firibgarlik</span></label>
+      <label class="rep-r"><input type="radio" name="rep-reason" value="inappropriate"> <span>Nomaqbul kontent</span></label>
+      <label class="rep-r"><input type="radio" name="rep-reason" value="fake"> <span>Soxta e'lon</span></label>
+      <label class="rep-r"><input type="radio" name="rep-reason" value="other"> <span>Boshqa</span></label>
+    </div>
+    <textarea id="rep-desc" class="fi" rows="3" placeholder="Qo'shimcha izoh (ixtiyoriy)" maxlength="500" style="resize:vertical;min-height:60px;margin-bottom:12px"></textarea>
+    <button class="sbtn" id="rep-send" onclick="doReport()">Yuborish</button>
+  </div>
+</div></div>
+
+<!-- BLOCKED USERS MODAL -->
+<div class="ov off" id="bl-ov" onclick="if(event.target===this)closeBlocked()">
+<div class="modal" style="max-width:420px;max-height:80vh;display:flex;flex-direction:column">
+  <div class="mhd"><h3>🚫 <span id="bl-title">Bloklangan foydalanuvchilar</span></h3><button class="mcl" onclick="closeBlocked()">&#10005;</button></div>
+  <div class="mbd" id="bl-list" style="overflow-y:auto"></div>
+</div></div>
+
+<!-- CHAT MODAL -->
+<div class="ov off" id="chat-ov" onclick="if(event.target===this)closeChatMod()">
+<div class="modal" style="max-width:480px;padding:0;border-radius:18px;overflow:hidden">
+  <div class="mhd" style="padding:14px 18px"><h3>&#128172; Xabarlar</h3><button class="mcl" onclick="closeChatMod()">&#10005;</button></div>
+  <div id="c-list-view"><div class="chat-list" id="c-list"></div></div>
+  <div id="c-win-view" style="display:none">
+    <div class="chat-win">
+      <div class="chat-head">
+        <button class="back-btn" onclick="showChatList()">&#8592;</button>
+        <div class="uav" id="cw-av" style="width:30px;height:30px;font-size:13px">A</div>
+        <div style="margin-left:8px;font-size:13px;font-weight:700" id="cw-nm"></div>
+      </div>
+      <div class="chat-msgs" id="chat-msgs"></div>
+      <div class="chat-input">
+        <input id="chat-inp" placeholder="Xabar..." autocomplete="off" onkeydown="if(event.key==='Enter')sendMsg()">
+        <button onclick="sendMsg()">Yuborish</button>
+      </div>
+    </div>
+  </div>
+</div></div>
+
+<!-- INFO MODAL -->
+<div class="ov off" id="info-ov" onclick="if(event.target===this)closeInfo()">
+<div class="modal" style="max-width:580px;max-height:85vh">
+  <div class="mhd"><h3 id="info-title">Ma'lumot</h3><button class="mcl" onclick="closeInfo()">&#10005;</button></div>
+  <div class="mbd ibody" id="info-body"></div>
+</div></div>
+
+</div>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <img id="flogo" src="" style="height:52px;margin-bottom:12px;display:block;object-fit:contain;mix-blend-mode:screen" alt="Soqit">
+      <p id="footer-about" style="font-size:13px;line-height:1.65;color:rgba(255,255,255,.4)">Berganingiz sizniki!<br>O'zbekiston, 2026</p>
+    </div>
+    <div><div class="ft" id="ft-h1">Biz haqimizda</div>
+      <div class="flinks">
+        <a onclick="openInfo('about')" id="fl-mission">Missiyamiz</a>
+        <a onclick="openInfo('team')" id="fl-team">Jamoa</a>
+        <a onclick="openInfo('news')" id="fl-news">Yangiliklar</a>
+        <a onclick="openInfo('partners')" id="fl-partners">Hamkorlar</a>
+      </div>
+    </div>
+    <div><div class="ft" id="ft-h2">Yordam</div>
+      <div class="flinks">
+        <a onclick="openInfo('guide')" id="fl-guide">Qo'llanma</a>
+        <a onclick="openInfo('rules')" id="fl-rules">Qoidalar</a>
+        <a onclick="openInfo('safety')" id="fl-safety">Xavfsizlik</a>
+        <a onclick="openInfo('contact')" id="fl-aloqa">Aloqa</a>
+      </div>
+    </div>
+    <div><div class="ft" id="ft-h3">Huquqiy</div>
+      <div class="flinks">
+        <a href="/privacy" id="fl-privacy">Maxfiylik siyosati</a>
+        <a href="/terms" id="fl-terms">Foydalanish shartlari</a>
+        <a onclick="openInfo('cookie')" id="fl-cookie">Cookie siyosati</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bot" id="footer-bot">&#169; 2026 Soqit. Barcha huquqlar himoyalangan.</div>
+</footer>
+
+<script>
+
+
+/* Soqit — Main JS v5 (no backticks, no duplicates) */
+var API='', S={}, user=null, uploadImgs=[], selCat='', curCat='all', curDet=null;
+var slImgs=[], slIdx=0, viewUser=null, chatPartner=null, pollTimer=null, otpTimer=null;
+var regData={}, editingId=null, lang=localStorage.getItem('sq_lang')||'uz';
+
+var CATS=[
+  {k:'Mebel',i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3" /><path d="M3 16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v1.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5V11a2 2 0 0 0-4 0z" /><path d="M5 18v2" /><path d="M19 18v2" /></svg>',uz:'Mebel',ru:'Мебель',en:'Furniture'},
+  {k:'Kiyim',i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z" /></svg>',uz:'Kiyim',ru:'Одежда',en:'Clothes'},
+  {k:'Texnika',i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="20" x="5" y="2" rx="2" ry="2" /><path d="M12 18h.01" /></svg>',uz:'Texnika',ru:'Техника',en:'Electronics'},
+  {k:'Kitob',i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7v14" /><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></svg>',uz:'Kitob',ru:'Книги',en:'Books'},
+  {k:'Bolalar',i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5" /><path d="M15 12h.01" /><path d="M19.38 6.813A9 9 0 0 1 20.8 10.2a2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1" /><path d="M9 12h.01" /></svg>',uz:'Bolalar',ru:'Детские',en:'Kids'},
+  {k:'Uy jihozi',i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg>',uz:'Uy jihozi',ru:'Для дома',en:'Home'},
+  {k:"O'simlik",i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" /><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" /></svg>',uz:"O'simlik",ru:'Растения',en:'Plants'},
+  {k:'Sport',i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18.5" cy="17.5" r="3.5" /><circle cx="5.5" cy="17.5" r="3.5" /><circle cx="15" cy="5" r="1" /><path d="M12 17.5V14l-3-3 4-3 2 3h2" /></svg>',uz:'Sport',ru:'Спорт',en:'Sport'},
+  {k:'Oshxona',i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8" /><path d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7" /><path d="m2.1 21.8 6.4-6.3" /><path d="m19 5-7 7" /></svg>',uz:'Oshxona',ru:'Кухня',en:'Kitchen'},
+  {k:'Asbob',i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /></svg>',uz:'Asbob',ru:'Инструменты',en:'Tools'},
+  {k:"San'at",i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z" /><circle cx="13.5" cy="6.5" r=".5" fill="currentColor" /><circle cx="17.5" cy="10.5" r=".5" fill="currentColor" /><circle cx="6.5" cy="12.5" r=".5" fill="currentColor" /><circle cx="8.5" cy="7.5" r=".5" fill="currentColor" /></svg>',uz:"San'at",ru:'Искусство',en:'Art'},
+  {k:'Boshqa',i:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z" /><path d="M12 22V12" /><polyline points="3.29 7 12 12 20.71 7" /><path d="m7.5 4.27 9 5.15" /></svg>',uz:'Boshqa',ru:'Прочее',en:'Other'}
+];
+function catName(c){for(var i=0;i<CATS.length;i++)if(CATS[i].k===c)return CATS[i][lang]||CATS[i].uz;return c||'';}
+function catKey(localName){for(var i=0;i<CATS.length;i++){if(CATS[i].uz===localName||CATS[i].ru===localName||CATS[i].en===localName||CATS[i].k===localName)return CATS[i].k;}return localName;}
+
+var VIL={
+  "Toshkent shahri":["Chilonzor","Yunusobod","Mirzo Ulug'bek","Shayxontohur","Uchtepa","Yakkasaroy","Olmazar","Mirobod","Bektemir","Sergeli","Yashnobod","Zangiota"],
+  "Toshkent viloyati":["Chirchiq","Olmaliq","Angren","Bekobod","Nurafshon","Yangiyo'l","Bo'ka","G'azalkent","Ohangaron","Parkent","Piskent","Qibray"],
+  "Farg'ona viloyati":["Farg'ona","Marg'ilon","Qo'qon","Rishton","Quva","Beshariq","Bog'dod","Buvayda","Dang'ara","Furqat","Toshloq","Uchko'prik","Yozyovon","Oltiariq"],
+  "Namangan viloyati":["Namangan","Chust","Chortoq","Pop","To'raqo'rg'on","Uychi","Yangiqo'rg'on","Uchqo'rg'on","Kosonsoy","Norin"],
+  "Andijon viloyati":["Andijon","Asaka","Shahrixon","Xo'jaobod","Marhamat","Oltinko'l","Baliqchi","Buloqboshi","Jalaquduq","Qo'rg'ontepa","Xonobod"],
+  "Samarqand viloyati":["Samarqand","Kattaqo'rg'on","Urgut","Bulungur","Ishtixon","Jomboy","Nurobod","Pastdarg'om","Payariq","Toyloq","Chelak"],
+  "Buxoro viloyati":["Buxoro","Kogon","G'ijduvon","Jondor","Qorakol","Olot","Peshku","Romitan","Shofirkon","Vobkent"],
+  "Qashqadaryo viloyati":["Qarshi","Shahrisabz","Kitob","G'uzor","Kasbi","Koson","Muborak","Nishon","Yakkabog'","Chiroqchi"],
+  "Surxondaryo viloyati":["Termiz","Denov","Boysun","Angor","Jarqo'rg'on","Sherobod","Uzun","Oltinsoy"],
+  "Jizzax viloyati":["Jizzax","G'allaorol","Zomin","Arnasoy","Baxmal","Forish","Paxtakor","Zafarobod"],
+  "Sirdaryo viloyati":["Guliston","Shirin","Boyovut","Sardoba","Oqoltin","Mirzaobod","Xovos"],
+  "Navoiy viloyati":["Navoiy","Nurota","Zarafshon","Uchquduq","Karmana","Qiziltepa","Xatirchi"],
+  "Xorazm viloyati":["Urganch","Xiva","Bog'ot","Gurlan","Hazorasp","Qo'shko'pir","Shovot","Yangiariq"],
+  "Qoraqalpog'iston":["Nukus","Beruniy","Chimboy","Kegeyli","Mo'ynoq","Qo'ng'irot","Shumanay","To'rtko'l","Xo'jayli"]
+};
+
+var INFO={
+  about:{t:"Missiyamiz",b:"<h3>Soqit haqida</h3><p>"+(S.info_about||"Soqit — O'zbekistonda keraksiz narsalarni bepul boshqalarga berish platformasi.")+"</p>"},
+  team:{t:"Jamoa",b:"<h3>Bizning jamoa</h3><p>"+(S.info_team||"Soqit jamoasi O'zbekiston yoshlaridan iborat.")+"</p>"},
+  news:{t:"Yangiliklar",b:"<h3>Yangiliklar</h3><p>"+(S.info_news||"<strong>Aprel 2026</strong> — Soqit ishga tushdi!")+"</p>"},
+  partners:{t:"Hamkorlar",b:"<h3>Hamkorlar</h3><p>"+(S.info_partners||"Hamkorlik: info@soqit.uz")+"</p>"},
+  guide:{t:"Qo'llanma",b:"<h3>Qo'llanma</h3>"+(S.info_guide||"<ol><li>Ro'yxatdan o'ting</li><li>E'lon bering</li><li>So'rov qabul qiling</li><li>Topshiring!</li></ol>")},
+  rules:{t:"Qoidalar",b:"<h3>Qoidalar</h3>"+(S.info_rules||"<ul><li>Faqat bepul narsalar</li><li>To'g'ri ma'lumot</li><li>Hurmat bilan munosabat</li></ul>")},
+  safety:{t:"Xavfsizlik",b:"<h3>Xavfsizlik</h3><p>"+(S.info_safety||"Hech qachon pul o'tkazmang! Ochiq joyda uchrashing.")+"</p>"},
+  contact:{t:"Aloqa",b:"<h3>Aloqa</h3><p>Email: "+(S.contact_email||"info@soqit.uz")+"<br>Telegram: "+(S.contact_tg||"@soqit_uz")+"</p>"},
+  privacy:{t:"Maxfiylik",b:"<h3>Maxfiylik</h3><p>"+(S.info_privacy||"Malumotlar uchinchi shaxslarga berilmaydi.")+"</p>"},
+  terms:{t:"Shartlar",b:"<h3>Shartlar</h3><p>"+(S.info_terms||"Platforma faqat bepul almashish uchun.")+"</p>"},
+  cookie:{t:"Cookie",b:"<h3>Cookie</h3><p>"+(S.info_cookie||"Zaruriy cookie fayllari login uchun ishlatiladi.")+"</p>"}
+};
+
+var TR={
+  uz:{home:"Bosh sahifa",items:"E'lonlar",how:"Qanday ishlaydi",login:"Kirish",reg:"Ro'yxat",
+    give:"Narsa berish",browse:"E'lonlarni ko'rish",see_all:"Hammasini ko'rish",
+    no_items:"E'lonlar yo'q",no_msgs:"Xabarlar yo'q",no_my:"Hali e'lon yo'q",
+    members:"A'zolar",given:"Berildi",cities:"Shahar",verified:"Tasdiqlangan",
+    just_now:"Hozir",joined:"A'zo bo'lgan",rating:"Reyting",views:"ko'rildi",
+    edit:"Tahrirlash",del:"O'chirish",del_q:"Bu e'lonni o'chirasizmi?",
+    updated:"Yangilandi!",posted:"E'lon joylashtirildi!",deleted:"O'chirildi",
+    cat_req:"Kategoriya tanlang!",title_req:"Sarlavha kiriting",
+    my_prof:"Mening profilim",my_items:"Mening e'lonlarim",msgs:"Xabarlar",out:"Chiqish",
+    all:"Hammasi",srch:"Qidirish...",offer:"TAKLIF",no_photo:"Rasm yo'q",send:"Yuborish",
+    ask_write:"Xabar yozing...",phone_lock:"Telefon raqamni ko'rish uchun kiring",
+    new_post:"E'lon berish",edit_post:"E'lonni tahrirlash",submit:"Joylashtirish",
+    update:"Yangilash",save:"Saqlash",cancel:"Bekor",saved:"Saqlandi!",
+    age:"Yoshi",gender:"Jinsi",job:"Kasbi",bio:"Haqimda",male:"Erkak",female:"Ayol",
+    viloyat:"Viloyat",city_d:"Shahar / Tuman",street:"Ko'cha (ixtiyoriy)",
+    imgs_lbl:"Rasmlar (6 tagacha)",img_hint:"Bosing yoki tashlang",
+    sel_vil:"-- Viloyat --",sel_city:"Avval viloyat tanlang",
+    cta_join:"A'zo bo'lish — Bepul",cta_browse:"E'lonlarni ko'rish",
+    reg_title:"Hisob yaratish",reg_sub:"Savobga ega bo'ling!",
+    f_name:"Ism va familiya",f_phone:"Telefon",f_city:"Shahar",f_password:"Parol",f_password2:"Parolni tasdiqlang",
+    f_agree:"Foydalanish shartlari bilan roziman",f_name_err:"Ismingizni kiriting",f_phone_err:"To'g'ri raqam kiriting",
+    login_title:"Tizimga kirish",login_sub:"Qaytib kelganingizdan xursandmiz!",
+    otp_title:"SMS Tasdiqlash",otp_resend:"Qayta yuborish",otp_verify:"Tasdiqlash",otp_sent:"Kod yuborildi:",
+    category:"Kategoriya",title_f:"Sarlavha",desc_f:"Tavsif",welcome:"Xush kelibsiz!",
+    prof_edit:"Tahrirlash",recent:"So'nggi e'lonlar",request_btn:"So'rov yuborish",
+    ft_about:"Biz haqimizda",ft_links:"Yordam",ft_contact:"Huquqiy",ft_rights:"Barcha huquqlar himoyalangan.",
+    ft_mission:"Missiyamiz",ft_team:"Jamoa",ft_news:"Yangiliklar",ft_partners:"Hamkorlar",
+    ft_guide:"Qo'llanma",ft_rules:"Qoidalar",ft_safety:"Xavfsizlik",ft_aloqa:"Aloqa",
+    ft_privacy:"Maxfiylik siyosati",ft_terms:"Foydalanish shartlari",ft_cookie:"Cookie siyosati",
+    hero_tag:"O'zbekistondagi birinchi bepul almashish platformasi",
+    hero_h1a:"Kerak bo'lsa oling, keraksiz bo'lsa bering",hero_h1b:"savobga ega bo'ling!",
+    hero_sub:"Uyingizda yig'ilib qolgan narsalarni ehtiyoji bor insonga bering.\nBepul. Oson. Insoniy.",
+    hero_srch:"Nima qidiryapsiz?",
+    mis_badge:"MISSIYAMIZ",mis_h:"Bir narsa berish orqali dunyoni o'zgartirish",
+    mis_p1:"Soqit — O'zbekistonda keraksiz narsalarni boshqalarga bepul berish platformasi. Bizning maqsad — ortiqcha narsalarga yangi hayot bag'ishlash.",
+    mis_p2:"Har birimizda keraksiz narsalar bor — biri uchun keraksiz, boshqa biri uchun kerakli.",
+    mis_btn:"Narsa berish",
+    how_title:"Qanday ishlaydi?",how_sub:"3 ta oson qadam",step:"Qadam",s1_title:"Ro'yxatdan o'ting",s1_desc:"Telefon raqamingiz bilan 1 daqiqada ro'yxatdan o'ting",
+    s2_title:"E'lon joylashtiring",s2_desc:"Keraksiz narsangizni rasmga olib, e'lon bering",
+    s3_title:"Topshiring",s3_desc:"Qabul qiluvchi bilan bog'laning va narsani topshiring",
+    cta_h:"Bugun birinchi qadamni qo'ying",cta_p:"Birgalikda yaxshilik qilaylik",
+    recent_title:"OXIRGI E'LONLAR",
+    m_items:"E'lonlar",m_users:"Foydalanuvchilar",m_shares:"Ulashishlar",m_cities_cnt:"Shaharlar"},
+  ru:{home:"Главная",items:"Объявления",how:"Как работает",login:"Войти",reg:"Регистрация",
+    give:"Отдать вещь",browse:"Смотреть",see_all:"Смотреть все",
+    no_items:"Объявлений нет",no_msgs:"Сообщений нет",no_my:"Объявлений нет",
+    members:"Участники",given:"Отдано",cities:"Города",verified:"Проверено",
+    just_now:"Сейчас",joined:"Дата регистрации",rating:"Рейтинг",views:"просмотров",
+    edit:"Изменить",del:"Удалить",del_q:"Удалить это объявление?",
+    updated:"Обновлено!",posted:"Объявление размещено!",deleted:"Удалено",
+    cat_req:"Выберите категорию!",title_req:"Введите заголовок",
+    my_prof:"Мой профиль",my_items:"Мои объявления",msgs:"Сообщения",out:"Выйти",
+    all:"Все",srch:"Поиск...",offer:"БЕСПЛАТНО",no_photo:"Нет фото",send:"Отправить",
+    ask_write:"Напишите сообщение...",phone_lock:"Войдите чтобы увидеть телефон",
+    new_post:"Разместить",edit_post:"Редактировать",submit:"Разместить",
+    update:"Обновить",save:"Сохранить",cancel:"Отмена",saved:"Сохранено!",
+    age:"Возраст",gender:"Пол",job:"Профессия",bio:"О себе",male:"Мужской",female:"Женский",
+    viloyat:"Область",city_d:"Город / Район",street:"Улица (необязательно)",
+    imgs_lbl:"Фото (до 6)",img_hint:"Нажмите или перетащите",
+    sel_vil:"-- Область --",sel_city:"Сначала выберите область",
+    cta_join:"Присоединиться — Бесплатно",cta_browse:"Смотреть объявления",
+    reg_title:"Создать аккаунт",reg_sub:"Делайте добро!",
+    f_name:"Имя и фамилия",f_phone:"Телефон",f_city:"Город",f_password:"Пароль",f_password2:"Подтвердите пароль",
+    f_agree:"Согласен с условиями использования",f_name_err:"Введите имя",f_phone_err:"Введите правильный номер",
+    login_title:"Войти в систему",login_sub:"Рады вас видеть снова!",
+    otp_title:"Подтверждение SMS",otp_resend:"Отправить повторно",otp_verify:"Подтвердить",otp_sent:"Код отправлен:",
+    category:"Категория",title_f:"Заголовок",desc_f:"Описание",welcome:"Добро пожаловать!",
+    prof_edit:"Редактировать",recent:"Последние объявления",request_btn:"Отправить запрос",
+    ft_about:"О нас",ft_links:"Помощь",ft_contact:"Правовая информация",ft_rights:"Все права защищены.",
+    ft_mission:"Наша миссия",ft_team:"Команда",ft_news:"Новости",ft_partners:"Партнёры",
+    ft_guide:"Руководство",ft_rules:"Правила",ft_safety:"Безопасность",ft_aloqa:"Контакты",
+    ft_privacy:"Политика конфиденциальности",ft_terms:"Условия использования",ft_cookie:"Политика Cookie",
+    hero_tag:"Первая бесплатная платформа обмена в Узбекистане",
+    hero_h1a:"Нужно — бери, не нужно — отдай",hero_h1b:"делай добро!",
+    hero_sub:"Отдайте ненужные вещи тем, кому они нужны.\nБесплатно. Просто. По-человечески.",
+    hero_srch:"Что ищете?",
+    mis_badge:"НАША МИССИЯ",mis_h:"Изменить мир, отдавая вещи",
+    mis_p1:"Soqit — платформа для бесплатной передачи ненужных вещей в Узбекистане. Наша цель — дать вещам вторую жизнь.",
+    mis_p2:"У каждого есть ненужные вещи — то, что не нужно вам, может быть нужно другим.",
+    mis_btn:"Отдать вещь",
+    how_title:"Как это работает?",how_sub:"3 простых шага",step:"Шаг",s1_title:"Зарегистрируйтесь",s1_desc:"Регистрация по номеру телефона за 1 минуту",
+    s2_title:"Разместите объявление",s2_desc:"Сфотографируйте ненужную вещь и создайте объявление",
+    s3_title:"Передайте",s3_desc:"Свяжитесь с получателем и передайте вещь",
+    cta_h:"Сделайте первый шаг сегодня",cta_p:"Давайте делать добро вместе",
+    recent_title:"ПОСЛЕДНИЕ ОБЪЯВЛЕНИЯ",
+    m_items:"Объявления",m_users:"Участники",m_shares:"Передано",m_cities_cnt:"Города"},
+  en:{home:"Home",items:"Listings",how:"How it works",login:"Login",reg:"Register",
+    give:"Give something",browse:"Browse",see_all:"View all",
+    no_items:"No listings",no_msgs:"No messages",no_my:"No listings yet",
+    members:"Members",given:"Given",cities:"Cities",verified:"Verified",
+    just_now:"Just now",joined:"Joined",rating:"Rating",views:"views",
+    edit:"Edit",del:"Delete",del_q:"Delete this listing?",
+    updated:"Updated!",posted:"Listing posted!",deleted:"Deleted",
+    cat_req:"Select a category!",title_req:"Enter a title",
+    my_prof:"My profile",my_items:"My listings",msgs:"Messages",out:"Logout",
+    all:"All",srch:"Search...",offer:"FREE",no_photo:"No photo",send:"Send",
+    ask_write:"Write a message...",phone_lock:"Login to see phone number",
+    new_post:"Post listing",edit_post:"Edit listing",submit:"Post",
+    update:"Update",save:"Save",cancel:"Cancel",saved:"Saved!",
+    age:"Age",gender:"Gender",job:"Profession",bio:"About me",male:"Male",female:"Female",
+    viloyat:"Region",city_d:"City / District",street:"Street (optional)",
+    imgs_lbl:"Photos (up to 6)",img_hint:"Click or drop",
+    sel_vil:"-- Region --",sel_city:"Select region first",
+    cta_join:"Join — Free",cta_browse:"Browse listings",
+    reg_title:"Create account",reg_sub:"Do good!",
+    f_name:"Full name",f_phone:"Phone",f_city:"City",f_password:"Password",f_password2:"Confirm password",
+    f_agree:"I agree to the terms of use",f_name_err:"Enter your name",f_phone_err:"Enter a valid number",
+    login_title:"Sign in",login_sub:"Welcome back!",
+    otp_title:"SMS Verification",otp_resend:"Resend",otp_verify:"Verify",otp_sent:"Code sent:",
+    category:"Category",title_f:"Title",desc_f:"Description",welcome:"Welcome!",
+    prof_edit:"Edit",recent:"Recent listings",request_btn:"Send request",
+    ft_about:"About Us",ft_links:"Help",ft_contact:"Legal",ft_rights:"All rights reserved.",
+    ft_mission:"Our Mission",ft_team:"Team",ft_news:"News",ft_partners:"Partners",
+    ft_guide:"Guide",ft_rules:"Rules",ft_safety:"Safety",ft_aloqa:"Contact",
+    ft_privacy:"Privacy Policy",ft_terms:"Terms of Use",ft_cookie:"Cookie Policy",
+    hero_tag:"The first free sharing platform in Uzbekistan",
+    hero_h1a:"Need it — take it, don't need it — give it",hero_h1b:"do good!",
+    hero_sub:"Give your unused things to those who need them.\nFree. Simple. Human.",
+    hero_srch:"What are you looking for?",
+    mis_badge:"OUR MISSION",mis_h:"Change the world by giving things away",
+    mis_p1:"Soqit is a platform for free sharing of unused items in Uzbekistan. Our goal is to give things a second life.",
+    mis_p2:"Everyone has unused things — what you don't need might be exactly what someone else needs.",
+    mis_btn:"Give something",
+    how_title:"How does it work?",how_sub:"3 easy steps",step:"Step",s1_title:"Sign up",s1_desc:"Register with your phone number in 1 minute",
+    s2_title:"Post a listing",s2_desc:"Take a photo of your item and create a listing",
+    s3_title:"Hand it over",s3_desc:"Contact the recipient and hand over the item",
+    cta_h:"Take the first step today",cta_p:"Let's do good together",
+    recent_title:"RECENT LISTINGS",
+    m_items:"Listings",m_users:"Members",m_shares:"Shared",m_cities_cnt:"Cities"}
+};
+
+function t(k){return(TR[lang]&&TR[lang][k])||TR.uz[k]||k;}
+function s(k,fb){return S[k]||fb||'';}
+
+
+
+/* SOQIT-NOTIFICATIONS-JS */
+var notifPollTimer = null;
+var notifList = [];
+
+function toggleNotifPanel(ev) {
+  if (ev) ev.stopPropagation();
+  var pdd = document.getElementById('pdd');
+  if (pdd) pdd.classList.remove('open');
+  var ndd = document.getElementById('ndd');
+  if (!ndd) return;
+  var open = ndd.classList.toggle('open');
+  if (open) loadNotifications();
+}
+
+function loadNotifUnread() {
+  if (!user) return;
+  api('/api/notifications/unread?uid=' + user.id, 'GET', null, function(err, d) {
+    var b = document.getElementById('bell-badge');
+    if (!b) return;
+    if (!err && d && d.ok && d.count > 0) {
+      b.textContent = d.count > 9 ? '9+' : d.count;
+      b.style.display = 'flex';
+    } else {
+      b.style.display = 'none';
+    }
+  });
+}
+
+function loadNotifications() {
+  if (!user) return;
+  api('/api/notifications/list?uid=' + user.id + '&limit=30', 'GET', null, function(err, d) {
+    var body = document.getElementById('nd-body');
+    if (!body) return;
+    if (err || !d || !d.ok || !d.notifications) {
+      body.innerHTML = '<div class="nd-empty">&#128268;<br><span>Yuklab bo\'lmadi</span></div>';
+      return;
+    }
+    notifList = d.notifications;
+    if (!notifList.length) {
+      body.innerHTML = '<div class="nd-empty">&#128276;<br><span>Bildirishnomalar yo\'q</span></div>';
+      return;
+    }
+    body.innerHTML = notifList.map(function(n) {
+      var emoji = ({message:'&#128172;', request:'&#128235;', system:'&#128227;'})[n.type] || '&#128276;';
+      var title = (n.title || '').replace(/[<>]/g, '');
+      var bodyTxt = (n.body || '').replace(/[<>]/g, '');
+      var time = relTime(n.created);
+      return '<div class="nd-row' + (n.read ? '' : ' unread') + '" onclick="onNotifClick(' + n.id + ')">' +
+        '<div class="nd-row-icon">' + emoji + '</div>' +
+        '<div class="nd-row-body">' +
+          '<div class="nd-row-title">' + title + '</div>' +
+          '<div class="nd-row-text">' + bodyTxt + '</div>' +
+          '<div class="nd-row-time">' + time + '</div>' +
+        '</div>' +
+      '</div>';
+    }).join('');
+  });
+}
+
+function relTime(unixTs) {
+  var diff = Math.floor(Date.now() / 1000 - unixTs);
+  if (diff < 60) return 'Hozir';
+  if (diff < 3600) return Math.floor(diff/60) + ' daq oldin';
+  if (diff < 86400) return Math.floor(diff/3600) + ' soat oldin';
+  if (diff < 30*86400) return Math.floor(diff/86400) + ' kun oldin';
+  return new Date(unixTs * 1000).toLocaleDateString();
+}
+
+function onNotifClick(nid) {
+  var n = notifList.find(function(x) { return x.id === nid; });
+  if (!n || !user) return;
+  if (!n.read) {
+    api('/api/notifications/read/' + nid + '?uid=' + user.id, 'POST', {}, function() {});
+    n.read = 1;
+    loadNotifUnread();
+  }
+  // Navigate
+  if (n.type === 'message' && n.from_user_id) {
+    document.getElementById('ndd').classList.remove('open');
+    openChatWith(n.from_user_id, n.title || '');
+  } else if (n.type === 'request' && n.item_id) {
+    document.getElementById('ndd').classList.remove('open');
+    openDet(n.item_id);
+  }
+  loadNotifications();
+}
+
+function markAllNotifsRead() {
+  if (!user) return;
+  api('/api/notifications/read-all?uid=' + user.id, 'POST', {}, function() {
+    loadNotifUnread();
+    loadNotifications();
+  });
+}
+
+function startNotifPolling() {
+  stopNotifPolling();
+  if (!user) return;
+  loadNotifUnread();
+  notifPollTimer = setInterval(loadNotifUnread, 30000);
+}
+
+function stopNotifPolling() {
+  if (notifPollTimer) {
+    clearInterval(notifPollTimer);
+    notifPollTimer = null;
+  }
+}
+
+// Tashqarini bossa panelni yopish
+document.addEventListener('click', function(ev) {
+  if (!ev.target.closest('#ndd') && !ev.target.closest('#bell-btn')) {
+    var ndd = document.getElementById('ndd');
+    if (ndd) ndd.classList.remove('open');
+  }
+});
+
+
+/* LOGO */
+function setLogos(){
+  var src=document.getElementById('_logo')?document.getElementById('_logo').src:'';
+  if(!src)return;
+  ['nlogo','hlogo','alogo','flogo','clogo'].forEach(function(id){
+    var el=document.getElementById(id);if(el)el.src=src;
+  });
+}
+
+/* LANG */
+var LANGS={uz:{f:'🇺🇿',n:"O'zbek"},ru:{f:'🇷🇺',n:'Русский'},en:{f:'🇬🇧',n:'English'}};
+function buildLDD(){
+  var dd=document.getElementById('ldd');if(!dd)return;
+  var html='';
+  Object.keys(LANGS).forEach(function(c){
+    html+='<div class="lopt'+(c===lang?' on':'')+'" onclick="setLang(\''+c+'\')">'+LANGS[c].f+' '+LANGS[c].n+'</div>';
+  });
+  dd.innerHTML=html;
+  var lf=document.getElementById('lf');if(lf)lf.textContent=LANGS[lang].f;
+  var lc=document.getElementById('lc');if(lc)lc.textContent=lang.toUpperCase();
+}
+function setLang(c){lang=c;localStorage.setItem('sq_lang',c);document.getElementById('ldd').classList.remove('open');buildLDD();applyLang();}
+function toggleLang(){document.getElementById('ldd').classList.toggle('open');}
+function applyLang(){
+  /* Nav tabs */
+  var tabs=document.querySelectorAll('.ntab');
+  if(tabs[0])tabs[0].textContent=t('home');
+  if(tabs[1])tabs[1].textContent=t('items');
+  if(tabs[2])tabs[2].textContent=t('how');
+  /* Auth */
+  var aa=document.getElementById('auth-area');
+  if(aa){var abs=aa.querySelectorAll('button');
+    if(abs[0])abs[0].textContent=t('login');
+    if(abs[1])abs[1].textContent=t('reg');}
+  /* Post btn */
+  var pb=document.querySelector('.btn-post');if(pb)pb.textContent='+ '+t('items');
+  /* Dropdown */
+  var pds=document.querySelectorAll('.pd-item');
+  if(pds[0])pds[0].innerHTML='&#128100; '+t('my_prof');
+  if(pds[1])pds[1].innerHTML='&#128203; '+t('my_items');
+  if(pds[2])pds[2].innerHTML='&#128172; '+t('msgs');
+  if(pds[3])pds[3].innerHTML='&#128682; '+t('out');
+  /* Search */
+  var hsq=document.getElementById('hsq');if(hsq)hsq.placeholder=t('srch');
+  /* Hero buttons */
+  var hcta=document.querySelector('.hero-cta');
+  if(hcta){var hbs=hcta.querySelectorAll('button');
+    if(hbs[0])hbs[0].innerHTML='&#127873; '+t('give');
+    if(hbs[1])hbs[1].textContent=t('browse');}
+  /* CTA section buttons */
+  var ctaBtns=document.querySelectorAll('.cta-sec button');
+  if(ctaBtns[0])ctaBtns[0].textContent=t('cta_join');
+  if(ctaBtns[1])ctaBtns[1].textContent=t('cta_browse');
+  /* Hero stats labels */
+  var hstl=document.querySelectorAll('.hst-l');
+  if(hstl[0])hstl[0].textContent=t('members');
+  if(hstl[1])hstl[1].textContent=t('items');
+  if(hstl[2])hstl[2].textContent=t('given');
+  /* Section title: recent */
+  var secTitles=document.querySelectorAll('.sec-title');
+  secTitles.forEach(function(st){if(st.id==='recent-title')st.textContent=t('recent');});
+  /* See all btn */
+  var sab=document.getElementById('see-all-btn');if(sab)sab.textContent=t('see_all')+' →';
+  /* Profile edit btn */
+  var peb=document.getElementById('prof-edit-btn');if(peb)peb.innerHTML='&#9998; '+t('prof_edit');
+  /* Footer section titles */
+  var fth1=document.getElementById('ft-h1');if(fth1)fth1.textContent=t('ft_about');
+  var fth2=document.getElementById('ft-h2');if(fth2)fth2.textContent=t('ft_links');
+  var fth3=document.getElementById('ft-h3');if(fth3)fth3.textContent=t('ft_contact');
+  /* Footer links */
+  var flm=document.getElementById('fl-mission');if(flm)flm.textContent=t('ft_mission');
+  var flt=document.getElementById('fl-team');if(flt)flt.textContent=t('ft_team');
+  var fln=document.getElementById('fl-news');if(fln)fln.textContent=t('ft_news');
+  var flp=document.getElementById('fl-partners');if(flp)flp.textContent=t('ft_partners');
+  var flg=document.getElementById('fl-guide');if(flg)flg.textContent=t('ft_guide');
+  var flr=document.getElementById('fl-rules');if(flr)flr.textContent=t('ft_rules');
+  var fls=document.getElementById('fl-safety');if(fls)fls.textContent=t('ft_safety');
+  var fla=document.getElementById('fl-aloqa');if(fla)fla.textContent=t('ft_aloqa');
+  var flpr=document.getElementById('fl-privacy');if(flpr)flpr.textContent=t('ft_privacy');
+  var flte=document.getElementById('fl-terms');if(flte)flte.textContent=t('ft_terms');
+  var flco=document.getElementById('fl-cookie');if(flco)flco.textContent=t('ft_cookie');
+  /* Footer copyright */
+  var fbot=document.getElementById('footer-bot');if(fbot)fbot.textContent='© 2026 Soqit. '+t('ft_rights');
+  /* Build filter bar with translated categories */
+  buildFilterBar();
+  /* Login form */
+  var lt=document.getElementById('login-title');if(lt)lt.textContent=t('login_title');
+  var ls=document.getElementById('login-sub');if(ls)ls.textContent=t('login_sub');
+  var llp=document.getElementById('ll-phone');if(llp)llp.textContent=t('f_phone');
+  var llpw=document.getElementById('ll-pw');if(llpw)llpw.textContent=t('f_password');
+  var lsb=document.getElementById('login-submit');if(lsb)lsb.innerHTML=t('login')+' &#8594;';
+  /* Register form */
+  var rt=document.getElementById('reg-title');if(rt)rt.textContent=t('reg_title');
+  var rs=document.getElementById('reg-sub');if(rs)rs.textContent=t('reg_sub');
+  var rln=document.getElementById('rl-name');if(rln)rln.textContent=t('f_name');
+  var rlp=document.getElementById('rl-phone');if(rlp)rlp.textContent=t('f_phone');
+  var rlpw=document.getElementById('rl-pw');if(rlpw)rlpw.textContent=t('f_password');
+  var rla=document.getElementById('rl-agree');if(rla)rla.innerHTML=t('f_agree');
+  var rsb=document.getElementById('reg-submit');if(rsb)rsb.innerHTML='SMS &#8594;';
+  /* OTP form */
+  var ott=document.getElementById('otp-title');if(ott)ott.textContent=t('otp_title');
+  /* Nav auth buttons */
+  var atabs=document.querySelectorAll('.atab');
+  if(atabs[0])atabs[0].textContent=t('login');
+  if(atabs[1])atabs[1].textContent=t('reg');
+  /* Post form labels */
+  var pt=document.getElementById('post-title');if(pt)pt.innerHTML='&#127873; '+t('new_post');
+  var plc=document.getElementById('pl-cat');if(plc)plc.textContent=t('category');
+  var plt=document.getElementById('pl-title');if(plt)plt.textContent=t('title_f');
+  var pld=document.getElementById('pl-desc');if(pld)pld.textContent=t('desc_f');
+  var plv=document.getElementById('pl-vil');if(plv)plv.textContent=t('viloyat');
+  var plcy=document.getElementById('pl-city');if(plcy)plcy.textContent=t('city_d');
+  var pls=document.getElementById('pl-street');if(pls)pls.textContent=t('street');
+  var pli=document.getElementById('pl-imgs');if(pli)pli.textContent=t('imgs_lbl');
+  /* Settings-based content */
+  applySettings();
+  /* Reload cards for offer badge translation */
+  loadRecent();
+}
+
+/* API — token-bearing fetch wrapper */
+function getAuthToken(){return localStorage.getItem('sq_token')||'';}
+function setAuthToken(t){if(t)localStorage.setItem('sq_token',t);else localStorage.removeItem('sq_token');}
+function api(path,method,body,cb){
+  var headers={'Content-Type':'application/json'};
+  var tok=getAuthToken();
+  if(tok)headers['Authorization']='Bearer '+tok;
+  var opts={method:method||'GET',headers:headers};
+  if(body)opts.body=JSON.stringify(body);
+  fetch(API+path,opts).then(function(r){return r.json().then(function(d){return{status:r.status,d:d};});}).then(function(x){
+    if(x.status===401){setAuthToken('');try{user=null;localStorage.removeItem('sq_user');initAuth&&initAuth();}catch(_){}}
+    cb(null,x.d);
+  }).catch(function(e){cb(e,null);});
+}
+
+/* HELPERS */
+function esc(t){return(String(t||'')).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+function escAttr(t){return(String(t||'')).replace(/&/g,'&amp;').replace(/'/g,'&#39;').replace(/"/g,'&quot;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+/* Tugmani API call paytida disable qilish — spam-clickni oldini oladi */
+function setBusy(sel,busy){var b=typeof sel==='string'?document.querySelector(sel):sel; if(!b)return null; if(busy){b.disabled=true; b.dataset.origText=b.dataset.origText||b.textContent; b.style.opacity='0.6';} else {b.disabled=false; b.style.opacity='';} return b;}
+function gi(item){if(Array.isArray(item.images))return item.images;try{return JSON.parse(item.images||'[]');}catch(e){return[];}}
+function catI(c){for(var i=0;i<CATS.length;i++)if(CATS[i].k===c)return CATS[i].i;return'📦';}
+function nd(d){
+  if(!d)return'';var dt=new Date(d);var df=Math.floor((Date.now()-dt)/1000);
+  if(isNaN(df)||df<0)return t('just_now');
+  if(df<60)return t('just_now');
+  var timeWords={uz:{min:'daqiqa oldin',hr:'soat oldin',day:'kun oldin'},ru:{min:'мин. назад',hr:'ч. назад',day:'дн. назад'},en:{min:'min ago',hr:'hr ago',day:'days ago'}};
+  var tw=timeWords[lang]||timeWords.uz;
+  if(df<3600)return Math.floor(df/60)+' '+tw.min;
+  if(df<86400)return Math.floor(df/3600)+' '+tw.hr;
+  if(df<604800)return Math.floor(df/86400)+' '+tw.day;
+  var MO={uz:['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'],ru:['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'],en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']};
+  var ml=MO[lang]||MO.uz;
+  return dt.getDate()+' '+ml[dt.getMonth()]+', '+dt.getFullYear();
+}
+function fmtDate(d){
+  if(!d)return'';var dt=new Date(d);
+  var MO={uz:['yan','fev','mar','apr','may','iyun','iyul','avg','sen','okt','noy','dek'],ru:['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'],en:['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']};
+  var ml=MO[lang]||MO.uz;
+  return dt.getDate()+' '+ml[dt.getMonth()]+' '+dt.getFullYear();
+}
+function toast(msg,type){
+  var el=document.createElement('div');el.className='toast'+(type?' '+type:'');el.textContent=msg;
+  document.body.appendChild(el);setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el);},3200);
+}
+
+/* CLOSE dropdowns on outside click */
+document.addEventListener('click',function(e){
+  if(!e.target.closest('#lw')){var d=document.getElementById('ldd');if(d)d.classList.remove('open');}
+  if(!e.target.closest('.user-chip')&&!e.target.closest('#pdd')){var p=document.getElementById('pdd');if(p)p.classList.remove('open');}
+});
+
+/* PAGES */
+function showPage(name){
+  ['home','items','profile'].forEach(function(pg){
+    var el=document.getElementById('pg-'+pg);if(el)el.style.display=pg===name?'':'none';
+  });
+  document.querySelectorAll('.ntab').forEach(function(b,i){
+    b.classList.remove('on');
+  });
+  var idx={'home':0,'items':1,'profile':-1}[name];
+  if(idx>=0){var tabs=document.querySelectorAll('.ntab');if(tabs[idx])tabs[idx].classList.add('on');}
+}
+function goHome(){showPage('home');}
+function goItems(){showPage('items');curCat='all';loadItems();}
+function goHow(){showPage('home');setTimeout(function(){var e=document.getElementById('how-sec');if(e)e.scrollIntoView({behavior:'smooth'});},80);}
+function goProfile(){
+  var pd=document.getElementById('pdd');if(pd)pd.classList.remove('open');
+  if(!user)return; showPage('profile'); loadProfPage();
+}
+function goMyItems(){
+  var pd=document.getElementById('pdd');if(pd)pd.classList.remove('open');
+  if(!user){toast(t('login'),'err');return;}
+  showPage('items');
+  var g=document.getElementById('items-grid');if(g)g.innerHTML='<div class="empty-state">⌛</div>';
+  api('/api/items/user/'+user.id,'GET',null,function(err,d){
+    var g2=document.getElementById('items-grid');if(!g2)return;
+    if(!d||!d.ok||!d.items||!d.items.length){g2.innerHTML='<div class="empty-state"><div style="font-size:44px">📭</div><p>'+t('no_my')+'</p></div>';return;}
+    g2.innerHTML=d.items.map(function(i){return makeCard(i);}).join('');
+  });
+}
+function tryPost(){
+  if(!user){toast("Avval ro'yxatdan o'ting!",'err');setTimeout(function(){openAuth('reg');},500);return;}
+  openPost();
+}
+function hSearch(){
+  var q=document.getElementById('hsq').value.trim();if(!q)return;
+  showPage('items');setTimeout(function(){var s=document.getElementById('sq');if(s){s.value=q;loadItems();}},80);
+}
+
+/* SETTINGS LOAD */
+function loadSettings(cb){
+  api('/api/settings','GET',null,function(err,d){
+    if(d&&d.ok&&d.settings)S=d.settings;
+    applySettings();
+    if(cb)cb();
+  });
+}
+function applySettings(){
+  /* For Uzbek: use admin settings if available, else TR. For RU/EN: always TR */
+  function ct(key){return lang==='uz'?s(key,t(key)):t(key);}
+  /* Hero */
+  var htag=document.getElementById('hero-tag');if(htag)htag.textContent=ct('hero_tag');
+  var hh1=document.getElementById('hero-h1');
+  var conj=lang==='ru'?' и ':lang==='en'?' and ':' va ';
+  if(hh1)hh1.innerHTML=ct('hero_h1a')+'<br><em>'+conj+ct('hero_h1b')+'</em>';
+  var hsub=document.getElementById('hero-sub');if(hsub)hsub.textContent=ct('hero_sub');
+  var hsqi=document.getElementById('hsq');if(hsqi)hsqi.placeholder=ct('hero_srch');
+  /* Mission */
+  var mb=document.getElementById('mis-badge');if(mb)mb.textContent=ct('mis_badge');
+  var mh=document.getElementById('mis-h');if(mh)mh.textContent=ct('mis_h');
+  var mp1=document.getElementById('mis-p1');if(mp1)mp1.textContent=ct('mis_p1');
+  var mp2=document.getElementById('mis-p2');if(mp2)mp2.textContent=ct('mis_p2');
+  var mbtn=document.querySelector('.mis-btn');if(mbtn)mbtn.innerHTML='&#127873; '+ct('mis_btn');
+  /* How */
+  var ht=document.getElementById('how-title');if(ht)ht.textContent=ct('how_title');
+  var hsb=document.getElementById('how-sub');if(hsb)hsb.textContent=ct('how_sub');
+  var hnn=document.querySelectorAll('.how-nn');
+  if(hnn[0])hnn[0].textContent=ct('step')+' 1';
+  if(hnn[1])hnn[1].textContent=ct('step')+' 2';
+  if(hnn[2])hnn[2].textContent=ct('step')+' 3';
+  var s1t=document.getElementById('s1-t');if(s1t)s1t.textContent=ct('s1_title');
+  var s1d=document.getElementById('s1-d');if(s1d)s1d.textContent=ct('s1_desc');
+  var s2t=document.getElementById('s2-t');if(s2t)s2t.textContent=ct('s2_title');
+  var s2d=document.getElementById('s2-d');if(s2d)s2d.textContent=ct('s2_desc');
+  var s3t=document.getElementById('s3-t');if(s3t)s3t.textContent=ct('s3_title');
+  var s3d=document.getElementById('s3-d');if(s3d)s3d.textContent=ct('s3_desc');
+  /* CTA */
+  var ctah=document.getElementById('cta-h');if(ctah)ctah.textContent=ct('cta_h');
+  var ctap=document.getElementById('cta-p');if(ctap)ctap.textContent=ct('cta_p');
+  /* Footer about */
+  var fab=document.getElementById('footer-about');if(fab)fab.innerHTML=(lang==='uz'?s('footer_about',''):('Berganingiz sizniki!<br>O\'zbekiston, 2026'));
+  /* Recent title */
+  var rtit=document.getElementById('recent-title');if(rtit)rtit.textContent=ct('recent_title');
+  /* Mission stats labels */
+  var msl=document.querySelectorAll('.m-stat-l');
+  if(msl.length>=4){msl[0].textContent=ct('m_items');msl[1].textContent=ct('m_users');msl[2].textContent=ct('m_shares');msl[3].textContent=ct('m_cities_cnt');}
+}
+
+/* STATS */
+function loadStats(){
+  api('/api/stats','GET',null,function(err,d){
+    if(!d||!d.ok||!d.stats)return;
+    var sv=d.stats;
+    ['h-si','m-si'].forEach(function(id){var el=document.getElementById(id);if(el)el.textContent=sv.items||0;});
+    ['h-su','m-su'].forEach(function(id){var el=document.getElementById(id);if(el)el.textContent=sv.users||0;});
+    var sg=document.getElementById('m-sg');if(sg)sg.textContent=Math.floor((sv.requests||0)*0.7);
+  });
+  loadRecent();
+}
+function loadRecent(){
+  api('/api/items?limit=6','GET',null,function(err,d){
+    var g=document.getElementById('recent-grid');if(!g)return;
+    if(err||!d||!d.ok||!d.items||!d.items.length){g.innerHTML='<div style="grid-column:1/-1;text-align:center;padding:40px;color:var(--t2)">'+t('no_items')+'</div>';return;}
+    g.innerHTML=d.items.map(function(i){return makeCard(i);}).join('');
+  });
+}
+
+/* CARD */
+function makeCard(item){
+  var im=gi(item),ic=catI(item.category),imgH;
+  if(im.length)imgH='<img src="'+im[0]+'" loading="lazy" style="width:100%;height:100%;object-fit:cover">';
+  else imgH='<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:8px;background:#f8f5f0"><span style="font-size:44px">'+ic+'</span><span style="font-size:11px;color:#bbb">'+t('no_photo')+'</span></div>';
+  var isMine=user&&user.id===item.user_id;
+  var btns=isMine?'<div style="display:flex;gap:6px;margin-top:8px">'+
+    '<button onclick="event.stopPropagation();editItem('+item.id+')" style="flex:1;padding:7px;background:var(--gl);border:1.5px solid var(--brd);border-radius:8px;font-size:12px;font-weight:700;color:var(--g);cursor:pointer;font-family:inherit">✏️ '+t('edit')+'</button>'+
+    '<button onclick="event.stopPropagation();deleteItem('+item.id+')" style="flex:1;padding:7px;background:#fff5f5;border:1.5px solid #fecaca;border-radius:8px;font-size:12px;font-weight:700;color:var(--red);cursor:pointer;font-family:inherit">🗑 '+t('del')+'</button>'+
+    '</div>':'';
+  return '<div class="fcard" onclick="openDet('+item.id+')">'+
+    '<div class="fc-top"><div class="fc-badge"><svg width="12" height="12" viewBox="0 0 12 12"><polygon points="0,0 12,0 12,12" fill="#c0380a"/></svg>'+t('offer')+'</div>'+
+    '<div class="fc-city">'+esc(item.city||'')+'</div></div>'+
+    '<div class="fc-img">'+imgH+'</div>'+
+    '<div class="fc-body"><div class="fc-title">'+esc(item.title)+'</div>'+
+    '<div class="fc-time">'+nd(item.created)+'</div>'+btns+'</div></div>';
+}
+
+/* ITEMS */
+function fcat(cat,el){curCat=cat;document.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on');});el.classList.add('on');loadItems();}
+function buildFilterBar(){
+  var cc=document.getElementById('cat-chips');if(!cc)return;
+  var html='<button class="chip'+(curCat==='all'?' on':'')+'" onclick="fcat(\'all\',this)">'+t('all')+'</button>';
+  CATS.forEach(function(c){
+    html+='<button class="chip'+(curCat===c.k?' on':'')+'" onclick="fcat(\''+c.k.replace(/'/g,"\\'")+'\',this)">'+c.i+' '+catName(c.k)+'</button>';
+  });
+  cc.innerHTML=html;
+  var it=document.getElementById('items-title');if(it)it.textContent=t('items');
+  var sq=document.getElementById('sq');if(sq)sq.placeholder=t('srch');
+}
+function loadItems(){
+  var q=document.getElementById('sq')?document.getElementById('sq').value:'';
+  var p='limit=50';
+  if(curCat!=='all')p+='&cat='+encodeURIComponent(curCat);
+  if(q)p+='&q='+encodeURIComponent(q);
+  api('/api/items?'+p,'GET',null,function(err,d){
+    var g=document.getElementById('items-grid');if(!g)return;
+    if(err||!d||!d.ok||!d.items||!d.items.length){g.innerHTML='<div class="empty-state"><div style="font-size:44px">🌾</div><p>'+t('no_items')+'</p></div>';return;}
+    g.innerHTML=d.items.map(function(i){return makeCard(i);}).join('');
+  });
+}
+
+/* LOCATION */
+function onVilChange(vil){
+  var cs=document.getElementById('p-city');if(!cs)return;
+  var cities=VIL[vil]||[];
+  cs.innerHTML='<option value="">'+t('sel_city')+'</option>'+cities.map(function(c){return'<option value="'+c+'">'+c+'</option>';}).join('');
+}
+/* AUTH */
+function initAuth(){setTimeout(function(){if(user)hideSections();else showSections();},500);
+  try{user=JSON.parse(localStorage.getItem('sq_user')||localStorage.getItem('sv_user')||'null');}catch(e){}
+  if(user){
+    document.getElementById('auth-area').style.display='none';
+    document.getElementById('user-area').style.display='flex';
+    var av=document.getElementById('u-av');if(av)av.textContent=(user.name||'U')[0].toUpperCase();
+    var nm=document.getElementById('u-nm');if(nm)nm.textContent=(user.name||'').split(' ')[0];
+    var dn=document.getElementById('dd-nm');if(dn)dn.textContent=user.name||'';
+    var dp=document.getElementById('dd-ph');if(dp)dp.textContent='+998 '+(user.phone||'');
+    startGPoll();
+    startNotifPolling();
+  }else{
+    document.getElementById('auth-area').style.display='flex';
+    document.getElementById('user-area').style.display='none';
+    stopPoll();
+    stopNotifPolling();
+    var b=document.getElementById('bell-badge');if(b)b.style.display='none';
+  }
+}
+function openAuth(tab){
+  var ae=document.getElementById('aerr');if(ae)ae.className='aerr';
+  var ov=document.getElementById('auth-ov');ov.classList.remove('off');
+  var md=ov.querySelector('.modal');if(md)md.classList.add('auth-dark');
+  document.querySelectorAll('.atab').forEach(function(t){t.style.display='';});
+  switchTab(tab);
+}
+function closeAuth(){
+  var ov=document.getElementById('auth-ov');ov.classList.add('off');
+  var md=ov.querySelector('.modal');if(md)md.classList.remove('auth-dark');
+}
+function googleSoonToast(){toast("Tez orada qo'shiladi",'info');}
+function switchTab(tab){
+  document.querySelectorAll('.atab').forEach(function(t,i){t.classList.toggle('on',i===(tab==='login'?0:1));});
+  document.getElementById('f-login').style.display=tab==='login'?'':'none';
+  document.getElementById('f-reg').style.display=tab==='reg'?'':'none';
+  document.getElementById('f-otp').style.display='none';
+  var ff=document.getElementById('f-forgot');if(ff)ff.style.display='none';
+  document.querySelectorAll('.atab').forEach(function(t){t.style.display='';});
+  var at=document.getElementById('auth-title');if(at)at.textContent=tab==='login'?t('login'):t('reg');
+}
+var forgotData={phone:'',verifyToken:''},forgotOtpTimer=null;
+function openForgot(){
+  document.getElementById('f-login').style.display='none';
+  document.getElementById('f-reg').style.display='none';
+  document.getElementById('f-otp').style.display='none';
+  document.getElementById('f-forgot').style.display='';
+  document.querySelectorAll('.atab').forEach(function(t){t.style.display='none';});
+  var at=document.getElementById('auth-title');if(at)at.textContent='Parolni qaytarish';
+  document.getElementById('fg-stage-phone').style.display='';
+  document.getElementById('fg-stage-otp').style.display='none';
+  document.getElementById('fg-stage-pw').style.display='none';
+  setAErr('');
+  forgotData={phone:'',verifyToken:''};
+}
+function doForgotSendOtp(){
+  var ph=document.getElementById('fg-ph').value.replace(/\D/g,''),ok=true;
+  if(ph.length<9){fe('fg-ph',true);ok=false;}else fe('fg-ph',false);
+  if(!ok)return;
+  forgotData.phone=ph;setAErr('');
+  setBusy('#fg-send-btn',true);
+  api('/api/send-otp','POST',{phone:ph},function(err,d){
+    setBusy('#fg-send-btn',false);
+    if(err||!d||!d.ok){setAErr((d&&d.error)||'SMS yuborilmadi');return;}
+    document.getElementById('fg-stage-phone').style.display='none';
+    document.getElementById('fg-stage-otp').style.display='';
+    document.getElementById('fg-otp-ph').textContent='+998 '+ph;
+    var ob=document.getElementById('fg-otp-boxes');ob.innerHTML='';
+    for(var j=0;j<6;j++){
+      var inp=document.createElement('input');inp.className='otp-box';inp.maxLength=1;inp.type='tel';
+      inp.setAttribute('data-i',j);
+      inp.addEventListener('input',function(ev){
+        var idx=parseInt(ev.target.getAttribute('data-i'));
+        if(ev.target.value&&idx<5){var bs=document.querySelectorAll('#fg-otp-boxes .otp-box');if(bs[idx+1])bs[idx+1].focus();}
+      });
+      ob.appendChild(inp);
+    }
+    if(ob.firstChild)ob.firstChild.focus();
+    startForgotOtp();
+  });
+}
+function startForgotOtp(){
+  var tm=60,rb=document.getElementById('fg-rb'),rt=document.getElementById('fg-rt');
+  if(rb)rb.disabled=true;if(rt)rt.textContent=tm;
+  if(forgotOtpTimer)clearInterval(forgotOtpTimer);
+  forgotOtpTimer=setInterval(function(){tm--;if(rt)rt.textContent=tm;if(tm<=0){clearInterval(forgotOtpTimer);if(rb)rb.disabled=false;}},1000);
+}
+function doForgotResend(){
+  if(!forgotData.phone){toast("Avval telefon kiriting",'err');return;}
+  api('/api/send-otp','POST',{phone:forgotData.phone},function(err,d){
+    if(err||!d||!d.ok){toast((d&&d.error)||'SMS yuborilmadi','err');return;}
+    toast('Kod qayta yuborildi!','ok');startForgotOtp();
+  });
+}
+function doForgotVerifyOtp(){
+  var bs=document.querySelectorAll('#fg-otp-boxes .otp-box'),code='';bs.forEach(function(b){code+=b.value;});
+  if(code.length<6){toast('6 xonali kod kiriting','err');return;}
+  setAErr('');
+  api('/api/verify-otp','POST',{phone:forgotData.phone,code:code},function(err,d){
+    if(err||!d||!d.ok){
+      setAErr((d&&d.error)||'Kod xato');
+      bs.forEach(function(b){b.style.borderColor='var(--auth-error)';});
+      return;
+    }
+    forgotData.verifyToken=d.verify_token;
+    if(forgotOtpTimer)clearInterval(forgotOtpTimer);
+    document.getElementById('fg-stage-otp').style.display='none';
+    document.getElementById('fg-stage-pw').style.display='';
+    setTimeout(function(){var p=document.getElementById('fg-pw');if(p)p.focus();},80);
+  });
+}
+function doForgotReset(){
+  var pw=document.getElementById('fg-pw').value,ok=true;
+  if(pw.length<6){fe('fg-pw',true);ok=false;}else fe('fg-pw',false);
+  if(!ok)return;
+  if(!forgotData.phone||!forgotData.verifyToken){setAErr('Sessiya muddati tugadi, qaytadan urinib ko\'ring');return;}
+  setAErr('');
+  setBusy('#fg-reset-btn',true);
+  api('/api/password/reset','POST',{phone:forgotData.phone,password:pw,verify_token:forgotData.verifyToken},function(err,d){
+    setBusy('#fg-reset-btn',false);
+    if(err||!d||!d.ok){setAErr((d&&d.error)||'Xatolik');return;}
+    if(d.token)setAuthToken(d.token);
+    loginOk(d.user);toast("Parol yangilandi! Xush kelibsiz!",'ok');
+  });
+}
+function toggleEye(id,btn){var i=document.getElementById(id);i.type=i.type==='password'?'text':'password';btn.textContent=i.type==='password'?'👁':'🙈';}
+function fe(id,show){var e=document.getElementById(id+'e');if(e)e.className='ferr'+(show?' on':'');var i=document.getElementById(id);if(i)i.classList.toggle('err',show);return show;}
+function setAErr(msg){var e=document.getElementById('aerr');if(e){e.textContent=msg;e.className='aerr'+(msg?' on':'');}}
+function pwStr(pw){
+  var sc=[pw.length>=8,/[A-Z]/.test(pw),/[0-9]/.test(pw),/[!@#$%^&*]/.test(pw)].filter(Boolean).length;
+  var cls=['','w','w','m','s'][sc]||'s';
+  for(var i=0;i<4;i++){var el=document.getElementById('pb'+(i+1));if(el)el.className='pw-bar'+(i<sc?' '+cls:'');}
+  var lb=document.getElementById('pw-lbl');if(lb)lb.textContent=sc?['','Zaif','Zaif',"O'rtacha",'Kuchli!'][sc]:'';
+}
+function doLogin(){
+  var ph=document.getElementById('l-ph').value.replace(/\D/g,''),pw=document.getElementById('l-pw').value,ok=true;
+  if(ph.length<9){fe('l-ph',true);ok=false;}else fe('l-ph',false);
+  if(!pw){fe('l-pw',true);ok=false;}else fe('l-pw',false);
+  if(!ok)return; setAErr('');
+  setBusy('#login-submit',true);
+  api('/api/login','POST',{phone:ph,password:pw},function(err,d){
+    setBusy('#login-submit',false);
+    if(err||!d||!d.ok){setAErr((d&&d.error)||'Xatolik');return;}
+    if(d.token)setAuthToken(d.token);
+    loginOk(d.user);toast("Xush kelibsiz!",'ok');
+  });
+}
+function doReg(){
+  var nm=document.getElementById('r-nm').value.trim(),ph=document.getElementById('r-ph').value.replace(/\D/g,''),
+      pw=document.getElementById('r-pw').value,ag=document.getElementById('r-ag').checked,ok=true;
+  if(nm.length<2){fe('r-nm',true);ok=false;}else fe('r-nm',false);
+  if(ph.length<9){fe('r-ph',true);ok=false;}else fe('r-ph',false);
+  if(pw.length<6){fe('r-pw',true);ok=false;}else fe('r-pw',false);
+  if(!ag){toast("Shartlar bilan rozi bo'ling!",'err');ok=false;}
+  if(!ok)return;
+  regData={name:nm,phone:ph,password:pw}; setAErr('');
+  setBusy('#reg-submit',true);
+  api('/api/send-otp','POST',{phone:ph},function(err,d){
+    setBusy('#reg-submit',false);
+    if(err||!d||!d.ok){
+      var m=(d&&d.error)||'SMS yuborilmadi';
+      setAErr(m); toast(m,'err'); return;
+    }
+    document.getElementById('f-reg').style.display='none';
+    document.getElementById('f-otp').style.display='';
+    var at=document.getElementById('auth-title');if(at)at.textContent=t('otp_title');
+    var op=document.getElementById('otp-ph');if(op)op.textContent='+998 '+ph;
+    document.querySelectorAll('.atab').forEach(function(t){t.style.display='none';});
+    var ob=document.getElementById('otp-boxes');ob.innerHTML='';
+    for(var j=0;j<6;j++){
+      var inp=document.createElement('input');inp.className='otp-box';inp.maxLength=1;inp.type='tel';
+      inp.setAttribute('data-i',j);
+      inp.addEventListener('input',function(ev){
+        var idx=parseInt(ev.target.getAttribute('data-i'));
+        if(ev.target.value&&idx<5){var bs=document.querySelectorAll('.otp-box');if(bs[idx+1])bs[idx+1].focus();}
+      });
+      ob.appendChild(inp);
+    }
+    if(ob.firstChild)ob.firstChild.focus();
+    startOtp();
+  });
+}
+function doOtp(){
+  var bs=document.querySelectorAll('.otp-box'),code='';bs.forEach(function(b){code+=b.value;});
+  if(code.length<6){toast('6 xonali kod kiriting','err');return;}
+  var btn=document.querySelector('#f-otp .sbtn'); setBusy(btn,true);
+  api('/api/verify-otp','POST',{phone:regData.phone,code:code},function(err,d){
+    setBusy(btn,false);
+    if(err||!d||!d.ok){
+      var m=(d&&d.error)||'Kod xato';
+      setAErr(m); toast(m,'err');
+      bs.forEach(function(b){b.style.borderColor='var(--red)';});
+      return;
+    }
+    regData.verify_token=d.verify_token;
+    api('/api/register','POST',regData,function(err2,d2){
+      if(err2||!d2||!d2.ok){
+        var m2=(d2&&d2.error)||'Xatolik';
+        setAErr(m2); toast(m2,'err'); return;
+      }
+      if(d2.token)setAuthToken(d2.token);
+      clearInterval(otpTimer);loginOk(d2.user);toast("Xush kelibsiz!",'ok');
+    });
+  });
+}
+function loginOk(u){user=u;localStorage.setItem('sq_user',JSON.stringify(u));closeAuth();initAuth();loadStats();}
+function logout(){user=null;localStorage.removeItem('sq_user');setAuthToken('');var pd=document.getElementById('pdd');if(pd)pd.classList.remove('open');initAuth();toast(t('out'));}
+function togglePDD(){var pd=document.getElementById('pdd');if(pd)pd.classList.toggle('open');}
+function startOtp(){
+  var tm=60,rb=document.getElementById('rb'),rt=document.getElementById('rt');
+  if(rb)rb.disabled=true;
+  otpTimer=setInterval(function(){tm--;if(rt)rt.textContent=tm;if(tm<=0){clearInterval(otpTimer);if(rb)rb.disabled=false;}},1000);
+}
+function resend(){
+  if(!regData||!regData.phone){toast("Avval ro'yxatni to'ldiring",'err');return;}
+  api('/api/send-otp','POST',{phone:regData.phone},function(err,d){
+    if(err||!d||!d.ok){toast((d&&d.error)||'SMS yuborilmadi','err');return;}
+    toast('Kod qayta yuborildi!','ok');startOtp();
+  });
+}
+
+/* POST */
+function openPost(){
+  selCat='';uploadImgs=[];editingId=null;
+  document.getElementById('post-ov').classList.remove('off');
+  ['p-title','p-desc','p-street'].forEach(function(id){var el=document.getElementById(id);if(el)el.value='';});
+  document.getElementById('img-prev').innerHTML='';
+  document.getElementById('img-cnt').textContent='';
+  var pc=document.getElementById('p-cats');
+  pc.innerHTML=CATS.map(function(c){return'<div class="cat-opt" onclick="selCatFn(\''+c.k.replace(/'/g,"\\'")+'\',this)"><i>'+c.i+'</i>'+catName(c.k)+'</div>';}).join('');
+  document.getElementById('p-vil').value='';
+  document.getElementById('p-city').innerHTML='<option value="">'+t('sel_city')+'</option>';
+  var mhd=document.querySelector('#post-ov .mhd h3');if(mhd)mhd.textContent=t('new_post');
+  var sbtn=document.querySelector('#post-ov .sbtn');if(sbtn)sbtn.textContent=t('submit');
+}
+function closePost(){
+  document.getElementById('post-ov').classList.add('off'); editingId=null;
+  var mhd=document.querySelector('#post-ov .mhd h3');if(mhd)mhd.textContent=t('new_post');
+  var sbtn=document.querySelector('#post-ov .sbtn');if(sbtn)sbtn.textContent=t('submit');
+}
+function selCatFn(n,el){selCat=n;document.querySelectorAll('.cat-opt').forEach(function(c){c.classList.remove('on');});el.classList.add('on');}
+function compress(file,cb){
+  var r=new FileReader();r.onload=function(e){
+    var img=new Image();img.onload=function(){
+      var cv=document.createElement('canvas'),M=800,w=img.width,h=img.height;
+      if(w>M){h=Math.round(h*M/w);w=M;}if(h>M){w=Math.round(w*M/h);h=M;}
+      cv.width=w;cv.height=h;cv.getContext('2d').drawImage(img,0,0,w,h);
+      cb(cv.toDataURL('image/jpeg',0.75));
+    };img.src=e.target.result;
+  };r.readAsDataURL(file);
+}
+function handleImgs(inp){
+  var mx=6,fs=Array.prototype.slice.call(inp.files).slice(0,mx-uploadImgs.length);inp.value='';
+  fs.forEach(function(f){compress(f,function(data){
+    if(uploadImgs.length>=mx)return;uploadImgs.push(data);
+    var el=document.createElement('img');el.src=data;el.className='img-thumb';el.title=t('del');
+    (function(d){el.onclick=function(){var i=uploadImgs.indexOf(d);if(i>-1)uploadImgs.splice(i,1);if(el.parentNode)el.parentNode.removeChild(el);updCnt();};})(data);
+    document.getElementById('img-prev').appendChild(el);updCnt();
+  });});
+}
+function updCnt(){var e=document.getElementById('img-cnt');if(e)e.textContent=uploadImgs.length>0?uploadImgs.length+' ta rasm':'';}
+function submitPost(){
+  if(!user){toast("Avval kiring!",'err');return;}
+  var title=document.getElementById('p-title').value.trim(),desc=document.getElementById('p-desc').value.trim(),
+      vil=document.getElementById('p-vil').value,city=document.getElementById('p-city').value,
+      street=document.getElementById('p-street').value;
+  if(!title){document.getElementById('p-title-e').className='ferr on';document.getElementById('p-title').classList.add('err');return;}
+  document.getElementById('p-title-e').className='ferr';document.getElementById('p-title').classList.remove('err');
+  if(!selCat){toast(t('cat_req'),'err');return;}
+  var fullCity=(vil&&city)?vil+' / '+city:(city||vil);
+  var data={title:title,description:desc,category:selCat,city:fullCity,district:street,user_id:user.id,user_name:user.name,images:uploadImgs};
+  var btn=document.querySelector('#post-ov .sbtn'); setBusy(btn,true);
+  if(editingId){
+    api('/api/items/'+editingId,'PUT',data,function(err,d){
+      setBusy(btn,false);
+      if(err||!d||!d.ok){toast((d&&d.error)||'Xatolik','err');return;}
+      closePost();toast(t('updated'),'ok');loadStats();
+      if(document.getElementById('pg-profile').style.display!=='none')loadProfPage();else goItems();
+    });
+  }else{
+    api('/api/items','POST',data,function(err,d){
+      setBusy(btn,false);
+      if(err||!d||!d.ok){toast((d&&d.error)||'Xatolik','err');return;}
+      closePost();toast(t('posted'),'ok');loadStats();goItems();
+    });
+  }
+}
+function deleteItem(id){
+  if(!user||!confirm(t('del_q')))return;
+  api('/api/items/'+id+'?uid='+user.id,'DELETE',null,function(err,d){
+    if(d&&d.ok){toast(t('deleted'),'ok');loadStats();if(document.getElementById('pg-profile').style.display!=='none')loadProfPage();}
+    else toast('Xatolik','err');
+  });
+}
+function editItem(id){
+  if(!user)return;
+  api('/api/items/'+id+'?uid='+user.id,'GET',null,function(err,d){
+    if(err||!d||!d.ok){toast('Yuklanmadi','err');return;}
+    var item=d.item;if(user.id!==item.user_id){toast("Bu sizning e'loningiz emas!",'err');return;}
+    openPost();editingId=id;
+    setTimeout(function(){
+      var tEl=document.getElementById('p-title');if(tEl)tEl.value=item.title||'';
+      var dEl=document.getElementById('p-desc');if(dEl)dEl.value=item.description||'';
+      var sEl=document.getElementById('p-street');if(sEl)sEl.value=item.district||'';
+      selCat=item.category||'';
+      document.querySelectorAll('.cat-opt').forEach(function(c){if(c.textContent.includes(selCat))c.classList.add('on');});
+      var im=gi(item);uploadImgs=im.slice();
+      var prev=document.getElementById('img-prev');prev.innerHTML='';
+      im.forEach(function(src){
+        var el=document.createElement('img');el.src=src;el.className='img-thumb';
+        (function(s2){el.onclick=function(){var i=uploadImgs.indexOf(s2);if(i>-1)uploadImgs.splice(i,1);if(el.parentNode)el.parentNode.removeChild(el);updCnt();};})(src);
+        prev.appendChild(el);
+      });
+      updCnt();
+      var mhd=document.querySelector('#post-ov .mhd h3');if(mhd)mhd.textContent=t('edit_post');
+      var sbtn=document.querySelector('#post-ov .sbtn');if(sbtn)sbtn.textContent=t('update');
+    },150);
+  });
+}
+
+/* DETAIL */
+function slide(dir){slIdx=(slIdx+dir+slImgs.length)%slImgs.length;renderSlide();}
+function renderSlide(){
+  var w=document.getElementById('d-img');if(!w)return;
+  if(slImgs.length)w.innerHTML='<img src="'+escAttr(slImgs[slIdx])+'" loading="lazy" decoding="async" alt="" style="width:100%;height:100%;min-height:380px;object-fit:contain">';
+  var dots=document.getElementById('sl-dots');
+  if(dots)dots.innerHTML=slImgs.map(function(x,i){return'<div class="sl-dot'+(i===slIdx?' on':'')+'" onclick="slIdx='+i+';renderSlide()"></div>';}).join('');
+}
+function openDet(id){
+  var uid=user?'?uid='+user.id:'';
+  api('/api/items/'+id+uid,'GET',null,function(err,d){
+    if(err||!d||!d.ok){toast("Yuklanmadi",'err');return;}
+    var item=d.item;curDet=item;var im=gi(item);slImgs=im;slIdx=0;
+    var dof=document.getElementById('d-offer');if(dof)dof.textContent=t('offer');
+    var ri=document.getElementById('req-inp');if(ri)ri.placeholder=t('ask_write');
+    var rb=document.querySelector('.req-btn');if(rb)rb.innerHTML=t('request_btn')+' &#128232;';
+    var w=document.getElementById('d-img'),dr=document.getElementById('d-right'),ic=catI(item.category);
+    if(im.length){w.innerHTML='<img src="'+escAttr(im[0])+'" decoding="async" alt="" style="width:100%;height:100%;min-height:380px;object-fit:contain">';dr.style.background='#111';}
+    else{dr.style.background='#f8f5f0';w.innerHTML='<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;min-height:380px;gap:10px"><span style="font-size:72px">'+ic+'</span><span style="font-size:12px;color:#aaa">'+t('no_photo')+'</span></div>';}
+    renderSlide();
+    document.getElementById('sl-prev').style.display=im.length>1?'flex':'none';
+    document.getElementById('sl-next').style.display=im.length>1?'flex':'none';
+    var dd=document.getElementById('d-date');
+    if(dd&&item.created){dd.textContent=nd(item.created);}
+    document.getElementById('d-h').textContent=item.title||'';
+    var rb=document.getElementById('d-report-btn');if(rb)rb.style.display=(user&&item.user_id!==user.id)?'inline-block':'none';
+    document.getElementById('d-meta').innerHTML='<span class="det-tag">📍 '+esc(item.city||'')+(item.district?', '+esc(item.district):'')+'</span><span class="det-tag">🏷 '+catName(item.category)+'</span><span class="det-tag">👁 '+(item.views||0)+' '+t('views')+'</span>';
+    document.getElementById('d-desc').textContent=item.description||'';
+    var ph='';
+    if(user&&item.user_phone)ph='<a class="ph-link" href="tel:+998'+esc(item.user_phone)+'">📞 +998 '+esc(item.user_phone)+'</a>';
+    else if(!user)ph='<div class="ph-lock" onclick="closeDet();openAuth(\'login\')">🔒 '+t('phone_lock')+'</div>';
+    var uid2=item.user_id||0,unm=esc(item.user_name||'');
+    document.getElementById('d-own').innerHTML='<div class="det-av" onclick="openProfMod('+uid2+')">'+( item.user_name?esc(item.user_name[0].toUpperCase()):'?')+'</div><div><div class="det-nm" onclick="openProfMod('+uid2+')">'+esc(unm)+'</div><div class="det-om">'+nd(item.created)+' · ✅ '+t('verified')+'</div>'+ph+'</div>';
+    document.getElementById('req-inp').value='';
+    document.getElementById('det-ov').classList.remove('off');
+  });
+}
+function closeDet(){document.getElementById('det-ov').classList.add('off');}
+function sendReq(){
+  var msg=document.getElementById('req-inp').value.trim();
+  if(!user){closeDet();toast("So'rash uchun kiring",'err');setTimeout(function(){openAuth('login');},500);return;}
+  if(!msg){toast(t('ask_write'),'err');return;}
+  if(!curDet||curDet.user_id===user.id){toast("Bu sizning e'loningiz!",'err');return;}
+  api('/api/requests','POST',{from_id:user.id,to_id:curDet.user_id,item_id:curDet.id,message:msg},function(err,d){
+    if(err||!d||!d.ok){toast('Xatolik','err');return;}
+    closeDet();toast("So'rov yuborildi!",'ok');
+    setTimeout(function(){openChatWith(curDet.user_id,curDet.user_name);},500);
+  });
+}
+
+/* PROFILE MODAL */
+function openProfMod(uid){
+  uid=parseInt(uid,10);if(!uid||uid<1){toast("Foydalanuvchi topilmadi",'err');return;}
+  viewUser={id:uid,name:''};
+  document.getElementById('prof-ov').classList.remove('off');
+  document.getElementById('pm-av').textContent='?';
+  document.getElementById('pm-nm').textContent='...';
+  document.getElementById('pm-ct').textContent='📍 ...';
+  document.getElementById('pm-cnt').textContent='—';
+  document.getElementById('pm-join').textContent='';
+  document.getElementById('pm-chat').style.display=(user&&user.id!==uid)?'block':'none';
+  document.getElementById('pm-actions').style.display=(user&&user.id!==uid)?'flex':'none';
+  api('/api/user/'+uid,'GET',null,function(err,d){
+    if(!d||!d.ok){toast((d&&d.error)||"Foydalanuvchi ma'lumoti olinmadi",'err');return;}
+    var u=d.user;viewUser.name=u.name||'';
+    document.getElementById('pm-av').textContent=u.name?u.name[0].toUpperCase():'?';
+    document.getElementById('pm-nm').textContent=u.name||'';
+    var ph=(user&&u.phone)?'  📞 +998 '+u.phone:'';
+    document.getElementById('pm-ct').textContent='📍 '+(u.city||"Noma'lum")+ph;
+    if(u.created){document.getElementById('pm-join').textContent=t('joined')+': '+fmtDate(u.created);}
+  });
+  api('/api/items/user/'+uid,'GET',null,function(err,d){if(d&&d.ok)document.getElementById('pm-cnt').textContent=d.items?d.items.length:0;});
+}
+function closeProfMod(){document.getElementById('prof-ov').classList.add('off');}
+function chatFromMod(){if(!viewUser)return;closeProfMod();openChatWith(viewUser.id,viewUser.name);}
+
+/* ── UGC: REPORT + BLOCK ───────────────────────────── */
+var repCtx={type:'',id:0};
+function openReport(targetType,targetId){
+  if(!user){toast("Avval kiring",'err');setTimeout(function(){openAuth('login');},500);return;}
+  if(!targetId){toast("Topilmadi",'err');return;}
+  repCtx={type:targetType,id:targetId};
+  document.getElementById('rep-desc').value='';
+  var first=document.querySelector('#rep-reasons input[value="spam"]');if(first)first.checked=true;
+  document.getElementById('rep-ov').classList.remove('off');
+}
+function closeReport(){document.getElementById('rep-ov').classList.add('off');}
+function doReport(){
+  if(!repCtx.id||!repCtx.type)return;
+  var reason='spam';
+  var rs=document.querySelectorAll('#rep-reasons input[name="rep-reason"]');
+  for(var i=0;i<rs.length;i++){if(rs[i].checked){reason=rs[i].value;break;}}
+  var desc=document.getElementById('rep-desc').value.trim();
+  setBusy('#rep-send',true);
+  api('/api/report','POST',{target_type:repCtx.type,target_id:repCtx.id,reason:reason,description:desc},function(err,d){
+    setBusy('#rep-send',false);
+    if(err||!d||!d.ok){toast((d&&d.error)||'Xatolik','err');return;}
+    closeReport();toast("Shikoyat qabul qilindi. Tekshirib chiqamiz.",'ok');
+  });
+}
+function doBlockFromMod(){
+  if(!viewUser||!viewUser.id)return;
+  var nm=viewUser.name||('#'+viewUser.id);
+  if(!confirm(nm+" ni bloklasangiz, uning e'lonlari va xabarlari ko'rinmay qoladi. Davom etamiz?"))return;
+  api('/api/block','POST',{user_id:viewUser.id},function(err,d){
+    if(err||!d||!d.ok){toast((d&&d.error)||'Xatolik','err');return;}
+    closeProfMod();toast("Foydalanuvchi bloklandi",'ok');
+    if(typeof loadItems==='function')loadItems();
+  });
+}
+
+/* BLOCKED USERS LIST */
+function openBlocked(){
+  if(!user){toast("Avval kiring",'err');return;}
+  document.getElementById('bl-ov').classList.remove('off');
+  document.getElementById('bl-list').innerHTML='<div class="bl-empty">Yuklanmoqda...</div>';
+  api('/api/blocked-users','GET',null,function(err,d){
+    if(err||!d||!d.ok){document.getElementById('bl-list').innerHTML='<div class="bl-empty">Xatolik yuz berdi</div>';return;}
+    var arr=d.blocked||[];
+    if(!arr.length){document.getElementById('bl-list').innerHTML='<div class="bl-empty">Hech kim bloklanmagan</div>';return;}
+    document.getElementById('bl-list').innerHTML=arr.map(function(u){
+      var av=(u.name||'?')[0].toUpperCase();
+      return '<div class="bl-row"><div class="bl-av">'+av+'</div><div class="bl-info"><div class="bl-nm">'+esc(u.name||'')+'</div><div class="bl-ph">+998 '+esc(u.phone||'')+'</div></div><button class="bl-unblock" onclick="doUnblock('+u.id+')">Blokdan chiqarish</button></div>';
+    }).join('');
+  });
+}
+function closeBlocked(){document.getElementById('bl-ov').classList.add('off');}
+function doUnblock(uid){
+  api('/api/unblock','POST',{user_id:uid},function(err,d){
+    if(err||!d||!d.ok){toast('Xatolik','err');return;}
+    toast('Blok yechildi','ok');
+    openBlocked();
+  });
+}
+
+/* MY PROFILE PAGE */
+function loadProfPage(){
+  if(!user)return;
+  /* Refresh user data from server */
+  api('/api/user/'+user.id,'GET',null,function(err,d){
+    if(d&&d.ok&&d.user){
+      user.age=d.user.age;user.gender=d.user.gender;user.job=d.user.job;user.bio=d.user.bio;
+      user.rating=d.user.rating;user.created=d.user.created;
+      localStorage.setItem('sq_user',JSON.stringify(user));
+    }
+    var av=document.getElementById('pp-av');if(av)av.textContent=user.name?user.name[0].toUpperCase():'U';
+    var nm=document.getElementById('pp-nm');if(nm)nm.textContent=user.name||'';
+    var ct=document.getElementById('pp-city');if(ct)ct.textContent='📍 '+(user.city||"Noma'lum");
+    var ph=document.getElementById('pp-ph');if(ph)ph.textContent=user.phone?'📞 +998 '+user.phone:'';
+    if(user.created){var jn=document.getElementById('pp-join');if(jn)jn.textContent=fmtDate(user.created);}
+    showExtra(user);
+  });
+  api('/api/items/user/'+user.id,'GET',null,function(err,d){
+    var cnt=document.getElementById('pp-cnt');if(cnt)cnt.textContent=(d&&d.items)?d.items.length:0;
+    var g=document.getElementById('pp-items-grid');if(!g)return;
+    if(!d||!d.ok||!d.items||!d.items.length){g.innerHTML='<div style="text-align:center;padding:28px;color:var(--t3)"><div style="font-size:32px">📭</div><p style="margin-top:8px">'+t('no_my')+'</p></div>';return;}
+    g.style.cssText='display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px';
+    g.innerHTML=d.items.map(function(i){return makeCard(i);}).join('');
+  });
+}
+function toggleProfEdit(){var f=document.getElementById('pp-form');if(!f)return;f.style.display=f.style.display==='none'?'block':'none';if(f.style.display==='block'){var ae=document.getElementById('pp-age');if(ae)ae.value=user.age||'';var ge=document.getElementById('pp-gender');if(ge)ge.value=user.gender||'';var je=document.getElementById('pp-job');if(je)je.value=user.job||'';var be=document.getElementById('pp-bio');if(be)be.value=user.bio||'';}}
+function saveProfExtra(){if(!user)return;var ex={user_id:user.id,age:document.getElementById('pp-age').value||'',gender:document.getElementById('pp-gender').value||'',job:document.getElementById('pp-job').value||'',bio:document.getElementById('pp-bio').value||''};api('/api/profile/update','POST',ex,function(err,d){if(d&&d.ok){user.age=ex.age;user.gender=ex.gender;user.job=ex.job;user.bio=ex.bio;localStorage.setItem('sq_user',JSON.stringify(user));document.getElementById('pp-form').style.display='none';showExtra(user);toast(t('saved'),'ok');}else{toast('Xatolik','err');}});}
+function showExtra(u){var el=document.getElementById('pp-extra'),parts=[];if(u.age)parts.push('🎂 '+u.age+' '+t('age'));if(u.gender)parts.push('👤 '+(u.gender==='Erkak'?t('male'):u.gender==='Ayol'?t('female'):u.gender));if(u.job)parts.push('💼 '+u.job);if(u.bio)parts.push('📝 '+u.bio);if(parts.length){el.style.display='block';el.innerHTML=parts.map(function(p){return'<span style="margin-right:12px">'+p+'</span>';}).join('');}else el.style.display='none';}
+
+/* CHAT */
+function openChats(){var pd=document.getElementById('pdd');if(pd)pd.classList.remove('open');document.getElementById('chat-ov').classList.remove('off');showChatList();loadChats();}
+function closeChatMod(){document.getElementById('chat-ov').classList.add('off');stopPoll();}
+function loadChats(){
+  if(!user)return;
+  api('/api/messages/chats/'+user.id,'GET',null,function(err,d){
+    var el=document.getElementById('c-list');
+    if(!d||!d.ok||!d.chats||!d.chats.length){el.innerHTML='<div style="text-align:center;padding:40px;color:var(--t2);font-size:13px">'+t('no_msgs')+'</div>';return;}
+    el.innerHTML=d.chats.map(function(c){return'<div class="chat-item" onclick="openChatWith('+c.partner_id+',\''+escAttr(c.partner_name||'')+'\')"><div class="chat-av">'+(c.partner_name?esc(c.partner_name[0]):'?')+'</div><div style="flex:1;min-width:0"><div style="font-size:13px;font-weight:700">'+esc(c.partner_name||'')+'</div><div style="font-size:11.5px;color:var(--t2);overflow:hidden;white-space:nowrap;text-overflow:ellipsis">'+esc(c.last_msg||'')+'</div></div>'+(c.unread>0?'<div class="chat-un">'+c.unread+'</div>':'')+'</div>';}).join('');
+  });
+}
+function showChatList(){document.getElementById('c-list-view').style.display='';document.getElementById('c-win-view').style.display='none';chatPartner=null;stopPoll();loadChats();}
+function openChatWith(pid,pname){
+  chatPartner={id:pid,name:pname};
+  var co=document.getElementById('chat-ov');if(co.classList.contains('off'))co.classList.remove('off');
+  document.getElementById('c-list-view').style.display='none';document.getElementById('c-win-view').style.display='';
+  var ca=document.getElementById('cw-av');if(ca)ca.textContent=pname?pname[0]:'?';
+  var cn=document.getElementById('cw-nm');if(cn)cn.textContent=pname||'';
+  loadConv();startPoll();
+}
+function loadConv(){
+  if(!user||!chatPartner)return;
+  api('/api/messages/conversation?user1='+user.id+'&user2='+chatPartner.id,'GET',null,function(err,d){
+    var el=document.getElementById('chat-msgs');if(!d||!d.ok)return;
+    el.innerHTML=d.messages.map(function(m){
+      var me=m.from_id===user.id,tm=(m.created||'').slice(11,16);
+      var nm=(!me&&m.from_name)?'<div style="font-size:10px;font-weight:700;color:var(--g);margin-bottom:3px;cursor:pointer" onclick="openProfMod('+m.from_id+')">'+esc(m.from_name)+'</div>':'';
+      return'<div style="display:flex;flex-direction:column;align-items:'+(me?'flex-end':'flex-start')+'">'+nm+'<div class="cm '+(me?'me':'them')+'">'+esc(m.text)+'<div class="cm-t">'+tm+'</div></div></div>';
+    }).join('');
+    el.scrollTop=el.scrollHeight;
+  });
+}
+function sendMsg(){var inp=document.getElementById('chat-inp'),text=inp.value.trim();if(!text||!user||!chatPartner)return;inp.value='';api('/api/messages/send','POST',{from_id:user.id,to_id:chatPartner.id,text:text},function(err,d){if(d&&d.ok)loadConv();});}
+function startPoll(){stopPoll();pollTimer=setInterval(loadConv,3000);}
+function startGPoll(){stopPoll();pollTimer=setInterval(function(){if(user)api('/api/messages/unread/'+user.id,'GET',null,function(){});},5000);}
+function stopPoll(){if(pollTimer){clearInterval(pollTimer);pollTimer=null;}}
+
+/* INFO */
+function buildINFO(){INFO={about:{t:"Missiyamiz",b:"<h3>Soqit haqida</h3><p>"+(S.info_about||"Soqit — O'zbekistonda keraksiz narsalarni bepul boshqalarga berish platformasi.")+"</p>"},team:{t:"Jamoa",b:"<h3>Bizning jamoa</h3><p>"+(S.info_team||"Soqit jamoasi O'zbekiston yoshlaridan iborat.")+"</p>"},news:{t:"Yangiliklar",b:"<h3>Yangiliklar</h3><p>"+(S.info_news||"<strong>Aprel 2026</strong> — Soqit ishga tushdi!")+"</p>"},partners:{t:"Hamkorlar",b:"<h3>Hamkorlar</h3><p>"+(S.info_partners||"Hamkorlik: info@soqit.uz")+"</p>"},guide:{t:"Qo'llanma",b:"<h3>Qo'llanma</h3>"+(S.info_guide||"<ol><li>Ro'yxatdan o'ting</li><li>E'lon bering</li><li>So'rov qabul qiling</li><li>Topshiring!</li></ol>")},rules:{t:"Qoidalar",b:"<h3>Qoidalar</h3>"+(S.info_rules||"<ul><li>Faqat bepul narsalar</li><li>To'g'ri ma'lumot</li><li>Hurmat bilan munosabat</li></ul>")},safety:{t:"Xavfsizlik",b:"<h3>Xavfsizlik</h3><p>"+(S.info_safety||"Hech qachon pul o'tkazmang! Ochiq joyda uchrashing.")+"</p>"},contact:{t:"Aloqa",b:"<h3>Aloqa</h3><p>Email: "+(S.contact_email||"info@soqit.uz")+"<br>Telegram: "+(S.contact_tg||"@soqit_uz")+"</p>"},privacy:{t:"Maxfiylik",b:"<h3>Maxfiylik</h3><p>"+(S.info_privacy||"Malumotlar uchinchi shaxslarga berilmaydi.")+"</p>"},terms:{t:"Shartlar",b:"<h3>Shartlar</h3><p>"+(S.info_terms||"Platforma faqat bepul almashish uchun.")+"</p>"},cookie:{t:"Cookie",b:"<h3>Cookie</h3><p>"+(S.info_cookie||"Zaruriy cookie fayllari login uchun ishlatiladi.")+"</p>"}};};
+function openInfo(key){buildINFO();var pg=INFO[key];if(!pg){toast("Tez kunda");return;}document.getElementById('info-title').textContent=pg.t;document.getElementById('info-body').innerHTML=pg.b;document.getElementById('info-ov').classList.remove('off');}
+function closeInfo(){document.getElementById('info-ov').classList.add('off');}
+
+function setNav(el){
+  document.querySelectorAll('.ntab').forEach(function(b){b.classList.remove('on');});
+  if(el) el.classList.add('on');
+}
+/* INIT */
+function init(){
+  setLogos();
+  buildLDD();
+  buildFilterBar();
+  initAuth();
+  loadSettings(function(){
+    loadStats();
+    applyLang();
+  });
+  showPage('home');
+}
+window.addEventListener('load', init);
+
+
+
+</script>
+</body>
+</html><script>
+function hideSections(){document.querySelectorAll('.mis-sec,.how-sec,.cta-sec').forEach(function(s){s.style.display='none';});}
+function showSections(){document.querySelectorAll('.mis-sec,.how-sec,.cta-sec').forEach(function(s){s.style.display='';});}
+</script>

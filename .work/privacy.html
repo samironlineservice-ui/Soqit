@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Maxfiylik siyosati — Soqit</title>
+<meta name="description" content="Soqit.uz maxfiylik siyosati — sizning shaxsiy ma'lumotlaringiz qanday yig'iladi, saqlanadi va himoyalanadi. O'zbek, rus va ingliz tillarida.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://soqit.uz/privacy">
+<link rel="icon" type="image/png" sizes="32x32" href="https://img.soqit.uz/favicon-32.png?v=2">
+<link rel="icon" type="image/png" sizes="64x64" href="https://img.soqit.uz/favicon.png?v=2">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--g:#1a5c2e;--g2:#22773b;--gl:#e6f5eb;--bg:#f4f9f5;--brd:#c8e6d0;--t:#0a1a10;--t2:#2d5038;--t3:#7fa08a}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--t);line-height:1.65;padding:20px}
+.wrap{max-width:780px;margin:0 auto;background:#fff;border:1px solid var(--brd);border-radius:12px;padding:32px;box-shadow:0 2px 12px rgba(26,92,46,.06)}
+.head{display:flex;align-items:center;gap:12px;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid var(--gl)}
+.head a{color:var(--g);text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;font-size:18px}
+.head img{height:36px}
+.lang-tabs{display:flex;gap:6px;background:var(--gl);border-radius:50px;padding:4px;margin-bottom:24px;position:sticky;top:10px;z-index:10}
+.lang-tab{flex:1;padding:8px 14px;border:none;background:none;border-radius:50px;font-family:inherit;font-size:13.5px;font-weight:700;color:var(--t2);cursor:pointer;transition:all .15s}
+.lang-tab.on{background:#fff;color:var(--g);box-shadow:0 2px 6px rgba(26,92,46,.15)}
+.lang-tab:hover:not(.on){color:var(--g)}
+.page{display:none}
+.page.on{display:block}
+h1{font-size:24px;color:var(--g);margin-bottom:4px;line-height:1.3}
+.upd{color:var(--t3);font-size:13px;margin-bottom:18px}
+.intro{color:var(--t2);font-size:14.5px;margin-bottom:18px}
+h2{font-size:16px;color:var(--g);margin:22px 0 8px;padding-top:14px;border-top:1px dashed var(--gl);font-weight:700;letter-spacing:.3px}
+p{font-size:14.5px;color:var(--t2);margin-bottom:8px}
+ul{padding-left:22px;margin-bottom:10px}
+li{font-size:14.5px;color:var(--t2);margin-bottom:5px;line-height:1.6}
+.contact-box{background:var(--gl);border-left:3px solid var(--g);padding:14px 16px;border-radius:6px;margin-top:14px}
+.contact-box p{margin-bottom:6px}
+.contact-box a{color:var(--g);text-decoration:none;font-weight:600}
+.contact-box a:hover{text-decoration:underline}
+.foot{margin-top:30px;padding-top:18px;border-top:1px solid var(--gl);text-align:center;font-size:13px;color:var(--t3)}
+.foot a{color:var(--g);text-decoration:none;margin:0 8px}
+.foot a:hover{text-decoration:underline}
+@media (max-width:560px){
+  body{padding:12px}
+  .wrap{padding:22px 18px}
+  h1{font-size:21px}
+  .lang-tab{font-size:12.5px;padding:7px 8px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="head">
+    <a href="/"><img src="https://img.soqit.uz/logo.png" alt="Soqit" onerror="this.style.display='none'">Soqit</a>
+  </div>
+
+  <div class="lang-tabs" role="tablist">
+    <button class="lang-tab on" data-lang="uz" onclick="switchLang('uz')">🇺🇿 O'zbek</button>
+    <button class="lang-tab" data-lang="ru" onclick="switchLang('ru')">🇷🇺 Русский</button>
+    <button class="lang-tab" data-lang="en" onclick="switchLang('en')">🇬🇧 English</button>
+  </div>
+
+  <!-- ───────── UZBEK ───────── -->
+  <div class="page on" id="page-uz" lang="uz">
+    <h1>Soqit Maxfiylik Siyosati</h1>
+    <div class="upd">Oxirgi yangilanish: 28 Aprel 2026</div>
+    <p class="intro">Soqit ("biz", "bizning") Soqit ilovasi va veb-sayti (https://soqit.uz) foydalanuvchilarining ("siz", "sizning") maxfiyligini himoya qilish bilan shug'ullanadi. Ushbu Maxfiylik Siyosati biz qaysi ma'lumotlarni yig'ishimizni, ulardan qanday foydalanishimizni va himoya qilishimizni tushuntiradi.</p>
+
+    <h2>1. YIG'ILGAN MA'LUMOTLAR</h2>
+    <p>Biz quyidagi ma'lumotlarni yig'amiz:</p>
+    <ul>
+      <li>Telefon raqam (autentifikatsiya uchun)</li>
+      <li>Ism (profil va aloqa uchun)</li>
+      <li>Shahar (e'lonlar uchun)</li>
+      <li>E'lon tafsilotlari va rasmlari</li>
+      <li>Suhbatlar va xabarlar (boshqa foydalanuvchilar bilan)</li>
+      <li>Qurilma ma'lumotlari (ilova versiyasi, OS versiyasi)</li>
+    </ul>
+
+    <h2>2. MA'LUMOTLARDAN FOYDALANISH</h2>
+    <p>Yig'ilgan ma'lumotlardan quyidagilar uchun foydalanamiz:</p>
+    <ul>
+      <li>Hisobingizni yaratish va boshqarish</li>
+      <li>E'lonlarni ko'rsatish va izlash</li>
+      <li>Foydalanuvchilar o'rtasida aloqa o'rnatish</li>
+      <li>Ilovani yaxshilash va xavfsizlikni ta'minlash</li>
+    </ul>
+
+    <h2>3. MA'LUMOTLARNI ULASHISH</h2>
+    <p>Biz sizning shaxsiy ma'lumotlaringizni uchinchi shaxslar bilan ulashmaymiz, faqat:</p>
+    <ul>
+      <li>Sizning aniq ruxsatingiz bilan</li>
+      <li>Qonuniy talab asosida</li>
+      <li>Eskiz.uz orqali SMS yuborish (faqat telefon raqamingiz)</li>
+    </ul>
+
+    <h2>4. MA'LUMOT XAVFSIZLIGI</h2>
+    <p>Biz sanoat standartlaridagi xavfsizlik choralarini qo'llaymiz:</p>
+    <ul>
+      <li>HTTPS shifrlash</li>
+      <li>Parollar hash qilingan holatda saqlanadi</li>
+      <li>Server xavfsizligi (Cloudflare himoyasi)</li>
+      <li>Muntazam zaxira nusxalar</li>
+    </ul>
+
+    <h2>5. SIZNING HUQUQLARINGIZ</h2>
+    <p>Sizda quyidagi huquqlar mavjud:</p>
+    <ul>
+      <li>Ma'lumotlaringizni ko'rish</li>
+      <li>Tahrirlash yoki o'chirish</li>
+      <li>Hisobni butunlay o'chirish</li>
+      <li>Bizdan ma'lumotlaringiz nusxasini so'rash</li>
+    </ul>
+
+    <h2>6. BOLALAR</h2>
+    <p>Soqit 18 yoshdan oshganlarga mo'ljallangan. 18 yoshgacha bo'lgan foydalanuvchilarning ma'lumotlarini ataylab yig'mayapmiz.</p>
+
+    <h2>7. O'ZGARTIRISHLAR</h2>
+    <p>Ushbu siyosat vaqti-vaqti bilan yangilanishi mumkin. Asosiy o'zgarishlar haqida sizga xabar beramiz.</p>
+
+    <h2>8. ALOQA</h2>
+    <p>Savollar bo'lsa, bizga murojaat qiling:</p>
+    <div class="contact-box">
+      <p>📧 Email: <a href="mailto:qadriyatmedia@gmail.com">qadriyatmedia@gmail.com</a></p>
+      <p>💬 Telegram: <a href="https://t.me/soqit_uzadmin" target="_blank" rel="noopener">@soqit_uzadmin</a></p>
+      <p>🌐 Sayt: <a href="https://soqit.uz">https://soqit.uz</a></p>
+    </div>
+  </div>
+
+  <!-- ───────── RUSSIAN ───────── -->
+  <div class="page" id="page-ru" lang="ru">
+    <h1>Политика конфиденциальности Soqit</h1>
+    <div class="upd">Последнее обновление: 28 апреля 2026</div>
+    <p class="intro">Soqit ("мы", "наш") заботится о защите конфиденциальности пользователей нашего приложения и веб-сайта (https://soqit.uz). Эта Политика конфиденциальности объясняет, какую информацию мы собираем, как мы её используем и защищаем.</p>
+
+    <h2>1. СОБИРАЕМАЯ ИНФОРМАЦИЯ</h2>
+    <p>Мы собираем следующую информацию:</p>
+    <ul>
+      <li>Номер телефона (для аутентификации)</li>
+      <li>Имя (для профиля и связи)</li>
+      <li>Город (для объявлений)</li>
+      <li>Детали и фотографии объявлений</li>
+      <li>Сообщения и переписка (с другими пользователями)</li>
+      <li>Информация об устройстве (версия приложения, ОС)</li>
+    </ul>
+
+    <h2>2. ИСПОЛЬЗОВАНИЕ ИНФОРМАЦИИ</h2>
+    <p>Собранная информация используется для:</p>
+    <ul>
+      <li>Создания и управления вашей учётной записью</li>
+      <li>Отображения и поиска объявлений</li>
+      <li>Установления связи между пользователями</li>
+      <li>Улучшения приложения и обеспечения безопасности</li>
+    </ul>
+
+    <h2>3. РАСКРЫТИЕ ИНФОРМАЦИИ</h2>
+    <p>Мы не передаём вашу личную информацию третьим лицам, кроме как:</p>
+    <ul>
+      <li>С вашего явного согласия</li>
+      <li>По юридическому требованию</li>
+      <li>Через Eskiz.uz для отправки SMS (только номер телефона)</li>
+    </ul>
+
+    <h2>4. БЕЗОПАСНОСТЬ ДАННЫХ</h2>
+    <p>Мы применяем меры безопасности отраслевого стандарта:</p>
+    <ul>
+      <li>HTTPS шифрование</li>
+      <li>Пароли хранятся в хэшированном виде</li>
+      <li>Безопасность сервера (защита Cloudflare)</li>
+      <li>Регулярные резервные копии</li>
+    </ul>
+
+    <h2>5. ВАШИ ПРАВА</h2>
+    <p>У вас есть следующие права:</p>
+    <ul>
+      <li>Просмотр своей информации</li>
+      <li>Редактирование или удаление</li>
+      <li>Полное удаление учётной записи</li>
+      <li>Запрос копии ваших данных</li>
+    </ul>
+
+    <h2>6. ДЕТИ</h2>
+    <p>Soqit предназначен для лиц старше 18 лет. Мы намеренно не собираем информацию о пользователях младше 18 лет.</p>
+
+    <h2>7. ИЗМЕНЕНИЯ</h2>
+    <p>Эта политика может время от времени обновляться. Мы уведомим вас об основных изменениях.</p>
+
+    <h2>8. КОНТАКТЫ</h2>
+    <p>По вопросам обращайтесь:</p>
+    <div class="contact-box">
+      <p>📧 Email: <a href="mailto:qadriyatmedia@gmail.com">qadriyatmedia@gmail.com</a></p>
+      <p>💬 Telegram: <a href="https://t.me/soqit_uzadmin" target="_blank" rel="noopener">@soqit_uzadmin</a></p>
+      <p>🌐 Сайт: <a href="https://soqit.uz">https://soqit.uz</a></p>
+    </div>
+  </div>
+
+  <!-- ───────── ENGLISH ───────── -->
+  <div class="page" id="page-en" lang="en">
+    <h1>Soqit Privacy Policy</h1>
+    <div class="upd">Last Updated: April 28, 2026</div>
+    <p class="intro">Soqit ("we", "our") is committed to protecting the privacy of users ("you", "your") of our Soqit app and website (https://soqit.uz). This Privacy Policy explains what information we collect, how we use it, and how we protect it.</p>
+
+    <h2>1. INFORMATION COLLECTED</h2>
+    <p>We collect the following information:</p>
+    <ul>
+      <li>Phone number (for authentication)</li>
+      <li>Name (for profile and contact)</li>
+      <li>City (for listings)</li>
+      <li>Listing details and photos</li>
+      <li>Conversations and messages (with other users)</li>
+      <li>Device information (app version, OS version)</li>
+    </ul>
+
+    <h2>2. USE OF INFORMATION</h2>
+    <p>The collected information is used to:</p>
+    <ul>
+      <li>Create and manage your account</li>
+      <li>Display and search listings</li>
+      <li>Establish communication between users</li>
+      <li>Improve the app and ensure security</li>
+    </ul>
+
+    <h2>3. INFORMATION SHARING</h2>
+    <p>We do not share your personal information with third parties, except:</p>
+    <ul>
+      <li>With your explicit consent</li>
+      <li>When required by law</li>
+      <li>Through Eskiz.uz for SMS delivery (phone number only)</li>
+    </ul>
+
+    <h2>4. DATA SECURITY</h2>
+    <p>We apply industry-standard security measures:</p>
+    <ul>
+      <li>HTTPS encryption</li>
+      <li>Passwords stored hashed</li>
+      <li>Server security (Cloudflare protection)</li>
+      <li>Regular backups</li>
+    </ul>
+
+    <h2>5. YOUR RIGHTS</h2>
+    <p>You have the following rights:</p>
+    <ul>
+      <li>View your information</li>
+      <li>Edit or delete it</li>
+      <li>Delete your account entirely</li>
+      <li>Request a copy of your data</li>
+    </ul>
+
+    <h2>6. CHILDREN</h2>
+    <p>Soqit is intended for users 18 years and older. We do not knowingly collect information about users under 18.</p>
+
+    <h2>7. CHANGES</h2>
+    <p>This policy may be updated from time to time. We will notify you of major changes.</p>
+
+    <h2>8. CONTACT</h2>
+    <p>For questions, contact:</p>
+    <div class="contact-box">
+      <p>📧 Email: <a href="mailto:qadriyatmedia@gmail.com">qadriyatmedia@gmail.com</a></p>
+      <p>💬 Telegram: <a href="https://t.me/soqit_uzadmin" target="_blank" rel="noopener">@soqit_uzadmin</a></p>
+      <p>🌐 Website: <a href="https://soqit.uz">https://soqit.uz</a></p>
+    </div>
+  </div>
+
+  <div class="foot">
+    <a href="/">Bosh sahifa</a> ·
+    <a href="/terms">Foydalanish shartlari</a> ·
+    <a href="mailto:qadriyatmedia@gmail.com">Aloqa</a>
+  </div>
+</div>
+
+<script>
+function switchLang(lang){
+  if(['uz','ru','en'].indexOf(lang)===-1)lang='uz';
+  var tabs=document.querySelectorAll('.lang-tab');
+  for(var i=0;i<tabs.length;i++){
+    tabs[i].classList.toggle('on', tabs[i].getAttribute('data-lang')===lang);
+  }
+  var pages=document.querySelectorAll('.page');
+  for(var j=0;j<pages.length;j++){
+    pages[j].classList.toggle('on', pages[j].id==='page-'+lang);
+  }
+  document.documentElement.lang=lang;
+  try{localStorage.setItem('soqit_privacy_lang',lang);}catch(e){}
+  if(history.replaceState)history.replaceState(null,'','#'+lang);
+  window.scrollTo(0,0);
+}
+(function init(){
+  var lang='uz';
+  var hash=(location.hash||'').replace('#','').toLowerCase();
+  if(['uz','ru','en'].indexOf(hash)!==-1)lang=hash;
+  else{
+    try{var saved=localStorage.getItem('soqit_privacy_lang');if(saved&&['uz','ru','en'].indexOf(saved)!==-1)lang=saved;}catch(e){}
+    if(lang==='uz'){
+      var n=(navigator.language||'').toLowerCase();
+      if(n.indexOf('ru')===0)lang='ru';
+      else if(n.indexOf('en')===0)lang='en';
+    }
+  }
+  switchLang(lang);
+})();
+</script>
+</body>
+</html>
