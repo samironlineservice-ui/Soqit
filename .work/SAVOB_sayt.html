@@ -973,6 +973,7 @@ var TR={
     members:"A'zolar",given:"Berildi",cities:"Shahar",verified:"Tasdiqlangan",
     just_now:"Hozir",joined:"A'zo bo'lgan",rating:"Reyting",views:"ko'rildi",
     edit:"Tahrirlash",del:"O'chirish",del_q:"Bu e'lonni o'chirasizmi?",
+    mark_done:"Topshirdim",reactivate:"Qaytarish",done_q:"Bu narsani kimgadir topshirdingizmi?",done_ok:"Ajoyib! Topshirildi 🎁",done_badge:"Topshirilgan",reactivated:"Qayta faollashtirildi",
     updated:"Yangilandi!",posted:"E'lon joylashtirildi!",deleted:"O'chirildi",
     cat_req:"Kategoriya tanlang!",title_req:"Sarlavha kiriting",
     my_prof:"Mening profilim",my_items:"Mening e'lonlarim",msgs:"Xabarlar",out:"Chiqish",
@@ -1016,6 +1017,7 @@ var TR={
     members:"Участники",given:"Отдано",cities:"Города",verified:"Проверено",
     just_now:"Сейчас",joined:"Дата регистрации",rating:"Рейтинг",views:"просмотров",
     edit:"Изменить",del:"Удалить",del_q:"Удалить это объявление?",
+    mark_done:"Передал",reactivate:"Вернуть",done_q:"Вы передали эту вещь?",done_ok:"Отлично! Передано 🎁",done_badge:"Передано",reactivated:"Снова активно",
     updated:"Обновлено!",posted:"Объявление размещено!",deleted:"Удалено",
     cat_req:"Выберите категорию!",title_req:"Введите заголовок",
     my_prof:"Мой профиль",my_items:"Мои объявления",msgs:"Сообщения",out:"Выйти",
@@ -1059,6 +1061,7 @@ var TR={
     members:"Members",given:"Given",cities:"Cities",verified:"Verified",
     just_now:"Just now",joined:"Joined",rating:"Rating",views:"views",
     edit:"Edit",del:"Delete",del_q:"Delete this listing?",
+    mark_done:"Given away",reactivate:"Reactivate",done_q:"Did you give this item away?",done_ok:"Marked as given 🎁",done_badge:"Given away",reactivated:"Reactivated",
     updated:"Updated!",posted:"Listing posted!",deleted:"Deleted",
     cat_req:"Select a category!",title_req:"Enter a title",
     my_prof:"My profile",my_items:"My listings",msgs:"Messages",out:"Logout",
@@ -1487,7 +1490,7 @@ function loadStats(){
     var sv=d.stats;
     ['h-si','m-si'].forEach(function(id){var el=document.getElementById(id);if(el)el.textContent=sv.items||0;});
     ['h-su','m-su'].forEach(function(id){var el=document.getElementById(id);if(el)el.textContent=sv.users||0;});
-    var sg=document.getElementById('m-sg');if(sg)sg.textContent=Math.floor((sv.requests||0)*0.7);
+    var sg=document.getElementById('m-sg');if(sg)sg.textContent=sv.donated||0;
   });
   loadRecent();
 }
@@ -1505,15 +1508,24 @@ function makeCard(item){
   if(im.length)imgH='<img src="'+im[0]+'" loading="lazy" style="width:100%;height:100%;object-fit:cover">';
   else imgH='<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:8px;background:#f8f5f0"><span style="font-size:44px">'+ic+'</span><span style="font-size:11px;color:#bbb">'+t('no_photo')+'</span></div>';
   var isMine=user&&user.id===item.user_id;
-  var btns=isMine?'<div style="display:flex;gap:6px;margin-top:8px">'+
-    '<button onclick="event.stopPropagation();editItem('+item.id+')" style="flex:1;padding:7px;background:var(--gl);border:1.5px solid var(--brd);border-radius:8px;font-size:12px;font-weight:700;color:var(--g);cursor:pointer;font-family:inherit">✏️ '+t('edit')+'</button>'+
-    '<button onclick="event.stopPropagation();deleteItem('+item.id+')" style="flex:1;padding:7px;background:#fff5f5;border:1.5px solid #fecaca;border-radius:8px;font-size:12px;font-weight:700;color:var(--red);cursor:pointer;font-family:inherit">🗑 '+t('del')+'</button>'+
-    '</div>':'';
+  var isDone=item.status==='done';
+  var btns='';
+  if(isMine){
+    var sBtn=isDone
+      ?'<button onclick="event.stopPropagation();markItem('+item.id+',\'active\')" style="flex:1;padding:7px;background:var(--gl);border:1.5px solid var(--brd);border-radius:8px;font-size:12px;font-weight:700;color:var(--g);cursor:pointer;font-family:inherit">↩️ '+t('reactivate')+'</button>'
+      :'<button onclick="event.stopPropagation();markItem('+item.id+',\'done\')" style="flex:1;padding:7px;background:#0F2818;border:1.5px solid #0F2818;border-radius:8px;font-size:12px;font-weight:700;color:#fff;cursor:pointer;font-family:inherit">🎁 '+t('mark_done')+'</button>';
+    btns='<div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">'+
+      '<button onclick="event.stopPropagation();editItem('+item.id+')" style="flex:1;padding:7px;background:var(--gl);border:1.5px solid var(--brd);border-radius:8px;font-size:12px;font-weight:700;color:var(--g);cursor:pointer;font-family:inherit">✏️ '+t('edit')+'</button>'+
+      '<button onclick="event.stopPropagation();deleteItem('+item.id+')" style="flex:1;padding:7px;background:#fff5f5;border:1.5px solid #fecaca;border-radius:8px;font-size:12px;font-weight:700;color:var(--red);cursor:pointer;font-family:inherit">🗑 '+t('del')+'</button>'+
+      sBtn+
+    '</div>';
+  }
+  var doneBadge=isDone?'<div style="display:inline-block;background:#0F2818;color:#fff;font-size:10px;font-weight:800;padding:2px 8px;border-radius:6px;margin-bottom:5px">🎁 '+t('done_badge')+'</div>':'';
   return '<div class="fcard" onclick="openDet('+item.id+')">'+
     '<div class="fc-top"><div class="fc-badge"><svg width="12" height="12" viewBox="0 0 12 12"><polygon points="0,0 12,0 12,12" fill="#c0380a"/></svg>'+t('offer')+'</div>'+
     '<div class="fc-city">'+esc(item.city||'')+'</div></div>'+
     '<div class="fc-img">'+imgH+'</div>'+
-    '<div class="fc-body"><div class="fc-title">'+esc(item.title)+'</div>'+
+    '<div class="fc-body">'+doneBadge+'<div class="fc-title">'+esc(item.title)+'</div>'+
     '<div class="fc-time">'+nd(item.created)+'</div>'+btns+'</div></div>';
 }
 
@@ -1839,6 +1851,18 @@ function deleteItem(id){
   api('/api/items/'+id+'?uid='+user.id,'DELETE',null,function(err,d){
     if(d&&d.ok){toast(t('deleted'),'ok');loadStats();if(document.getElementById('pg-profile').style.display!=='none')loadProfPage();}
     else toast('Xatolik','err');
+  });
+}
+function markItem(id,st){
+  if(!user)return;
+  if(st==='done'&&!confirm(t('done_q')))return;
+  api('/api/items/'+id+'/status','POST',{status:st},function(err,d){
+    if(d&&d.ok){
+      toast(st==='done'?t('done_ok'):t('reactivated'),'ok');
+      loadStats();
+      if(document.getElementById('pg-profile').style.display!=='none')loadProfPage();
+      else goMyItems();
+    }else toast((d&&d.error)||'Xatolik','err');
   });
 }
 function editItem(id){

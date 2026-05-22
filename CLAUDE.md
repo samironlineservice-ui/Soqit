@@ -2,8 +2,8 @@
 
 # 🎁 SOQIT.UZ — CLAUDE CODE OPERATING MANUAL
 
-> **Last auto-update:** 2026-05-07 (UTC+5)
-> **Update count:** 4
+> **Last auto-update:** 2026-05-22 (UTC+5)
+> **Update count:** 5
 > **Maintained by:** Claude Code (auto-update on each session — see "META" section at the bottom)
 > **Project root:** `C:\Users\User\Desktop\soqit-mobile\`
 > **Sister project:** `C:\Users\User\Desktop\soqit-ios\` — native iOS app (Swift+SwiftUI, MVP scaffolded 2026-05-07; o'z `CLAUDE.md` fayli bor)
@@ -89,7 +89,7 @@ Qulay tashqi parol menejer (Bitwarden, 1Password) tavsiya etiladi `qadriyatmedia
 - **Runtime:** Python 3.12 in `/opt/soqit/venv`
 - **Framework:** Flask 3.x + flask-cors
 - **Server:** gunicorn 25 (2 workers, 120s timeout, 127.0.0.1:5000)
-- **DB:** SQLite at `/opt/soqit/savob.db` (~106 KB, 7 tables, indexed)
+- **DB:** SQLite at `/opt/soqit/savob.db` (~148 KB, 10 tables, indexed)
 - **Auth:** HMAC-SHA256 stateless tokens (60-day TTL via `SOQIT_AUTH_SECRET`)
 - **Image processing:** Pillow (JPEG + WebP variants, max 1920px)
 - **SMS:** Eskiz (`sms_service.py` — `send_sms()`, `send_otp()`)
@@ -168,7 +168,7 @@ Qulay tashqi parol menejer (Bitwarden, 1Password) tavsiya etiladi `qadriyatmedia
 ├── SAVOB_admin.html            ← admin panel
 ├── privacy.html, terms.html    ← Play Store talabi
 ├── manifest.json, sw.js, logo.png  ← PWA
-├── savob.db                    ← SQLite (12 user, 37 item, 38 msg)
+├── savob.db                    ← SQLite (17 user, 11 item, 22 msg — seed-data tozalandi 2026-05-21)
 ├── .env                        ← secrets (chmod 600)
 ├── backup.sh                   ← cron har 6 soatda
 ├── backups/                    ← oxirgi 7 kunlik DB
@@ -428,8 +428,8 @@ Yangi vazifa kelganda Claude Code ushbu qadamlarni bajaradi:
 ssh root@45.138.159.36 'systemctl status soqit nginx'
 ssh root@45.138.159.36 'journalctl -u soqit -n 100 --no-pager'
 
-# Reload soqit (downtime'siz)
-ssh root@45.138.159.36 'systemctl reload soqit'
+# Restart soqit (~1-2s downtime — soqit.service'da ExecReload YO'Q, `reload` ISHLAMAYDI)
+ssh root@45.138.159.36 'systemctl restart soqit'
 
 # Nginx config test + reload
 ssh root@45.138.159.36 'nginx -t && systemctl reload nginx'
@@ -517,6 +517,7 @@ ssh root@45.138.159.36 'journalctl -u soqit --since "1 hour ago" -p err --no-pag
 | 2026-04-30 → 05-02 | **Sessiya 2 — Play Store launch readiness:** auth redesign (yashil OLX, Google btn UI), forgot password, simplified register, UserProfileActivity, kamera chooser, vaqt UTC bug fix, terms/privacy 3 til, `/delete-account`, target SDK 35, UGC (report+block sayt+Android+admin), bloklangan user to'liq cheklov, Google Play test bypass, Android Developer Verification (ADI token) — paket nomi tasdiqlandi | v1.2.6 (versionCode 17) AAB tayyor; sayt jonli; admin paneli kengaytirildi; reviewer test creds `+998900000001`/`Test1234!`/`123456` |
 | 2026-05-04 | **Sessiya 3 — Investor pages deploy:** 5 URL static via nginx (`/investors`, `/investors/deck-{en,uz}{,\.pdf}`); landing PDF linklari sed; nginx `^~ /investors` block; clean URL try_files; security headerlar inherit; CF edge cached. Discovered + fixed: `sites-enabled/soqit` regular file (not symlink) — `available` drift edi; ikkalasi sync qilindi. | 5/5 URL 200; CF HIT; backups olindi; memory yozildi (`project_nginx_config_drift.md`, `project_investor_pages.md`) |
 | 2026-05-07 | **Sessiya 4 — iOS MVP scaffolding:** alohida loyiha `Desktop\soqit-ios\` yaratildi. Stack: Swift 5.9 + SwiftUI + iOS 16+ + URLSession async/await + Keychain. 28 fayl: API layer (Endpoints/Models/APIClient — Android Api.java mirror), Auth (Keychain+AuthManager, HMAC bearer), Theme/Categories/Cities/L10n/Validators/DateFormatting helpers, Auth screens (Login + 3-step Register + ForgotPassword), Home (search + 12 chips + 2-col grid), ItemDetail (image pager + seller card + Report/Block menu), PostItem (PhotosPicker + camera + base64), Chat (5s polling + bubbles), Profile (guest hero + authed). Backend hech qanday o'zgartirilmadi — bundle ID `uz.soqit.app` Android bilan parity. Build Mac'da kechiktirildi (user'da Mac yo'q). | 28 .swift fayl + CLAUDE.md + README; memory yozildi (`project_soqit_ios.md`) |
+| 2026-05-22 | **Sessiya 5 — Loyiha auditi + 6 muammo fix:** CTO/PM/dasturchi nuqtai nazaridan to'liq audit. Backend 10 ta tuzatish deploy: Bug A (routelar `app.run()` ortida → oxiriga ko'chirildi), Bug B (`delete_account` blocks+reports cascade), Bug C (blok bo'lsa xabar/so'rov 403), Bug D (`request.json or {}`), Bug E (view increment dedup), SQLite WAL, **yangi `POST /api/items/<id>/status`** (done — North Star), `/api/stats` `donated`. Web: `makeCard` da 🎁 "Topshirdim" tugmasi + 3 til i18n. Offsite backup va uptime monitor — user Desktop'ida Windows Scheduled Task sifatida (R2 OAuth ishlamadi). Topildi: `soqit.service` da ExecReload yo'q (`reload` ishlamaydi → `restart`). | 6/6 task; 2 prod deploy (savob_server.py, SAVOB_sayt.html); 2 Scheduled Task; North Star o'lchanadigan bo'ldi; memory `project_desktop_ops.md` |
 
 ---
 

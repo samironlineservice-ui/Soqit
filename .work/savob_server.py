@@ -297,6 +297,8 @@ def notification_create(user_id, type_, title, body=None, item_id=None, from_use
 
 def init_db():
     con = get_db()
+    # WAL: yozuvchi o'quvchini bloklamaydi — concurrency yaxshilanadi
+    con.execute("PRAGMA journal_mode=WAL")
     con.executescript("""
         CREATE TABLE IF NOT EXISTS users (
             id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -518,7 +520,19 @@ def robots_txt():
         "User-agent: *\n"
         "Allow: /\n"
         "Disallow: /admin\n"
+        "Disallow: /admin/\n"
         "Disallow: /api/\n"
+        "Disallow: /investors\n"
+        "Disallow: /investors/\n"
+        "\n"
+        "User-agent: GPTBot\n"
+        "Disallow: /\n"
+        "\n"
+        "User-agent: ChatGPT-User\n"
+        "Disallow: /\n"
+        "\n"
+        "User-agent: CCBot\n"
+        "Disallow: /\n"
         "\n"
         "Sitemap: https://soqit.uz/sitemap.xml\n"
     )
@@ -529,14 +543,10 @@ def robots_txt():
 def sitemap_xml():
     today = datetime.date.today().isoformat()
     urls = [
-        ('https://soqit.uz/',          '1.0', 'daily'),
-        ('https://soqit.uz/?p=items',  '0.9', 'daily'),
-        ('https://soqit.uz/?p=about',  '0.6', 'monthly'),
-        ('https://soqit.uz/?p=team',   '0.5', 'monthly'),
-        ('https://soqit.uz/?p=news',   '0.7', 'weekly'),
-        ('https://soqit.uz/?p=rules',  '0.5', 'monthly'),
-        ('https://soqit.uz/privacy',   '0.4', 'yearly'),
-        ('https://soqit.uz/terms',     '0.4', 'yearly'),
+        ('https://soqit.uz/',               '1.0', 'daily'),
+        ('https://soqit.uz/privacy',        '0.3', 'monthly'),
+        ('https://soqit.uz/terms',          '0.3', 'monthly'),
+        ('https://soqit.uz/delete-account', '0.3', 'monthly'),
     ]
     parts = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -737,7 +747,7 @@ def register():
 
 @app.route('/api/login', methods=['POST'])
 def login():
-    d = request.json
+    d = request.json or {}
     ph, pw = d.get('phone','').strip(), d.get('password','')
 
     # Google Play test bypass — qattiq belgilangan parol; user yo'q bo'lsa avto-yaratiladi
@@ -864,6 +874,9 @@ def delete_account():
         con.execute("DELETE FROM messages WHERE from_id=? OR to_id=?", (auth_uid, auth_uid))
         con.execute("DELETE FROM requests WHERE from_id=? OR to_id=?", (auth_uid, auth_uid))
         con.execute("DELETE FROM notifications WHERE user_id=? OR from_user_id=?", (auth_uid, auth_uid))
+        # UGC: blocks (ikki tomon) + user yaratgan/user haqidagi reports — adm_del_user bilan parity
+        con.execute("DELETE FROM blocks WHERE blocker_id=? OR blocked_id=?", (auth_uid, auth_uid))
+        con.execute("DELETE FROM reports WHERE reporter_id=? OR (target_type='user' AND target_id=?)", (auth_uid, auth_uid))
         # Get user's phone to also clean OTP codes
         u = con.execute("SELECT phone FROM users WHERE id=?", (auth_uid,)).fetchone()
         if u and u['phone']:
@@ -1041,12 +1054,18 @@ def get_items():
 def get_item(iid):
     uid = request.args.get('uid', 0, type=int)
     con = get_db()
-    con.execute("UPDATE items SET views=views+1 WHERE id=?", (iid,))
-    con.commit()
     sql = "SELECT i.*, u.phone as user_phone, COALESCE(u.blocked,0) AS owner_blocked FROM items i LEFT JOIN users u ON i.user_id=u.id WHERE i.id=?"
     item = r2d(con.execute(sql, (iid,)).fetchone())
+    if not item:
+        con.close()
+        return jsonify({'ok': False}), 404
+    # View count — faqat egasidan boshqa kishi ko'rganda +1 (refresh inflatsiyasini kamaytiradi)
+    viewer = authed_uid()
+    if viewer != item.get('user_id'):
+        con.execute("UPDATE items SET views=views+1 WHERE id=?", (iid,))
+        con.commit()
+        item['views'] = (item.get('views') or 0) + 1
     con.close()
-    if not item: return jsonify({'ok': False}), 404
     # Admin tomonidan bloklangan user'ning e'loni ko'rinmasin
     if item.get('owner_blocked'):
         return jsonify({'ok': False, 'error': "E'lon mavjud emas"}), 404
@@ -1163,6 +1182,28 @@ def delete_own_item(iid):
     con.commit(); con.close()
     return jsonify({'ok': True})
 
+@app.route('/api/items/<int:iid>/status', methods=['POST'])
+def set_item_status(iid):
+    """E'lon egasi o'z e'lonini 'done' (topshirildi) yoki 'active' deb belgilaydi.
+    North Star metrikasi — haqiqatan topshirilgan e'lonlar shu yerda hisoblanadi."""
+    auth_uid, err = require_auth()
+    if err: return err
+    new_status = ((request.json or {}).get('status') or '').strip().lower()
+    if new_status not in ('active', 'done'):
+        return jsonify({'ok': False, 'error': "Noto'g'ri status"}), 400
+    con = get_db()
+    row = con.execute("SELECT user_id FROM items WHERE id=?", (iid,)).fetchone()
+    if not row:
+        con.close()
+        return jsonify({'ok': False, 'error': 'Topilmadi'}), 404
+    if int(row[0]) != int(auth_uid):
+        con.close()
+        return jsonify({'ok': False, 'error': "Ruxsat yo'q"}), 403
+    con.execute("UPDATE items SET status=? WHERE id=?", (new_status, iid))
+    con.commit(); con.close()
+    log.info('Item %s status -> %s by owner %s', iid, new_status, auth_uid)
+    return jsonify({'ok': True, 'status': new_status})
+
 # ── MESSAGES ──────────────────────────────────────────────
 @app.route('/api/messages/send', methods=['POST'])
 def send_msg():
@@ -1174,6 +1215,9 @@ def send_msg():
     txt = clip_str(d.get('text'), MAX_MSG_TEXT)
     if not fi or not ti or not txt:
         return jsonify({'ok': False, 'error': 'invalid_input'}), 400
+    # UGC: blok munosabati bo'lsa xabar yuborishni rad et (ikki tomonlama)
+    if ti in _blocked_ids_for(fi):
+        return jsonify({'ok': False, 'error': 'Bu foydalanuvchi bilan yozisha olmaysiz'}), 403
     con = get_db()
     try:
         con.execute("BEGIN IMMEDIATE")
@@ -1272,6 +1316,9 @@ def post_req():
     txt = clip_str(d.get('message'), MAX_MSG_TEXT)
     if not fi or not ti:
         return jsonify({'ok': False, 'error': 'invalid_input'}), 400
+    # UGC: blok munosabati bo'lsa so'rov yuborishni rad et
+    if ti in _blocked_ids_for(fi):
+        return jsonify({'ok': False, 'error': "Bu foydalanuvchi bilan bog'lana olmaysiz"}), 403
     con = get_db()
     try:
         con.execute("BEGIN IMMEDIATE")
@@ -1392,6 +1439,7 @@ def public_stats():
         'items': con.execute("SELECT COUNT(*) FROM items WHERE status='active'").fetchone()[0],
         'users': con.execute("SELECT COUNT(*) FROM users").fetchone()[0],
         'requests': con.execute("SELECT COUNT(*) FROM requests").fetchone()[0],
+        'donated': con.execute("SELECT COUNT(*) FROM items WHERE status='done'").fetchone()[0],
     }
     con.close()
     return jsonify({'ok': True, 'stats': s})
@@ -1406,6 +1454,7 @@ def adm_stats():
         'messages':con.execute("SELECT COUNT(*) FROM messages").fetchone()[0],
         'requests':con.execute("SELECT COUNT(*) FROM requests").fetchone()[0],
         'blocked': con.execute("SELECT COUNT(*) FROM users WHERE blocked=1").fetchone()[0],
+        'donated': con.execute("SELECT COUNT(*) FROM items WHERE status='done'").fetchone()[0],
     }
     con.close()
     return jsonify({'ok': True, 'stats': s})
@@ -1469,7 +1518,7 @@ def adm_del_item(iid):
 @app.route('/api/admin/block_user/<int:uid>', methods=['POST'])
 def adm_block(uid):
     if not check_pw(): return jsonify({'ok':False}),403
-    bl = request.json.get('blocked', 1)
+    bl = (request.json or {}).get('blocked', 1)
     con = get_db()
     con.execute("UPDATE users SET blocked=? WHERE id=?", (bl, uid))
     con.commit(); con.close()
@@ -1567,7 +1616,7 @@ def adm_del_user(uid):
 @app.route('/api/admin/item_status/<int:iid>', methods=['POST'])
 def adm_status(iid):
     if not check_pw(): return jsonify({'ok':False}),403
-    st = request.json.get('status','active')
+    st = (request.json or {}).get('status','active')
     con = get_db()
     con.execute("UPDATE items SET status=? WHERE id=?", (st, iid))
     con.commit(); con.close()
@@ -1618,19 +1667,6 @@ def adm_user_detail(uid):
     u['req_count'] = req_count
     return jsonify({'ok': True, 'user': u})
 
-if __name__ == '__main__':
-    w = 50
-    print('\033[92m' + '╔' + '═'*w + '╗')
-    print('║' + ' Soqit Server — ishlamoqda! 🚀'.center(w) + '║')
-    print('║' + ''.center(w) + '║')
-    print('║' + ('  Sayt:    http://localhost:5000').ljust(w) + '║')
-    print('║' + ('  Admin:   http://localhost:5000/admin').ljust(w) + '║')
-    print('║' + ('  DB:      savob.db').ljust(w) + '║')
-    print('╚' + '═'*w + '╝\033[0m')
-    app.run(host='0.0.0.0', port=5000, debug=False)
-
-
-
 
 @app.route('/manifest.json')
 def manifest():
@@ -1639,15 +1675,6 @@ def manifest():
 @app.route('/sw.js')
 def sw():
     return send_file(os.path.join(BASE, 'sw.js'), mimetype='application/javascript')
-
-# ── SEO ──────────────────────────────────────────────────
-@app.route("/robots.txt")
-def robots():
-    return send_file(os.path.join(BASE, "robots.txt"), mimetype="text/plain")
-
-@app.route("/sitemap.xml")
-def sitemap():
-    return send_file(os.path.join(BASE, "sitemap.xml"), mimetype="application/xml")
 
 # ── NOTIFICATIONS ─────────────────────────────────────────
 @app.route('/api/notifications/list')
@@ -1770,3 +1797,17 @@ def adm_notif_stats():
 #     if phone.startswith('998'): phone = phone[3:]
 #     ok, msg = verify_otp(phone, d.get('code', ''))
 #     return jsonify({'ok': ok, 'message': msg})
+
+
+# ── Entry point — fayl OXIRIDA turishi SHART: yuqorida e'lon qilingan barcha
+# route'lar gunicorn import'da ham, to'g'ridan-to'g'ri run'da ham ro'yxatdan o'tsin ──
+if __name__ == '__main__':
+    w = 50
+    print('\033[92m' + '╔' + '═'*w + '╗')
+    print('║' + ' Soqit Server — ishlamoqda! 🚀'.center(w) + '║')
+    print('║' + ''.center(w) + '║')
+    print('║' + ('  Sayt:    http://localhost:5000').ljust(w) + '║')
+    print('║' + ('  Admin:   http://localhost:5000/admin').ljust(w) + '║')
+    print('║' + ('  DB:      savob.db').ljust(w) + '║')
+    print('╚' + '═'*w + '╝\033[0m')
+    app.run(host='0.0.0.0', port=5000, debug=False)
